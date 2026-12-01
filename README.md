@@ -38,4 +38,4 @@ test/              CDP 视觉校验与截图脚本（需本机 Chrome）
 
 ## 版本
 
-版本号记录于 `src/data/outline.json` 的 `version` 字段，当前为初稿 v0.61。每批改动一次提交，提交信息注明版本。
+版本号记录于 `src/data/outline.json` 的 `version` 字段。每批改动一次提交，提交信息注明版本。
