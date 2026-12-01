@@ -335,9 +335,9 @@ const index = [];
 for (const v of outline.volumes) {
   for (const s of v.sections) {
     let text = "";
-    if (s.file && fs.existsSync(path.join(CONTENT, s.file))) text = stripMd(read(path.join(CONTENT, s.file))).slice(0, 4000);
+    if (s.file && fs.existsSync(path.join(CONTENT, s.file))) text = stripMd(read(path.join(CONTENT, s.file))).slice(0, 12000);
     else text = stripMd(s.brief || "");
-    if (s.after && fs.existsSync(path.join(CONTENT, s.after))) text += " " + stripMd(read(path.join(CONTENT, s.after))).slice(0, 4000);
+    if (s.after && fs.existsSync(path.join(CONTENT, s.after))) text += " " + stripMd(read(path.join(CONTENT, s.after))).slice(0, 12000);
     index.push({
       id: s.id,
       t: `${s.num} ${s.title}`,
