@@ -272,6 +272,9 @@ html[data-theme="dark"] .sec h4 { color: var(--gold); }
   color: var(--ink-soft);
 }
 .caveat b { color: var(--gold); }
+.caveat.yanyi { background: rgba(53, 89, 77, 0.10); }
+.caveat.yanyi b { color: var(--jade); }
+html[data-theme="dark"] .caveat.yanyi { background: rgba(122, 165, 150, 0.12); }
 details.orig { margin: 8px 0 4px; font-size: 13.6px; }
 details.orig summary { cursor: pointer; color: var(--cinnabar-dark); font-family: var(--sans); font-size: 12.5px; letter-spacing: 0.05em; }
 html[data-theme="dark"] details.orig summary { color: var(--gold); }

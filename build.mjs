@@ -114,7 +114,10 @@ function mdToHtml(md) {
     if (h) {
       flushPara(); closeList();
       const level = h[1].length + 2; // ## -> h4
-      out.push(`<h${level}>${inline(h[2])}</h${level}>`);
+      let text = h[2], id = "";
+      const anchor = text.match(/\s*\{#([\w-]+)\}\s*$/);
+      if (anchor) { id = anchor[1]; text = text.slice(0, anchor.index); }
+      out.push(`<h${level}${id ? ` id="${id}"` : ""}>${inline(text)}</h${level}>`);
       i++; continue;
     }
 
@@ -200,6 +203,7 @@ function renderEntry(e) {
   if (e.points && e.points.length) {
     parts.push('<ul class="points">' + e.points.map((p) => `<li>${inline(p)}</li>`).join("") + "</ul>");
   }
+  if (e.yanyi) parts.push(`<div class="caveat yanyi"><b>演</b>：${inline(e.yanyi)}</div>`);
   if (e.caveats) {
     for (const c of e.caveats) parts.push(`<div class="caveat"><b>⚠ ${esc(c.label || "注")}</b>：${inline(c.text)}</div>`);
   }
@@ -351,7 +355,7 @@ for (const v of outline.volumes) {
         v: `${v.label} ${v.title}`,
         s: `${s.num} ${s.title}`,
         k: "条目",
-        d: stripMd([e.lede || "", ...(e.points || []), ...(e.caveats || []).map((c) => c.text), e.source || ""].join(" ")).slice(0, 2000)
+        d: stripMd([e.lede || "", ...(e.points || []), e.yanyi || "", ...(e.caveats || []).map((c) => c.text), e.source || ""].join(" ")).slice(0, 2000)
       });
     }
     if (s.planned) {
