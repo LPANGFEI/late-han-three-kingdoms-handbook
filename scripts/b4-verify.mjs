@@ -14,12 +14,12 @@ const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name
 let secs = 0;
 for (const v of outline.volumes) secs += v.sections.length;
 check("节数67", secs === 67, String(secs));
-check("条目697", entries.length === 697, String(entries.length));
+check("条目712", entries.length === 712, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
 check("图29", figs === 29, String(figs));
-check("索引764", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 764);
+check("索引779", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 779);
 
 // 锚点全量
 const badAnchors = [];
@@ -49,13 +49,13 @@ check("别名0冲突", conflicts.length === 0, conflicts.join(","));
 const t = fs.readFileSync("src/content/t66-roster.md", "utf8");
 const rows = t.split("\n").filter((l) => /^\|/.test(l) && !/姓名|---/.test(l));
 const linked = rows.filter((l) => /\]\(#/.test(l));
-check("t66 341行", rows.length === 341, String(rows.length));
-check("t66 290链接", linked.length === 290, String(linked.length));
+check("t66 342行", rows.length === 342, String(rows.length));
+check("t66 291链接", linked.length === 291, String(linked.length));
 check("t66 两表", t.includes("### 6.6a") && t.includes("### 6.6b"));
 
 // 6.5
 const p65 = entries.filter((e) => e.section === "s06-5");
-check("6.5 199条", p65.length === 199, String(p65.length));
+check("6.5 200条", p65.length === 200, String(p65.length));
 const sorted = p65.slice().sort((a, b) => a.order - b.order);
 let groupRepeat = 0, last = null;
 const seen = new Set();

@@ -15,7 +15,7 @@ const newIds = new Set([
   ...JSON.parse(fs.readFileSync(`${D}/cards-v03.json`, "utf8")).map((e) => e.id),
   ...JSON.parse(fs.readFileSync(`${D}/cards-v05.json`, "utf8")).map((e) => e.id),
   ...JSON.parse(fs.readFileSync(`${D}/people-65-b3.json`, "utf8")).map((e) => e.id),
-  "c-guanfu",
+  "c-guanfu","m-bimihu",
 ]);
 
 console.log("== 引文核对（quote.text 对缓存原文） ==");
