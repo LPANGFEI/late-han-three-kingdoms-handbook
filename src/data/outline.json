@@ -1,7 +1,7 @@
 {
   "title": "汉末三国手册",
   "subtitle": "制度 · 地理 · 人物 · 大事（146—280）",
-  "version": "初稿 v0.53",
+  "version": "初稿 v0.54",
   "volumes": [
     {
       "id": "v01",
@@ -112,7 +112,8 @@
           "title": "三公九卿与尚书台",
           "kind": "entries",
           "brief": "太尉、司徒、司空、九卿、尚书令仆射、六曹尚书、秘书令等，逐官写品秩、属官、演变。",
-          "after": "t32-officials-table.md"
+          "after": "t32-officials-table.md",
+          "file": "v03-2.md"
         },
         {
           "id": "s03-3",

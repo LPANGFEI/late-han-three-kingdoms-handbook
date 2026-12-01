@@ -29,7 +29,8 @@
     "source": "《九章算术注》序及方田章（通行）；《晋书·律历志》",
     "related": [
       "c-lifa",
-      "c-zhitu"
+      "c-zhitu",
+      "m-liuhui"
     ]
   },
   {
@@ -86,7 +87,9 @@
     ],
     "source": "《脉经》序、《针灸甲乙经》序（通行）；《晋书·皇甫谧传》",
     "related": [
-      "c-mafeisan"
+      "c-mafeisan",
+      "m-huangfumi",
+      "m-wangshuhe"
     ]
   },
   {
@@ -155,7 +158,8 @@
     "related": [
       "c-yetie",
       "c-shujin",
-      "c-zhitu"
+      "c-zhitu",
+      "m-majun"
     ]
   },
   {
@@ -187,7 +191,8 @@
     ],
     "source": "汉魏刀剑铭文（通行研究）；《太平御览》引《诸葛亮集》；曹植《宝刀赋》（通行）",
     "related": [
-      "c-yetie"
+      "c-yetie",
+      "m-puyuan"
     ]
   },
   {
@@ -317,7 +322,8 @@
     },
     "source": "《三国志·魏书·方技传》；《晋书·乐志》、《宋书·乐志》（通行）",
     "related": [
-      "c-xianghe"
+      "c-xianghe",
+      "m-dukui"
     ]
   },
   {
@@ -425,6 +431,8 @@
       }
     ],
     "source": "《历代名画记》（晚出，标注）；《吴录》佚文（通行）",
-    "related": []
+    "related": [
+      "m-caobuxing"
+    ]
   }
 ]

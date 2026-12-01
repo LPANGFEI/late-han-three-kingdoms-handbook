@@ -44,7 +44,8 @@
       "k-baima",
       "k-yanjin",
       "k-liyang"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-chibi",
@@ -90,7 +91,8 @@
       "k-chaisang",
       "k-xiakou",
       "k-jiangling"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-tongguan",
@@ -129,7 +131,8 @@
       "k-tongguan",
       "k-hangu",
       "g-sili"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-hanzhong",
@@ -169,7 +172,8 @@
       "k-yangping",
       "k-sanguan",
       "k-chencang"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-hefei",
@@ -208,7 +212,8 @@
       "k-hefei",
       "k-ruxu",
       "k-shouchun"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-xiangfan",
@@ -251,7 +256,8 @@
       "k-jiangling",
       "k-lukou",
       "k-dangyang"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-yiling",
@@ -292,7 +298,8 @@
       "k-yiling",
       "k-jiangling",
       "k-yidao"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-jieting",
@@ -333,7 +340,8 @@
       "k-sanguan"
     ],
     "svg": "battle-jieting.svg",
-    "caption": "街亭之战：马谡舍水上山，张郃断汲道，蜀军溃败，第一次北伐就此收场。"
+    "caption": "街亭之战：马谡舍水上山，张郃断汲道，蜀军溃败，第一次北伐就此收场。",
+    "group": "战略战役"
   },
   {
     "id": "e-mieshu",
@@ -376,7 +384,8 @@
       "k-mianzhu",
       "k-hanzhong",
       "k-yangping"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "id": "e-miewu",
@@ -418,7 +427,8 @@
       "k-xiakou",
       "k-yidao",
       "k-shouchun"
-    ]
+    ],
+    "group": "战略战役"
   },
   {
     "type": "event",
@@ -457,7 +467,8 @@
       "n-zhaoyun",
       "n-zhangfei",
       "k-dangyang"
-    ]
+    ],
+    "group": "著名战事"
   },
   {
     "type": "event",
@@ -495,7 +506,8 @@
       "n-dianwei",
       "m-caoang",
       "k-wan"
-    ]
+    ],
+    "group": "著名战事"
   },
   {
     "type": "event",
@@ -533,7 +545,8 @@
       "n-chengong",
       "m-gaoshun",
       "k-xiapi"
-    ]
+    ],
+    "group": "著名战事"
   },
   {
     "type": "event",
@@ -567,6 +580,7 @@
       "n-simayi",
       "m-yangyi",
       "k-wuzhangyuan"
-    ]
+    ],
+    "group": "著名战事"
   }
 ]
