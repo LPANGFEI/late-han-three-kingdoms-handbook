@@ -20,13 +20,13 @@
     <text x="44" y="80" class="b-sub">公元 146—280 · 横条长度按年数，错开处就是改朝换代的时刻</text>
 
     <!-- 阶段带 -->
-    <rect x="130" y="100" width="273" height="34" class="phase"/>
-    <text x="266" y="116" class="band" text-anchor="middle">前史 · 汉室在漏气</text>
-    <text x="266" y="129" class="band-sub" text-anchor="middle">146—189</text>
+    <rect x="130" y="100" width="241" height="34" class="phase"/>
+    <text x="250" y="116" class="band" text-anchor="middle">前史 · 汉室在漏气</text>
+    <text x="250" y="129" class="band-sub" text-anchor="middle">146—184</text>
 
-    <rect x="403" y="100" width="196" height="34" class="phase"/>
-    <text x="501" y="116" class="band" text-anchor="middle">群雄 · 先破后立</text>
-    <text x="501" y="129" class="band-sub" text-anchor="middle">189—220</text>
+    <rect x="371" y="100" width="228" height="34" class="phase"/>
+    <text x="485" y="116" class="band" text-anchor="middle">群雄 · 先破后立</text>
+    <text x="485" y="129" class="band-sub" text-anchor="middle">184—220</text>
 
     <rect x="599" y="100" width="381" height="34" class="phase"/>
     <text x="789" y="116" class="band" text-anchor="middle">三国与归晋 · 三分与内变</text>

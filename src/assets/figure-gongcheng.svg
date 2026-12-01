@@ -145,7 +145,7 @@
       <path d="M64 64 C100 58 150 60 210 64" class="wline"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>筑堤引水，灌城与营</text>
       <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节风向</text>
-      <text x="16" y="214" class="txt" style="fill:var(--ink-faint);font-size:10.5px">战例：198 下邳、204 邺、219 樊城</text>
+      <text x="16" y="214" class="txt" style="fill:var(--ink-faint);font-size:10.5px">战例：198 下邳、204 邺（219 樊城系汉水暴涨，非人工灌城）</text>
     </g>
 
     <text x="44" y="636" class="note">六法之外还有火攻、烟熏、穴攻等变体；器械能改变战术态势，不能单独解决战略问题——官渡、陈仓的胜负最后都不在器械。</text>

@@ -73,6 +73,6 @@
       <circle cx="620" cy="18" r="5" class="city-key"/>
       <text x="632" y="22" class="b-legend">决战地点</text>
     </g>
-    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；铁锁铁锥细节见《晋书·王濬传》</text>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；史称六路（王濬、杜预、王浑、司马伷、胡奋、王戎），图示四路主干；铁锁铁锥见《晋书·王濬传》</text>
   </g>
 </svg>

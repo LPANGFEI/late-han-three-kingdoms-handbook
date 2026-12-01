@@ -41,7 +41,7 @@
     <!-- 火攻 -->
     <path d="M548 386 C542 370 535 356 526 346" class="route-gold" marker-end="url(#cb-gold)"/>
     <text x="580" y="350" class="army-label txt-gold">黄盖火攻</text>
-    <text x="350" y="300" class="city-small">东南风急，火船冲阵</text>
+    <text x="350" y="300" class="city-small">时风盛猛，火船冲阵</text>
 
     <!-- 城邑 -->
     <circle cx="225" cy="420" r="5" class="city-key"/><text x="236" y="425" class="city-label key">江陵</text>

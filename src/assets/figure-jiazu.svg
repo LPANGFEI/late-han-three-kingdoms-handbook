@@ -31,7 +31,9 @@
       <text x="16" y="42" class="ps">四世三公，两族联姻；联姻不等于同阵营</text>
 
       <rect x="20" y="55" width="92" height="30" rx="4" class="node"/><text x="66" y="74" class="nm" text-anchor="middle">袁安</text>
-      <rect x="20" y="90" width="92" height="30" rx="4" class="node"/><text x="66" y="109" class="nm" text-anchor="middle">袁敞</text>
+      <rect x="20" y="90" width="92" height="30" rx="4" class="node"/><text x="66" y="109" class="nm" text-anchor="middle">袁京</text>
+      <rect x="130" y="90" width="92" height="30" rx="4" class="node"/><text x="176" y="109" class="nm" text-anchor="middle">袁敞</text>
+      <text x="176" y="133" class="sm" text-anchor="middle">敞，安子、京弟</text>
       <rect x="20" y="125" width="92" height="30" rx="4" class="node"/><text x="66" y="144" class="nm" text-anchor="middle">袁汤</text>
       <rect x="20" y="160" width="92" height="30" rx="4" class="node"/><text x="66" y="179" class="nm" text-anchor="middle">袁逢</text>
       <rect x="20" y="195" width="92" height="30" rx="4" class="node"/><text x="66" y="214" class="nm" text-anchor="middle">袁绍</text>
@@ -46,7 +48,7 @@
       <rect x="270" y="240" width="92" height="30" rx="4" class="node"/><text x="316" y="259" class="nm" text-anchor="middle">杨修</text>
       <text x="370" y="74" class="sm">四世三公</text>
 
-      <path d="M66 85 V90 M66 120 V125 M66 155 V160 M66 190 V192 H176 V195 M316 90 V105 M316 135 V150 M316 180 V195 M316 225 V240" class="ln"/>
+      <path d="M66 85 V88 H176 V90 M66 88 V90 M66 120 V125 M66 155 V160 M66 190 V192 H176 V195 M316 90 V105 M316 135 V150 M316 180 V195 M316 225 V240" class="ln"/>
       <path d="M222 210 H270" class="marr"/>
       <text x="246" y="204" class="el r" text-anchor="middle">婚亲</text>
     </g>
@@ -60,7 +62,8 @@
       <rect x="20" y="60" width="92" height="30" rx="4" class="node"/><text x="66" y="79" class="nm" text-anchor="middle">荀淑</text>
       <rect x="20" y="105" width="92" height="30" rx="4" class="node"/><text x="66" y="124" class="nm" text-anchor="middle">荀绲</text>
       <rect x="115" y="105" width="92" height="30" rx="4" class="node"/><text x="161" y="124" class="nm" text-anchor="middle">荀爽</text>
-      <rect x="210" y="105" width="92" height="30" rx="4" class="node"/><text x="256" y="124" class="nm" text-anchor="middle">荀谌</text>
+      <rect x="210" y="150" width="92" height="30" rx="4" class="node"/><text x="256" y="169" class="nm" text-anchor="middle">荀谌</text>
+      <text x="256" y="188" class="sm" text-anchor="middle">谌，绲子、彧兄</text>
       <rect x="20" y="150" width="92" height="30" rx="4" class="node"/><text x="66" y="169" class="nm" text-anchor="middle">荀彧</text>
       <rect x="115" y="150" width="92" height="30" rx="4" class="node"/><text x="161" y="169" class="nm" text-anchor="middle">荀攸</text>
       <text x="161" y="188" class="sm" text-anchor="middle">族侄</text>
@@ -76,7 +79,7 @@
       <rect x="386" y="105" width="92" height="30" rx="4" class="node"/><text x="432" y="124" class="nm" text-anchor="middle">陈纪</text>
       <rect x="386" y="150" width="92" height="30" rx="4" class="node"/><text x="432" y="169" class="nm" text-anchor="middle">陈群</text>
 
-      <path d="M66 90 V97 H161 V105 M66 97 H256 V105 M66 135 V150 M336 90 V95 M336 125 V130 M336 160 V165 M432 90 V105 M432 135 V150 M66 180 V195 M66 225 V240" class="ln"/>
+      <path d="M66 90 V97 H161 V105 M66 97 V105 M66 135 V143 H256 V150 M66 143 V150 M336 90 V95 M336 125 V130 M336 160 V165 M432 90 V105 M432 135 V150 M66 180 V195 M66 225 V240" class="ln"/>
       <path d="M112 75 H290" class="town"/>
       <text x="200" y="69" class="el g" text-anchor="middle">乡党</text>
       <path d="M112 210 H210" class="marr"/>
