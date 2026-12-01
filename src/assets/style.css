@@ -238,6 +238,7 @@ html[data-theme="dark"] .sec h4 { color: var(--gold); }
 
 /* 条目分组 */
 .group-title { font-family: var(--display); font-size: 18px; color: var(--jade); margin: 22px 0 4px; letter-spacing: .08em; }
+.vol-group { font-family: var(--display); font-size: 20px; color: var(--ink); margin: 34px 0 10px; padding: 6px 0 6px 12px; border-left: 4px solid var(--jade); letter-spacing: .1em; }
 
 /* 条目卡 */
 .entry {

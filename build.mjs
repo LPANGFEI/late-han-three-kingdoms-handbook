@@ -326,7 +326,14 @@ function renderVolume(v) {
   out.push(`<div class="vol" id="${v.id}" data-depth="${v.depth}">`);
   out.push(`<header class="vol-head"><span class="num">${esc(v.label)}</span><h2>${esc(v.title)}</h2><span class="depth-tag depth-${v.depth}">${v.depth}写</span></header>`);
   if (v.intro) out.push(`<p class="vol-intro">${inline(v.intro)}</p>`);
-  for (const s of v.sections) out.push(renderSection(s));
+  let lastVolGroup = null;
+  for (const s of v.sections) {
+    if (s.group && s.group !== lastVolGroup) {
+      out.push(`<h3 class="vol-group">${esc(s.group)}</h3>`);
+      lastVolGroup = s.group;
+    }
+    out.push(renderSection(s));
+  }
   out.push("</div>");
   return out.join("\n");
 }
