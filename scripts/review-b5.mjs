@@ -15,7 +15,7 @@ const newIds = new Set([
   ...JSON.parse(fs.readFileSync(`${D}/cards-v03.json`, "utf8")).map((e) => e.id),
   ...JSON.parse(fs.readFileSync(`${D}/cards-v05.json`, "utf8")).map((e) => e.id),
   ...JSON.parse(fs.readFileSync(`${D}/people-65-b3.json`, "utf8")).map((e) => e.id),
-  "c-guanfu","m-bimihu",
+  "c-guanfu","m-bimihu","m-luji","m-yanyan","m-zhangren","m-zhangrang",
 ]);
 
 console.log("== 引文核对（quote.text 对缓存原文） ==");
@@ -37,7 +37,7 @@ for (const l of t.split("\n")) {
   const p = pbyId.get(m[2]);
   if (!p || !newIds.has(p.id)) continue;
   const zi = m[3].trim(), camp = m[4].trim(), death = m[5].trim();
-  const expZi = p.aliases && p.aliases[0] ? p.aliases[0] : "—";
+  const ziM = ([p.lede||"",...(p.points||[])].join(" ")).match(/(?<!以)字([一-鿿]{1,4})[，。；]/); const expZi = ziM ? ziM[1] : "—";
   const dm = (p.titleFull || "").match(/—\s*([^）]+)）/);
   const expDeath = dm && !/不详/.test(dm[1]) ? dm[1].trim() : "—";
   const expCamp = campOf(p.kind);
