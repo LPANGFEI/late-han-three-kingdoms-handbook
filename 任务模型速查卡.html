@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任务模型速查卡 · 汉末三国手册</title>
+<style>
+:root{
+  --paper:#f4edde; --paper-light:#fbf7ee; --paper-deep:#e7dbc3;
+  --ink:#1d1b17; --ink-soft:#4f4a40; --ink-faint:#7d7566;
+  --cinnabar:#a13a2c; --cinnabar-dark:#76271f;
+  --gold:#b58a4c; --jade:#35594d;
+  --line:rgba(57,48,35,.16); --line-strong:rgba(57,48,35,.32);
+  --shadow:0 18px 50px rgba(49,37,20,.10);
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","SimSun",serif;
+  --display:"KaiTi","STKaiti","FZKai-Z03","Noto Serif CJK SC",serif;
+  --sans:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  color:var(--ink); font-family:var(--serif); font-size:15px; line-height:1.62;
+  background:
+    radial-gradient(900px 460px at 6% -10%, rgba(181,138,76,.13), transparent 62%),
+    radial-gradient(760px 420px at 106% 0%, rgba(161,58,44,.08), transparent 60%),
+    var(--paper);
+  -webkit-font-smoothing:antialiased;
+  padding:26px 18px 34px;
+}
+.card{
+  max-width:1000px; margin:0 auto;
+  background:var(--paper-light);
+  border:1px solid var(--line-strong);
+  border-radius:16px;
+  box-shadow:var(--shadow);
+  padding:30px 34px 26px;
+  position:relative;
+  overflow:hidden;
+}
+/* 顶角暗纹 */
+.card::before{
+  content:""; position:absolute; inset:0 0 auto 0; height:6px;
+  background:linear-gradient(90deg,var(--cinnabar) 0 34%,var(--gold) 34% 67%,var(--jade) 67% 100%);
+  opacity:.85;
+}
+.card::after{
+  content:"史"; position:absolute; right:-26px; top:14px;
+  font-family:var(--display); font-size:180px; line-height:1;
+  color:rgba(57,48,35,.045); pointer-events:none; user-select:none;
+}
+.head{display:flex; align-items:flex-start; gap:16px; margin-bottom:6px}
+.seal{
+  flex:none; width:52px; height:52px; border-radius:7px;
+  background:var(--cinnabar); color:#f7efe0;
+  font-family:var(--display); font-size:30px; font-weight:600;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(247,239,224,.4);
+  margin-top:2px;
+}
+.titles h1{
+  font-family:var(--display); font-size:29px; font-weight:600;
+  letter-spacing:.08em; margin:0 0 4px;
+}
+.titles .sub{
+  font-family:var(--sans); font-size:12.5px; color:var(--ink-faint);
+  letter-spacing:.04em;
+}
+.titles .sub b{color:var(--ink-soft); font-weight:500}
+.rule{
+  border:0; border-top:1px solid var(--line-strong);
+  margin:14px 0 18px;
+}
+.legend{
+  display:flex; flex-wrap:wrap; gap:8px 18px;
+  font-family:var(--sans); font-size:11.5px; color:var(--ink-faint);
+  margin:-6px 0 18px;
+}
+.legend span{display:inline-flex; align-items:center; gap:6px}
+.legend i{width:9px; height:9px; border-radius:2px; display:inline-block}
+
+.section{
+  border:1px solid var(--line); border-radius:12px;
+  background:#fffdf7;
+  margin-bottom:14px;
+  overflow:hidden;
+}
+.section-head{
+  display:flex; align-items:center; gap:10px;
+  padding:10px 16px 9px;
+  border-bottom:1px solid var(--line);
+  background:var(--paper-deep);
+}
+.section-head .tag{
+  font-family:var(--display); font-size:17px; font-weight:600;
+  letter-spacing:.12em;
+  border-radius:4px; padding:1px 8px 2px;
+  color:#f7efe0;
+}
+.tag-write{background:var(--jade)}
+.tag-review{background:var(--cinnabar)}
+.tag-visual{background:var(--gold)}
+.section-head .desc{
+  font-family:var(--sans); font-size:12px; color:var(--ink-soft);
+  letter-spacing:.02em;
+}
+.section-head .no{
+  margin-left:auto; margin-right:2px; font-family:var(--display); font-size:13px;
+  color:var(--ink-soft); opacity:.65; letter-spacing:.1em;
+}
+
+.rows{display:grid; grid-template-columns:1fr 1fr; gap:0}
+.row{
+  padding:12px 16px 13px;
+  border-top:1px solid var(--line);
+}
+.row:nth-child(odd){border-right:1px solid var(--line)}
+.row.full{grid-column:1 / -1; border-right:0}
+.split{display:grid; grid-template-columns:1.55fr 1fr; gap:18px; align-items:start}
+.aside{border-left:1px dashed var(--line-strong); padding-left:16px}
+.aside h4{
+  margin:0 0 5px; font-family:var(--sans); font-size:11px;
+  letter-spacing:.08em; color:var(--ink-faint); font-weight:600;
+}
+.aside ul{margin:0; padding-left:1.1em; font-size:12.5px; color:var(--ink-soft); line-height:1.5}
+.aside li{margin:2px 0}
+.model{
+  display:flex; align-items:baseline; flex-wrap:wrap; gap:8px;
+  margin-bottom:5px;
+}
+.model .name{
+  font-family:var(--sans); font-weight:700; font-size:16.5px;
+  letter-spacing:.01em;
+}
+.model .mult{
+  font-family:var(--sans); font-size:11px; font-weight:600;
+  color:#f7efe0; background:var(--ink-soft);
+  border-radius:3px; padding:1px 6px;
+}
+.model .mult.cheap{background:var(--jade)}
+.model .mult.mid{background:var(--gold)}
+.model .mult.high{background:var(--cinnabar)}
+.model .ctx{
+  font-family:var(--sans); font-size:11.5px; color:var(--ink-faint);
+  margin-left:auto;
+}
+.task{
+  font-size:13.5px; color:var(--ink-soft); line-height:1.55;
+  margin:0;
+}
+.task b{color:var(--ink); font-weight:600}
+.task .warn{
+  display:inline-block; margin-top:5px;
+  font-family:var(--sans); font-size:11.5px; color:var(--cinnabar-dark);
+  background:rgba(161,58,44,.08);
+  border:1px dashed rgba(161,58,44,.32);
+  border-radius:5px; padding:2px 7px;
+}
+
+/* 流程条 */
+.flow{
+  border:1px solid var(--line-strong);
+  border-radius:12px;
+  padding:14px 16px 12px;
+  background:
+    linear-gradient(180deg, rgba(181,138,76,.08), transparent 70%),
+    #fffdf7;
+  margin:4px 0 14px;
+}
+.flow h2{
+  margin:0 0 10px; font-family:var(--display);
+  font-size:16px; letter-spacing:.1em; font-weight:600;
+  color:var(--ink);
+}
+.flow h2 small{
+  font-family:var(--sans); font-size:11px; color:var(--ink-faint);
+  letter-spacing:0; margin-left:8px; font-weight:400;
+}
+.steps{display:flex; align-items:stretch; gap:0; flex-wrap:wrap}
+.step{
+  flex:1 1 0; min-width:150px;
+  padding:8px 12px 9px;
+  border-left:3px solid var(--line-strong);
+  position:relative;
+}
+.step:first-child{border-left:0}
+.step .k{
+  font-family:var(--display); font-size:13px; color:var(--cinnabar);
+  letter-spacing:.14em;
+}
+.step .m{
+  font-family:var(--sans); font-weight:700; font-size:14.5px;
+  margin:2px 0 1px;
+}
+.step .d{font-size:12px; color:var(--ink-soft); line-height:1.45}
+.step::after{
+  content:"→"; position:absolute; right:-9px; top:50%;
+  transform:translateY(-50%);
+  font-family:var(--sans); color:var(--gold); font-size:16px;
+  background:#fffdf7; padding:0 1px;
+}
+.step:last-child::after{content:""}
+
+/* 禁区 */
+.guard{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+}
+.guard div{
+  border:1px solid rgba(161,58,44,.28);
+  background:rgba(161,58,44,.055);
+  border-radius:8px;
+  padding:8px 10px 9px;
+  font-family:var(--sans); font-size:11.8px; line-height:1.45;
+  color:var(--ink-soft);
+}
+.guard b{color:var(--cinnabar-dark); font-weight:700; display:block; margin-bottom:2px; font-size:12px}
+
+.foot{
+  margin-top:16px; padding-top:10px;
+  border-top:1px solid var(--line);
+  display:flex; flex-wrap:wrap; gap:6px 18px;
+  font-family:var(--sans); font-size:10.8px; color:var(--ink-faint);
+}
+.foot .sp{margin-left:auto}
+
+@media (max-width:760px){
+  .card{padding:24px 18px 20px}
+  .rows{grid-template-columns:1fr}
+  .row:nth-child(odd){border-right:0}
+  .split{grid-template-columns:1fr; gap:10px}
+  .aside{border-left:0; border-top:1px dashed var(--line-strong); padding-left:0; padding-top:8px}
+  .guard{grid-template-columns:1fr 1fr}
+  .step::after{content:""}
+  .step{border-left-width:0; border-top:2px solid var(--line); padding-left:0}
+}
+
+@media print{
+  @page{size:A4 portrait; margin:6mm}
+  body{background:#fff; padding:0; font-size:11.5px}
+  *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  .card{box-shadow:none; border-color:#ccc; max-width:none; padding:12px 14px; zoom:.86}
+  .card::after{display:none}
+  .legend{display:none}
+  .section,.flow,.guard div{break-inside:avoid}
+  .section{margin-bottom:8px}
+  .section-head{padding:7px 14px 6px}
+  .head{margin-bottom:2px}
+  .titles h1{font-size:25px}
+  .rule{margin:8px 0 10px}
+  .legend{margin:-4px 0 10px}
+  .row{padding:8px 14px 9px}
+  .flow{padding:9px 14px 7px; margin-bottom:8px}
+  .step{padding:6px 10px 7px}
+  .guard div{padding:7px 9px 8px}
+  .foot{margin-top:8px; padding-top:6px}
+}
+</style>
+</head>
+<body>
+<main class="card">
+
+  <div class="head">
+    <div class="seal">汉</div>
+    <div class="titles">
+      <h1>任务模型速查卡</h1>
+      <div class="sub">汉末三国手册 · 写 / 审 / 图 三线分工 · <b>Qoder 内置模型</b>（2026-12-01 实测目录，无需自备 API）</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="legend">
+    <span><i style="background:var(--jade)"></i>写：内容与制图</span>
+    <span><i style="background:var(--cinnabar)"></i>审：一致性 / 史实 / 视觉</span>
+    <span><i style="background:var(--gold)"></i>图：导出图复核</span>
+    <span>倍率 = Credits 消耗倍数</span>
+    <span>上下限 = 单次输入上限</span>
+  </div>
+
+  <!-- 写 -->
+  <section class="section">
+    <div class="section-head">
+      <span class="tag tag-write">写</span>
+      <span class="desc">正文、年表、地图标注、版式代码 —— 同一模型一路做完，不换模</span>
+      <span class="no">一</span>
+    </div>
+    <div class="rows">
+      <div class="row full">
+        <div class="split">
+          <div>
+            <div class="model">
+              <span class="name">Qwen4-Max</span>
+              <span class="mult mid">0.4x</span>
+              <span class="ctx">输入 1M · 上下文 1M</span>
+            </div>
+            <p class="task">
+              <b>条目正文、年表文字、地图标注文案、HTML / SVG 地图成品。</b>
+              长文与前端代码都强；整册喂前把上下文调到 1M（默认 200K），不必切块。
+              <br><span class="warn">制图与写稿同一模型，少切一次</span>
+            </p>
+          </div>
+          <div class="aside">
+            <h4>一次成稿要求</h4>
+            <ul>
+              <li>每条结论能回到具体来源</li>
+              <li>演义与正史分层标注</li>
+              <li>地名沿革以核对后的条目为准</li>
+              <li>存疑进附录，不静默删除</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 审 -->
+  <section class="section">
+    <div class="section-head">
+      <span class="tag tag-review">审</span>
+      <span class="desc">拆两层：先查“前后矛盾”，再查“史实对不对”，不要混在一起</span>
+      <span class="no">二</span>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div class="model">
+          <span class="name">DeepSeek-Flash</span>
+          <span class="mult cheap">0.1x</span>
+          <span class="ctx">输入 1M</span>
+        </div>
+        <p class="task">
+          <b>一致性：</b>生卒年矛盾、人名/地名别称混用、编号断档、条目互引错位。
+          <br><span class="warn">只查一致性，不判史实对错</span>
+        </p>
+      </div>
+      <div class="row">
+        <div class="model">
+          <span class="name">Kimi-K3.1-Pro</span>
+          <span class="mult high">1.0x</span>
+          <span class="ctx">输入 180K</span>
+        </div>
+        <p class="task">
+          <b>史实核对：</b>多源冲突、纪年与地理争议、疑难人物与事件。
+          常规条目用 Qwen4-Max 即可，只有争议条目上 Kimi。
+          <br><span class="warn">180K 上限，整册分块喂</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图 -->
+  <section class="section">
+    <div class="section-head">
+      <span class="tag tag-visual">图</span>
+      <span class="desc">看导出图：标注遮挡、层级、断行</span>
+      <span class="no">三</span>
+    </div>
+    <div class="rows">
+      <div class="row full">
+        <div class="split">
+          <div>
+            <div class="model">
+              <span class="name">GLM-5.4</span>
+              <span class="mult high">0.8x</span>
+              <span class="ctx">输入 180K</span>
+            </div>
+            <p class="task">
+              <b>复核导出图。</b>目录未标视觉能力，首次先拿一张图试；识不了换 Efficient（免费多模态），再不行用 Qwen4-Max 代看。
+              <br><span class="warn">先试一张，别整批押上</span>
+            </p>
+          </div>
+          <div class="aside">
+            <h4>看图四项</h4>
+            <ul>
+              <li>标注遮挡地名、路线</li>
+              <li>层级压盖与前后关系</li>
+              <li>断行孤字、字号失衡</li>
+              <li>图例、比例尺、指北针齐全</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <div class="flow">
+    <h2>跑法 <small>全程只切三次模型</small></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="k">第一段</div>
+        <div class="m">Qwen4-Max</div>
+        <div class="d">写条目 + 出地图成品</div>
+      </div>
+      <div class="step">
+        <div class="k">第二段</div>
+        <div class="m">DeepSeek-Flash</div>
+        <div class="d">全量扫一致性，出问题清单</div>
+      </div>
+      <div class="step">
+        <div class="k">第三段</div>
+        <div class="m">Kimi-K3.1-Pro</div>
+        <div class="d">只核清单里的存疑条目</div>
+      </div>
+      <div class="step">
+        <div class="k">收尾</div>
+        <div class="m">GLM / Efficient</div>
+        <div class="d">导出图看一遍，重导</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 禁区 -->
+  <div class="guard">
+    <div><b>无自动换模</b>按角色的自动路由不存在，阶段之间只能手动切。</div>
+    <div><b>别让 Flash 判史实</b>知识弱，会编；它只做一致性。</div>
+    <div><b>别整册塞 Kimi / GLM</b>输入 180K，超了直接截断。</div>
+    <div><b>别用 Step-5 写整册</b>输出有上限，长文不可靠。</div>
+  </div>
+
+  <div class="foot">
+    <span>模型目录：Qoder getModels 实测</span>
+    <span>Auto 0.3x（黑盒路由，不指定角色）</span>
+    <span class="sp">2026-12-01 · 汉末三国手册项目</span>
+  </div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<svg viewBox="0 0 1040 680" role="img" aria-label="察举、征辟、九品中正三条选官通道流程图">
+  <defs>
+    <marker id="xj-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+    <style>
+      .ch-title { font-family: var(--display); font-size: 20px; fill: var(--ink); letter-spacing: 0.08em; }
+      .ch-tag { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); letter-spacing: 0.08em; }
+      .ch-tag.new { fill: var(--cinnabar); }
+      .bt { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .bs { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
+      .flow { fill: none; stroke: var(--line-strong); stroke-width: 1.3; color: var(--line-strong); marker-end: url(#xj-ar); }
+      .steplbl { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+      .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
+      .bmap .src { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
+      .divider { stroke: var(--line-strong); stroke-width: 1.2; stroke-dasharray: 5 6; }
+      .bx-out { fill: rgba(53,89,77,0.08); stroke: var(--jade); stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="640" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">选举三通道：谁举荐，凭什么，出路在哪</text>
+    <text x="44" y="80" class="b-sub">汉制两扇门，魏制加一扇；三扇门的钥匙都在别人手里</text>
+
+    <line x1="660" y1="118" x2="660" y2="452" class="divider"/>
+
+    <!-- 列题 -->
+    <text x="30" y="128" class="ch-title">察举</text>
+    <text x="30" y="148" class="ch-tag">郡国与公卿举荐 · 汉制主干</text>
+
+    <text x="350" y="128" class="ch-title">征辟</text>
+    <text x="350" y="148" class="ch-tag">皇帝下诏与官府自用 · 汉制辅线</text>
+
+    <text x="670" y="128" class="ch-title">九品中正</text>
+    <text x="670" y="148" class="ch-tag new">220 曹丕即魏王位 · 魏制新门</text>
+
+    <!-- 第一步 -->
+    <rect x="30" y="166" width="300" height="80" rx="7" class="bx"/>
+    <text x="44" y="192" class="bt">郡国岁举孝廉</text>
+    <text x="44" y="212" class="bs">按口二十万举一人；边郡有优抚</text>
+    <text x="44" y="232" class="bs">公卿、州牧另举茂才，名额少而重</text>
+
+    <rect x="350" y="166" width="300" height="80" rx="7" class="bx"/>
+    <text x="364" y="192" class="bt">征召与辟除</text>
+    <text x="364" y="212" class="bs">征：皇帝下诏，公车迎送，不应亦成名</text>
+    <text x="364" y="232" class="bs">辟：公府、州郡、将军府自行召用</text>
+
+    <rect x="670" y="166" width="300" height="80" rx="7" class="bx"/>
+    <text x="684" y="192" class="bt">州郡中正品评</text>
+    <text x="684" y="212" class="bs">郡置中正、州置大中正，多本地籍京官兼任</text>
+    <text x="684" y="232" class="bs">看家世、德行、才能，采乡论与清议</text>
+
+    <path d="M180 246 V272" class="flow"/>
+    <text x="190" y="264" class="steplbl">复核 · 对策射策（132 年起加考试）</text>
+    <path d="M500 246 V272" class="flow"/>
+    <text x="510" y="264" class="steplbl">入府为掾属，称「故吏」</text>
+    <path d="M820 246 V272" class="flow"/>
+    <text x="830" y="264" class="steplbl">定乡品，报司徒府与吏部</text>
+
+    <!-- 第二步 -->
+    <rect x="30" y="274" width="300" height="72" rx="7" class="bx"/>
+    <text x="44" y="300" class="bt">朝廷授郎</text>
+    <text x="44" y="320" class="bs">举中者多入郎署，成为候选官员</text>
+    <text x="44" y="338" class="bs">郎官再迁，是士人仕途的标准起点</text>
+
+    <rect x="350" y="274" width="300" height="72" rx="7" class="bx"/>
+    <text x="364" y="300" class="bt">府主与故吏绑定</text>
+    <text x="364" y="320" class="bs">举主死则服丧，政治上是天然同盟</text>
+    <text x="364" y="338" class="bs">霸府辟召最盛：先入霸府，再入朝廷</text>
+
+    <rect x="670" y="274" width="300" height="72" rx="7" class="bx"/>
+    <text x="684" y="300" class="bt">乡品九等</text>
+    <text x="684" y="320" class="bs">上上至下下；与官品不是一回事</text>
+    <text x="684" y="338" class="bs">乡品定起家资格，官品定职位高低</text>
+
+    <path d="M180 346 V372" class="flow"/>
+    <text x="190" y="364" class="steplbl">迁转</text>
+    <path d="M500 346 V372" class="flow"/>
+    <text x="510" y="364" class="steplbl">高第者迁</text>
+    <path d="M820 346 V372" class="flow"/>
+    <text x="830" y="364" class="steplbl">吏部据品授官</text>
+
+    <!-- 第三步：出路 -->
+    <rect x="30" y="374" width="300" height="72" rx="7" class="bx-out"/>
+    <text x="44" y="400" class="bt">县令长 · 尚书郎</text>
+    <text x="44" y="420" class="bs">孝廉出身者的标准去处</text>
+    <text x="44" y="438" class="bs">汉末名额被大族与举主瓜分</text>
+
+    <rect x="350" y="374" width="300" height="72" rx="7" class="bx-out"/>
+    <text x="364" y="400" class="bt">尚书郎 · 县令</text>
+    <text x="364" y="420" class="bs">公府掾属高第者的升迁路线</text>
+    <text x="364" y="438" class="bs">曹操辟司马懿为文学掾，即此途</text>
+
+    <rect x="670" y="374" width="300" height="72" rx="7" class="bx-out"/>
+    <text x="684" y="400" class="bt">起家官（清官 / 浊官）</text>
+    <text x="684" y="420" class="bs">品高者起家清官，品低者沉滞下僚</text>
+    <text x="684" y="438" class="bs">门第渐压德行，寒门难得高品</text>
+
+    <!-- 侧门 -->
+    <rect x="30" y="470" width="940" height="52" rx="7" class="bx bx-dash"/>
+    <text x="44" y="492" class="bt">侧门 · 任子</text>
+    <text x="44" y="512" class="bs">二千石任职满三年，可任子弟一人为郎——高门子弟的保底通道；袁氏、杨氏四世三公，子弟多由任子与辟召入仕。</text>
+
+    <!-- 注 -->
+    <text x="44" y="552" class="note">三条通道的共同点：都得有人替你说话——举主、府主、中正；名声是共同的货币。</text>
+    <text x="44" y="578" class="note">汉末：举主与被举者结成「门生故吏」，选举成了结党工具；童谣讥之「举孝廉，父别居」。</text>
+    <text x="44" y="604" class="note">魏晋：中正渐被大族把持，门第压倒德行——「上品无寒门，下品无势族」。</text>
+    <text x="44" y="636" class="src">据《后汉书·百官志》《左雄传》《许劭传》；《三国志·魏书·陈群传》；《晋书·刘毅传》。乡论、月旦评为舆论侧线，不另立通道。</text>
+  </g>
+</svg>

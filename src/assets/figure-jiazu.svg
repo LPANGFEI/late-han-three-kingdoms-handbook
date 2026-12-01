@@ -1,0 +1,149 @@
+<svg viewBox="0 0 1040 800" role="img" aria-label="汉末家族、婚姻与乡党网络：汝南袁氏、弘农杨氏、颍川荀钟陈、河内司马氏、江东顾陆朱张">
+  <defs>
+    <style>
+      .bmap .framex { fill: rgba(181,138,76,0.05); stroke: var(--line-strong); stroke-width: 1.4; }
+      .bmap .card { fill: rgba(181,138,76,0.04); stroke: var(--line-strong); stroke-width: 1; }
+      .bmap .pt { font-family: var(--display); font-size: 17px; fill: var(--ink); letter-spacing: .04em; }
+      .bmap .ps { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
+      .bmap .node { fill: var(--paper-light); stroke: var(--line-strong); stroke-width: 1.1; }
+      .bmap .nm { font-family: var(--serif); font-size: 11.5px; fill: var(--ink); }
+      .bmap .sm { font-family: var(--sans); font-size: 9px; fill: var(--ink-faint); }
+      .bmap .ln { fill: none; stroke: var(--line-strong); stroke-width: 1.2; }
+      .bmap .marr { fill: none; stroke: #a13a2c; stroke-width: 1.4; stroke-dasharray: 5 3; }
+      .bmap .town { fill: none; stroke: #35594d; stroke-width: 1.4; stroke-dasharray: 5 3; }
+  .bmap .lord { fill: none; stroke: #4a6fa5; stroke-width: 1.4; stroke-dasharray: 2 3; }
+      .bmap .el { font-family: var(--sans); font-size: 9.5px; fill: var(--ink-faint); }
+      .bmap .el.r { fill: #76271f; }
+      .bmap .el.g { fill: #35594d; }
+      .bmap .note { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="760" rx="10" class="framex"/>
+    <text x="44" y="56" class="b-title">家族、婚姻与乡党：四组网络</text>
+    <text x="44" y="80" class="b-sub">实线为世系，绛色虚线为婚姻，青色虚线为乡党或举荐，蓝色点线为君臣；只列主干，不画全谱</text>
+
+    <!-- A 袁杨 -->
+    <g transform="translate(30,110)">
+      <rect x="0" y="0" width="480" height="300" rx="8" class="card"/>
+      <text x="16" y="26" class="pt">汝南袁氏 · 弘农杨氏</text>
+      <text x="16" y="42" class="ps">四世三公，两族联姻；联姻不等于同阵营</text>
+
+      <rect x="20" y="55" width="92" height="30" rx="4" class="node"/><text x="66" y="74" class="nm" text-anchor="middle">袁安</text>
+      <rect x="20" y="90" width="92" height="30" rx="4" class="node"/><text x="66" y="109" class="nm" text-anchor="middle">袁敞</text>
+      <rect x="20" y="125" width="92" height="30" rx="4" class="node"/><text x="66" y="144" class="nm" text-anchor="middle">袁汤</text>
+      <rect x="20" y="160" width="92" height="30" rx="4" class="node"/><text x="66" y="179" class="nm" text-anchor="middle">袁逢</text>
+      <rect x="20" y="195" width="92" height="30" rx="4" class="node"/><text x="66" y="214" class="nm" text-anchor="middle">袁绍</text>
+      <rect x="130" y="195" width="92" height="30" rx="4" class="node"/><text x="176" y="214" class="nm" text-anchor="middle">袁术</text>
+      <text x="66" y="238" class="sm" text-anchor="middle">绍出继袁成</text>
+      <text x="120" y="74" class="sm">四世三公</text>
+
+      <rect x="270" y="60" width="92" height="30" rx="4" class="node"/><text x="316" y="79" class="nm" text-anchor="middle">杨震</text>
+      <rect x="270" y="105" width="92" height="30" rx="4" class="node"/><text x="316" y="124" class="nm" text-anchor="middle">杨秉</text>
+      <rect x="270" y="150" width="92" height="30" rx="4" class="node"/><text x="316" y="169" class="nm" text-anchor="middle">杨赐</text>
+      <rect x="270" y="195" width="92" height="30" rx="4" class="node"/><text x="316" y="214" class="nm" text-anchor="middle">杨彪</text>
+      <rect x="270" y="240" width="92" height="30" rx="4" class="node"/><text x="316" y="259" class="nm" text-anchor="middle">杨修</text>
+      <text x="370" y="74" class="sm">四世三公</text>
+
+      <path d="M66 85 V90 M66 120 V125 M66 155 V160 M66 190 V192 H176 V195 M316 90 V105 M316 135 V150 M316 180 V195 M316 225 V240" class="ln"/>
+      <path d="M222 210 H270" class="marr"/>
+      <text x="246" y="204" class="el r" text-anchor="middle">婚亲</text>
+    </g>
+
+    <!-- B 颍川 -->
+    <g transform="translate(530,110)">
+      <rect x="0" y="0" width="480" height="300" rx="8" class="card"/>
+      <text x="16" y="26" class="pt">颍川：荀 · 钟 · 陈</text>
+      <text x="16" y="42" class="ps">同郡乡党，互为婚姻与举荐</text>
+
+      <rect x="20" y="60" width="92" height="30" rx="4" class="node"/><text x="66" y="79" class="nm" text-anchor="middle">荀淑</text>
+      <rect x="20" y="105" width="92" height="30" rx="4" class="node"/><text x="66" y="124" class="nm" text-anchor="middle">荀绲</text>
+      <rect x="115" y="105" width="92" height="30" rx="4" class="node"/><text x="161" y="124" class="nm" text-anchor="middle">荀爽</text>
+      <rect x="210" y="105" width="92" height="30" rx="4" class="node"/><text x="256" y="124" class="nm" text-anchor="middle">荀谌</text>
+      <rect x="20" y="150" width="92" height="30" rx="4" class="node"/><text x="66" y="169" class="nm" text-anchor="middle">荀彧</text>
+      <rect x="115" y="150" width="92" height="30" rx="4" class="node"/><text x="161" y="169" class="nm" text-anchor="middle">荀攸</text>
+      <text x="161" y="188" class="sm" text-anchor="middle">族侄</text>
+      <rect x="20" y="195" width="92" height="30" rx="4" class="node"/><text x="66" y="214" class="nm" text-anchor="middle">荀恽</text>
+      <rect x="20" y="240" width="92" height="30" rx="4" class="node"/><text x="66" y="259" class="nm" text-anchor="middle">荀霬</text>
+
+      <rect x="290" y="60" width="92" height="30" rx="4" class="node"/><text x="336" y="79" class="nm" text-anchor="middle">钟皓</text>
+      <rect x="290" y="95" width="92" height="30" rx="4" class="node"/><text x="336" y="114" class="nm" text-anchor="middle">钟迪</text>
+      <rect x="290" y="130" width="92" height="30" rx="4" class="node"/><text x="336" y="149" class="nm" text-anchor="middle">钟繇</text>
+      <rect x="290" y="165" width="92" height="30" rx="4" class="node"/><text x="336" y="184" class="nm" text-anchor="middle">钟会</text>
+
+      <rect x="386" y="60" width="92" height="30" rx="4" class="node"/><text x="432" y="79" class="nm" text-anchor="middle">陈寔</text>
+      <rect x="386" y="105" width="92" height="30" rx="4" class="node"/><text x="432" y="124" class="nm" text-anchor="middle">陈纪</text>
+      <rect x="386" y="150" width="92" height="30" rx="4" class="node"/><text x="432" y="169" class="nm" text-anchor="middle">陈群</text>
+
+      <path d="M66 90 V97 H161 V105 M66 97 H256 V105 M66 135 V150 M336 90 V95 M336 125 V130 M336 160 V165 M432 90 V105 M432 135 V150 M66 180 V195 M66 225 V240" class="ln"/>
+      <path d="M112 75 H290" class="town"/>
+      <text x="200" y="69" class="el g" text-anchor="middle">乡党</text>
+      <path d="M112 210 H210" class="marr"/>
+      <rect x="210" y="195" width="120" height="30" rx="4" class="node"/><text x="270" y="214" class="nm" text-anchor="middle">安阳公主（曹）</text>
+      <text x="150" y="204" class="el r" text-anchor="middle">婚</text>
+    </g>
+
+    <!-- C 司马 -->
+    <g transform="translate(30,430)">
+      <rect x="0" y="0" width="480" height="300" rx="8" class="card"/>
+      <text x="16" y="26" class="pt">河内司马氏</text>
+      <text x="16" y="42" class="ps">八达 → 懿 → 师／昭 → 炎；婚姻与军功并行</text>
+
+      <rect x="20" y="60" width="92" height="30" rx="4" class="node"/><text x="66" y="79" class="nm" text-anchor="middle">司马防</text>
+      <rect x="20" y="110" width="92" height="30" rx="4" class="node"/><text x="66" y="129" class="nm" text-anchor="middle">司马朗</text>
+      <rect x="115" y="110" width="92" height="30" rx="4" class="node"/><text x="161" y="129" class="nm" text-anchor="middle">司马懿</text>
+      <rect x="210" y="110" width="92" height="30" rx="4" class="node"/><text x="256" y="129" class="nm" text-anchor="middle">司马孚</text>
+      <rect x="60" y="160" width="92" height="30" rx="4" class="node"/><text x="106" y="179" class="nm" text-anchor="middle">司马师</text>
+      <rect x="160" y="160" width="92" height="30" rx="4" class="node"/><text x="206" y="179" class="nm" text-anchor="middle">司马昭</text>
+      <rect x="110" y="250" width="92" height="30" rx="4" class="node"/><text x="156" y="269" class="nm" text-anchor="middle">司马炎</text>
+
+      <rect x="10" y="210" width="110" height="30" rx="4" class="node"/><text x="65" y="229" class="nm" text-anchor="middle">夏侯徽</text>
+      <rect x="250" y="210" width="110" height="30" rx="4" class="node"/><text x="305" y="229" class="nm" text-anchor="middle">王元姬</text>
+      <text x="250" y="258" class="sm">司马氏女嫁荀霬</text>
+
+      <path d="M66 90 V100 H161 V110 M66 100 H256 V110 M161 140 V150 H106 V160 M161 150 H206 V160 M206 190 V200 H156 V250" class="ln"/>
+      <path d="M106 210 V190" class="marr"/>
+      <text x="116" y="203" class="el r">婚</text>
+      <path d="M305 210 V200 H206 V190" class="marr"/>
+      <text x="318" y="203" class="el r">婚</text>
+    </g>
+
+    <!-- D 江东 -->
+    <g transform="translate(530,430)">
+      <rect x="0" y="0" width="480" height="300" rx="8" class="card"/>
+      <text x="16" y="26" class="pt">江东：顾陆朱张与孙氏</text>
+      <text x="16" y="42" class="ps">婚姻换支持；二宫之争见分晓</text>
+
+      <rect x="170" y="55" width="140" height="32" rx="4" class="node"/><text x="240" y="75" class="nm" text-anchor="middle">孙策 · 孙权</text>
+      <rect x="20" y="120" width="100" height="30" rx="4" class="node"/><text x="70" y="139" class="nm" text-anchor="middle">顾雍</text>
+      <rect x="130" y="120" width="100" height="30" rx="4" class="node"/><text x="180" y="139" class="nm" text-anchor="middle">陆逊</text>
+      <rect x="240" y="120" width="100" height="30" rx="4" class="node"/><text x="290" y="139" class="nm" text-anchor="middle">朱据</text>
+      <rect x="350" y="120" width="100" height="30" rx="4" class="node"/><text x="400" y="139" class="nm" text-anchor="middle">张温</text>
+      <rect x="130" y="180" width="100" height="30" rx="4" class="node"/><text x="180" y="199" class="nm" text-anchor="middle">陆抗</text>
+      <text x="20" y="105" class="sm">吴郡四姓</text>
+
+      <path d="M240 87 V105 H70 V120" class="lord"/>
+      <path d="M240 87 V105 H180 V120 M240 105 H290 V120" class="marr"/>
+      <path d="M240 105 H400 V120" class="town"/>
+      <path d="M180 150 V180" class="ln"/>
+      <text x="120" y="100" class="el">丞相</text>
+      <text x="196" y="100" class="el r">婚</text>
+      <text x="300" y="100" class="el r">婚</text>
+      <text x="404" y="100" class="el g">使蜀</text>
+    </g>
+
+    <!-- 图例 -->
+    <g transform="translate(44,748)">
+      <line x1="0" y1="0" x2="40" y2="0" class="ln"/>
+      <text x="50" y="4" class="note">世系</text>
+      <line x1="130" y1="0" x2="170" y2="0" class="marr"/>
+      <text x="180" y="4" class="note">婚姻</text>
+      <line x1="260" y1="0" x2="300" y2="0" class="town"/>
+      <text x="310" y="4" class="note">乡党／举荐</text>
+      <line x1="430" y1="0" x2="470" y2="0" class="lord"/>
+      <text x="480" y="4" class="note">君臣</text>
+    </g>
+    <text x="44" y="772" class="note">只列主干，不画全谱；婚姻线只标可考者。据《后汉书》《三国志》《晋书》诸传。</text>
+  </g>
+</svg>

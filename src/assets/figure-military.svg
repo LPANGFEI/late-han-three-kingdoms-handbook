@@ -1,0 +1,96 @@
+<svg viewBox="0 0 1040 600" role="img" aria-label="汉末三国军职体系示意图">
+  <defs>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- 皇帝 -->
+  <rect x="310" y="10" width="160" height="44" rx="6" class="bx bx-king"/>
+  <text x="390" y="38" class="lbl" text-anchor="middle">皇　帝</text>
+
+  <path d="M390 54 V70" class="ln"/>
+
+  <!-- 大将军 -->
+  <rect x="240" y="70" width="300" height="52" rx="6" class="bx bx-key"/>
+  <text x="390" y="93" class="lbl" text-anchor="middle">大将军</text>
+  <text x="390" y="111" class="sm" text-anchor="middle">比公者四之首 · 开府 · 营五部</text>
+
+  <path d="M390 122 V140 M115 140 H585 M115 140 V150 M350 140 V150 M585 140 V150" class="ln"/>
+
+  <!-- 骠骑 车骑 卫 -->
+  <rect x="20" y="150" width="190" height="50" rx="6" class="bx"/>
+  <text x="115" y="171" class="lbl" text-anchor="middle">骠骑将军</text>
+  <text x="115" y="189" class="sm" text-anchor="middle">位次丞相</text>
+
+  <rect x="255" y="150" width="190" height="50" rx="6" class="bx"/>
+  <text x="350" y="171" class="lbl" text-anchor="middle">车骑将军</text>
+  <text x="350" y="189" class="sm" text-anchor="middle">位次上卿</text>
+
+  <rect x="490" y="150" width="190" height="50" rx="6" class="bx"/>
+  <text x="585" y="171" class="lbl" text-anchor="middle">卫将军</text>
+  <text x="585" y="189" class="sm" text-anchor="middle">典京师兵卫</text>
+
+  <path d="M115 200 V216 M350 200 V216 M585 200 V216 M60 216 H640" class="ln"/>
+  <path d="M350 216 V230" class="ln arw"/>
+
+  <!-- 四方将军 -->
+  <rect x="60" y="230" width="660" height="46" rx="6" class="bx"/>
+  <text x="390" y="258" class="lbl" text-anchor="middle">前将军 · 后将军 · 左将军 · 右将军</text>
+
+  <path d="M390 276 V304" class="ln arw"/>
+
+  <!-- 四征 四镇 四安 四平 -->
+  <rect x="40" y="304" width="150" height="50" rx="6" class="bx"/>
+  <text x="115" y="325" class="lbl" text-anchor="middle">四征</text>
+  <text x="115" y="343" class="sm" text-anchor="middle">东西南北</text>
+
+  <rect x="210" y="304" width="150" height="50" rx="6" class="bx"/>
+  <text x="285" y="325" class="lbl" text-anchor="middle">四镇</text>
+  <text x="285" y="343" class="sm" text-anchor="middle">东西南北</text>
+
+  <rect x="380" y="304" width="150" height="50" rx="6" class="bx"/>
+  <text x="455" y="325" class="lbl" text-anchor="middle">四安</text>
+  <text x="455" y="343" class="sm" text-anchor="middle">魏初置</text>
+
+  <rect x="550" y="304" width="150" height="50" rx="6" class="bx"/>
+  <text x="625" y="325" class="lbl" text-anchor="middle">四平</text>
+  <text x="625" y="343" class="sm" text-anchor="middle">止于丧乱</text>
+
+  <path d="M390 354 V382" class="ln arw"/>
+
+  <!-- 杂号 -->
+  <rect x="60" y="382" width="660" height="46" rx="6" class="bx bx-dash"/>
+  <text x="390" y="410" class="lbl" text-anchor="middle">杂号将军（无员，事讫即罢）</text>
+
+  <path d="M390 428 V452" class="ln arw"/>
+  <path d="M140 452 H600 M140 452 V464 M370 452 V464 M600 452 V464" class="ln"/>
+
+  <!-- 中郎将 校尉 都尉 -->
+  <rect x="40" y="464" width="200" height="46" rx="6" class="bx"/>
+  <text x="140" y="492" class="sml" text-anchor="middle">中郎将 · 比二千石</text>
+
+  <rect x="270" y="464" width="200" height="46" rx="6" class="bx"/>
+  <text x="370" y="492" class="sml" text-anchor="middle">校尉 · 比二千石</text>
+
+  <rect x="500" y="464" width="200" height="46" rx="6" class="bx"/>
+  <text x="600" y="492" class="sml" text-anchor="middle">都尉 · 比二千石</text>
+
+  <!-- 右侧：另三条线 -->
+  <text x="790" y="132" class="rowlab">另三条线</text>
+
+  <rect x="780" y="148" width="240" height="70" rx="6" class="bx bx-dash"/>
+  <text x="900" y="172" class="sml" text-anchor="middle">禁军：中领军 · 中护军</text>
+  <text x="900" y="192" class="sm" text-anchor="middle">曹操霸府私置，后转正</text>
+
+  <rect x="780" y="240" width="240" height="70" rx="6" class="bx bx-dash"/>
+  <text x="900" y="264" class="sml" text-anchor="middle">方面：都督 · 大都督</text>
+  <text x="900" y="284" class="sm" text-anchor="middle">黄初三年（公元 222 年）始置</text>
+
+  <rect x="780" y="332" width="240" height="70" rx="6" class="bx bx-dash"/>
+  <text x="900" y="356" class="sml" text-anchor="middle">监督与授权：监军 · 假节</text>
+  <text x="900" y="376" class="sm" text-anchor="middle">差遣，权随授权，不随品秩</text>
+
+  <text x="20" y="556" class="note">位次示意图：箭头只表高低，不表统属；重号与杂号无严格法定分界。</text>
+  <text x="20" y="576" class="note">建安十三年（公元 208 年）罢三公、置丞相，军权随之中枢化；黄初三年（公元 222 年）始置都督诸州军事。</text>
+</svg>

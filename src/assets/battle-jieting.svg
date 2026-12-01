@@ -1,0 +1,116 @@
+<svg viewBox="0 0 1040 640" role="img" aria-label="街亭之战示意图：228 年马谡舍水上山，张郃断汲道">
+  <defs>
+    <marker id="jt-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+    </marker>
+    <marker id="jt-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+    </marker>
+    <marker id="jt-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7d7566"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#jt-red); }
+      .bmap .route-blue { marker-end: url(#jt-blue); }
+      .bmap .route-gray { fill: none; stroke: #7d7566; stroke-width: 2.2; stroke-dasharray: 7 5; marker-end: url(#jt-gray); }
+      .bmap .resp { fill: none; stroke: var(--cinnabar); stroke-width: 1.5; }
+      .bmap .mtnfill { fill: #8a7a5a; opacity: .12; }
+      .bmap .spring { fill: #5b8ba5; }
+      .bmap .sm2 { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="540" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">街亭之战</text>
+    <text x="44" y="80" class="b-sub">公元 228 年 · 诸葛亮一出祁山，马谡舍水上山，张郃断汲道</text>
+
+    <!-- 山系 -->
+    <path d="M240 470 L270 440 L300 468 L330 442 L360 470 L392 446 L424 472 L456 448 L488 474 L520 450 L552 476 L584 452 L616 470" class="mtn"/>
+    <path d="M240 486 L272 458 L304 484 L336 460 L368 486 L400 462 L432 488 L464 464 L496 490 L528 466 L560 492 L592 468 L624 486" class="mtn" opacity=".35"/>
+    <polygon points="240,474 270,440 300,468 330,442 360,470 392,446 424,472 456,448 488,474 520,450 552,476 584,452 616,470 616,500 240,500" class="mtnfill"/>
+    <text x="300" y="510" class="b-sub">秦　岭</text>
+
+    <path d="M655 140 L678 168 L660 196 L684 224 L662 252 L686 280 L664 308 L688 336 L666 360" class="mtn"/>
+    <path d="M676 136 L700 164 L682 192 L706 220 L684 248 L708 276 L686 304 L710 332 L688 356" class="mtn" opacity=".35"/>
+    <text x="700" y="150" class="b-sub" transform="rotate(90 700 150)">陇　山</text>
+
+    <!-- 水道 -->
+    <path d="M320 300 C380 316 430 332 500 320 C600 304 700 292 790 285 C830 282 870 275 900 270" class="water"/>
+    <text x="560" y="306" class="b-sub" fill="#4a7a94">渭　水</text>
+    <path d="M330 548 C420 542 500 526 580 506" class="water2"/>
+    <text x="400" y="562" class="b-sub" fill="#4a7a94">汉　水</text>
+
+    <!-- 街亭山堡 -->
+    <path d="M470 226 L490 202 L510 226 Z" class="mtn"/>
+    <path d="M462 232 L496 232" class="mtn" opacity=".5"/>
+    <circle cx="490" cy="214" r="4" class="city-key"/>
+    <text x="500" y="208" class="city-label key" text-anchor="start">马谡据山</text>
+    <circle cx="470" cy="232" r="3.4" class="spring"/>
+    <text x="456" y="246" class="sm2" text-anchor="end">汲道水源</text>
+
+    <!-- 蜀军 -->
+    <path d="M430 520 C400 490 360 450 330 420" class="route-red"/>
+    <path d="M330 420 C360 390 400 355 430 330" class="route-red"/>
+    <path d="M430 330 C465 305 490 275 498 248" class="route-red route-dash"/>
+    <text x="318" y="432" class="army-label txt-red" text-anchor="end">诸葛亮主力出祁山</text>
+    <text x="438" y="300" class="b-sub txt-red">马谡前军</text>
+
+    <path d="M430 520 C470 505 515 485 540 470" class="route-red route-dash"/>
+    <path d="M540 470 C575 450 600 435 618 424" class="route-red route-dash"/>
+    <text x="586" y="464" class="b-sub txt-red">赵云 · 邓芝疑兵</text>
+
+    <path d="M315 370 C350 420 400 480 428 518" class="route-gray"/>
+    <text x="300" y="404" class="b-sub" text-anchor="end" fill="#6f6759">退汉中</text>
+
+    <!-- 魏军 -->
+    <path d="M900 270 L790 285 L705 255 L520 245" class="route-blue"/>
+    <text x="760" y="238" class="b-sub txt-blue">张郃步骑五万</text>
+
+    <path d="M900 270 C840 320 740 360 660 390 C640 400 628 412 618 424" class="route-blue route-dash"/>
+    <text x="800" y="352" class="b-sub txt-blue">曹真</text>
+
+    <path d="M520 250 C505 246 490 238 478 232" class="route-blue route-dash"/>
+    <text x="566" y="274" class="b-sub txt-blue">断汲道</text>
+
+    <!-- 城戍 -->
+    <circle cx="900" cy="270" r="5" class="city-key"/><text x="912" y="274" class="city-label key">长安</text>
+    <text x="912" y="288" class="city-small">魏明帝西镇</text>
+    <circle cx="790" cy="285" r="4" class="city"/><text x="800" y="289" class="city-label">陈仓</text>
+    <circle cx="705" cy="255" r="4" class="city"/><text x="715" y="259" class="city-label">汧县</text>
+    <circle cx="500" cy="240" r="5.2" class="city-key"/><text x="512" y="246" class="city-label key">街亭</text>
+    <circle cx="430" cy="330" r="4" class="city"/><text x="442" y="334" class="city-label">上邽</text>
+    <circle cx="395" cy="308" r="3.8" class="city"/><text x="412" y="314" class="city-label">冀县</text>
+    <circle cx="330" cy="420" r="4.4" class="city-key"/><text x="340" y="424" class="city-label key">祁山</text>
+    <circle cx="315" cy="370" r="4" class="city"/><text x="303" y="374" class="city-label" text-anchor="end">西县</text>
+    <circle cx="520" cy="150" r="4" class="city"/><text x="530" y="154" class="city-label">安定</text>
+    <circle cx="340" cy="285" r="3.8" class="city"/><text x="328" y="282" class="city-label" text-anchor="end">南安</text>
+    <circle cx="430" cy="520" r="5" class="city-key"/><text x="442" y="524" class="city-label key">汉中</text>
+    <circle cx="540" cy="470" r="3.8" class="city"/><text x="552" y="474" class="city-label">箕谷</text>
+    <circle cx="618" cy="424" r="3.8" class="city"/><text x="630" y="428" class="city-label">斜谷</text>
+
+    <!-- 三郡响应 -->
+    <circle cx="520" cy="150" r="10" class="resp"/>
+    <circle cx="340" cy="285" r="10" class="resp"/>
+    <circle cx="395" cy="308" r="10" class="resp"/>
+    <text x="560" y="176" class="sm2" fill="#76271f">南安、天水、安定三郡响应</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,586)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red"/>
+      <text x="46" y="22" class="b-legend">蜀军行动</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="route-blue"/>
+      <text x="196" y="22" class="b-legend">魏军行动</text>
+      <line x1="300" y1="18" x2="336" y2="18" class="route-blue route-dash"/>
+      <text x="346" y="22" class="b-legend">疑兵／断汲</text>
+      <line x1="450" y1="18" x2="486" y2="18" class="route-gray"/>
+      <text x="496" y="22" class="b-legend">撤退</text>
+      <circle cx="590" cy="18" r="5" class="city-key"/>
+      <text x="602" y="22" class="b-legend">城戍要地</text>
+      <circle cx="710" cy="18" r="8" class="resp"/>
+      <text x="726" y="22" class="b-legend">响应诸葛亮的郡</text>
+    </g>
+    <text x="1000" y="626" text-anchor="end" class="b-note">示意：不按比例。街亭故址有秦安陇城、张家川、略阳等说，图取秦安东北一说。</text>
+  </g>
+</svg>

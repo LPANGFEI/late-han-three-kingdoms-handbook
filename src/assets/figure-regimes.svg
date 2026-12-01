@@ -1,0 +1,113 @@
+<svg viewBox="0 0 1040 540" role="img" aria-label="146—280 年汉、魏、蜀、吴、晋五政权并立时间条">
+  <defs>
+    <style>
+      .bmap .band { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); letter-spacing: .06em; }
+      .bmap .band-sub { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .bmap .phase { fill: rgba(181,138,76,0.06); stroke: var(--line-strong); stroke-width: .9; }
+      .bmap .bar { stroke-width: 1; }
+      .bmap .rname { font-family: var(--display); font-size: 18px; fill: var(--ink); }
+      .bmap .rspan { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .04em; }
+      .bmap .ev { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
+      .bmap .ev b { font-weight: 600; fill: var(--ink); }
+      .bmap .yr { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .bmap .note { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="512" rx="10" class="framex"/>
+    <text x="44" y="56" class="b-title">五个政权的时间条：谁和谁并存多久</text>
+    <text x="44" y="80" class="b-sub">公元 146—280 · 横条长度按年数，错开处就是改朝换代的时刻</text>
+
+    <!-- 阶段带 -->
+    <rect x="130" y="100" width="273" height="34" class="phase"/>
+    <text x="266" y="116" class="band" text-anchor="middle">前史 · 汉室在漏气</text>
+    <text x="266" y="129" class="band-sub" text-anchor="middle">146—189</text>
+
+    <rect x="403" y="100" width="196" height="34" class="phase"/>
+    <text x="501" y="116" class="band" text-anchor="middle">群雄 · 先破后立</text>
+    <text x="501" y="129" class="band-sub" text-anchor="middle">189—220</text>
+
+    <rect x="599" y="100" width="381" height="34" class="phase"/>
+    <text x="789" y="116" class="band" text-anchor="middle">三国与归晋 · 三分与内变</text>
+    <text x="789" y="129" class="band-sub" text-anchor="middle">220—280</text>
+
+    <!-- 汉 -->
+    <rect x="130" y="150" width="469" height="32" rx="4" class="bar" fill="#cbb68f" fill-opacity=".62" stroke="#8a6a44"/>
+    <text x="144" y="164" class="rname">汉</text>
+    <text x="144" y="178" class="rspan">146—220 · 禅魏</text>
+
+    <!-- 魏 -->
+    <rect x="599" y="196" width="292" height="32" rx="4" class="bar" fill="#a13a2c" fill-opacity=".55" stroke="#76271f"/>
+    <text x="611" y="210" class="rname">魏</text>
+    <text x="611" y="224" class="rspan">220—266 · 禅晋</text>
+
+    <!-- 蜀 -->
+    <rect x="606" y="242" width="266" height="32" rx="4" class="bar" fill="#c07a3e" fill-opacity=".55" stroke="#8a5528"/>
+    <text x="618" y="256" class="rname">蜀</text>
+    <text x="618" y="270" class="rspan">221—263 · 亡于魏</text>
+
+    <!-- 吴 -->
+    <rect x="612" y="288" width="368" height="32" rx="4" class="bar" fill="#4f7f74" fill-opacity=".55" stroke="#35594d"/>
+    <rect x="612" y="288" width="44" height="32" rx="4" fill="#4f7f74" fill-opacity=".24"/>
+    <line x1="656" y1="288" x2="656" y2="320" stroke="#35594d" stroke-width="1" stroke-dasharray="3 2"/>
+    <text x="624" y="302" class="rname">吴</text>
+    <text x="624" y="316" class="rspan">221 吴王 · 222 改元 · 229 称帝 · 280 亡</text>
+
+    <!-- 晋 -->
+    <rect x="891" y="334" width="89" height="32" rx="4" class="bar" fill="#a67c3d" fill-opacity=".55" stroke="#7a5a2c"/>
+    <text x="936" y="348" class="rname" text-anchor="middle">晋</text>
+    <text x="936" y="361" class="rspan" text-anchor="middle">266—280</text>
+
+    <!-- 事件轴 -->
+    <line x1="130" y1="392" x2="980" y2="392" stroke="var(--line-strong)" stroke-width="1.2"/>
+
+    <g stroke="var(--line-strong)" stroke-width="1">
+      <line x1="371" y1="384" x2="371" y2="392"/>
+      <line x1="409" y1="392" x2="409" y2="400"/>
+      <line x1="447" y1="384" x2="447" y2="392"/>
+      <line x1="472" y1="392" x2="472" y2="400"/>
+      <line x1="523" y1="384" x2="523" y2="392"/>
+      <line x1="599" y1="392" x2="599" y2="400"/>
+      <line x1="783" y1="384" x2="783" y2="392"/>
+      <line x1="872" y1="392" x2="872" y2="400"/>
+      <line x1="891" y1="384" x2="891" y2="392"/>
+      <line x1="980" y1="392" x2="980" y2="400"/>
+    </g>
+
+    <text x="371" y="378" class="ev" text-anchor="middle"><tspan font-weight="600">184</tspan> 黄巾起</text>
+    <text x="403" y="416" class="ev" text-anchor="end"><tspan font-weight="600">190</tspan> 关东兵起</text>
+    <text x="447" y="378" class="ev" text-anchor="middle"><tspan font-weight="600">196</tspan> 都许</text>
+    <text x="472" y="416" class="ev" text-anchor="middle"><tspan font-weight="600">200</tspan> 官渡</text>
+    <text x="523" y="378" class="ev" text-anchor="middle"><tspan font-weight="600">208</tspan> 赤壁</text>
+    <text x="599" y="416" class="ev" text-anchor="middle"><tspan font-weight="600">220</tspan> 代汉</text>
+    <text x="783" y="378" class="ev" text-anchor="middle"><tspan font-weight="600">249</tspan> 高平陵</text>
+    <text x="872" y="416" class="ev" text-anchor="middle"><tspan font-weight="600">263</tspan> 蜀亡</text>
+    <text x="891" y="378" class="ev" text-anchor="middle"><tspan font-weight="600">266</tspan> 晋代魏</text>
+    <text x="980" y="416" class="ev" text-anchor="end"><tspan font-weight="600">280</tspan> 吴亡</text>
+
+    <!-- 年轴 -->
+    <line x1="130" y1="456" x2="980" y2="456" stroke="var(--line)" stroke-width="1"/>
+    <g stroke="var(--line)" stroke-width="1">
+      <line x1="130" y1="456" x2="130" y2="461"/>
+      <line x1="257" y1="456" x2="257" y2="461"/>
+      <line x1="384" y1="456" x2="384" y2="461"/>
+      <line x1="511" y1="456" x2="511" y2="461"/>
+      <line x1="637" y1="456" x2="637" y2="461"/>
+      <line x1="764" y1="456" x2="764" y2="461"/>
+      <line x1="891" y1="456" x2="891" y2="461"/>
+      <line x1="980" y1="456" x2="980" y2="461"/>
+    </g>
+    <text x="130" y="473" class="yr" text-anchor="start">146</text>
+    <text x="257" y="473" class="yr" text-anchor="middle">166</text>
+    <text x="384" y="473" class="yr" text-anchor="middle">186</text>
+    <text x="511" y="473" class="yr" text-anchor="middle">206</text>
+    <text x="637" y="473" class="yr" text-anchor="middle">226</text>
+    <text x="764" y="473" class="yr" text-anchor="middle">246</text>
+    <text x="891" y="473" class="yr" text-anchor="middle">266</text>
+    <text x="980" y="473" class="yr" text-anchor="end">280</text>
+
+    <text x="44" y="496" class="note">读法：横条只表政权起止，不表疆域；蜀自 221 称帝起，吴自 222 改元黄武起，229 称帝。</text>
+    <text x="44" y="514" class="note">汉 220 禅魏；孙权 221 受魏封吴王；晋代魏按公历为 266。据《后汉书》《三国志》《晋书》诸纪传。</text>
+  </g>
+</svg>

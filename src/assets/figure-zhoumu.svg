@@ -1,0 +1,110 @@
+<svg viewBox="0 0 1040 640" role="img" aria-label="刺史与州牧职权对比，及州郡县三级制形成示意图">
+  <defs>
+    <marker id="zm-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+    <style>
+      .cardhead { font-family: var(--display); font-size: 25px; fill: var(--ink); letter-spacing: 0.1em; }
+      .rank { font-family: var(--sans); font-size: 12px; fill: var(--cinnabar); letter-spacing: 0.06em; }
+      .k { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); letter-spacing: 0.16em; }
+      .v { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
+      .coltitle { font-family: var(--sans); font-size: 13px; fill: var(--jade); letter-spacing: 0.1em; font-weight: 600; }
+      .boxtxt { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .boxsub { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+      .flow { font-family: var(--sans); font-size: 13px; fill: var(--ink-soft); }
+      .bx-dash2 { fill: rgba(53,89,77,0.05); stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 6 4; }
+      .arw-s { fill: none; stroke: var(--line-strong); stroke-width: 1.3; color: var(--line-strong); marker-end: url(#zm-ar); }
+      .arw-d { fill: none; stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 5 4; color: var(--jade); marker-end: url(#zm-ar); }
+      .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
+      .bmap .src { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="600" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">从刺史到州牧：监察官变军阀</text>
+    <text x="44" y="82" class="b-sub">公元 188—189 · 品秩只是幌子，职权才是分水岭</text>
+
+    <!-- 刺史卡 -->
+    <rect x="30" y="112" width="210" height="340" rx="8" class="bx"/>
+    <text x="56" y="152" class="cardhead">刺史</text>
+    <text x="216" y="151" class="rank" text-anchor="end">六百石</text>
+    <line x1="46" y1="168" x2="224" y2="168" class="ln"/>
+    <text x="50" y="196" class="k">性质</text><text x="50" y="216" class="v">监察官，行部郡国</text>
+    <text x="50" y="246" class="k">治所</text><text x="50" y="266" class="v">治所渐固定，八月行部</text>
+    <text x="50" y="296" class="k">兵财</text><text x="50" y="316" class="v">本无兵，汉末渐领兵</text>
+    <text x="50" y="346" class="k">人事</text><text x="50" y="366" class="v">自辟从事，不署郡县</text>
+    <text x="50" y="396" class="k">对象</text><text x="50" y="416" class="v">监察二千石郡守</text>
+
+    <path d="M244 282 H292" class="arw-s"/>
+    <text x="268" y="268" class="k" text-anchor="middle">188</text>
+    <text x="268" y="302" class="k" text-anchor="middle">改置</text>
+
+    <!-- 州牧卡 -->
+    <rect x="300" y="112" width="210" height="340" rx="8" class="bx bx-key"/>
+    <text x="326" y="152" class="cardhead">州牧</text>
+    <text x="486" y="151" class="rank" text-anchor="end">二千石</text>
+    <line x1="316" y1="168" x2="494" y2="168" class="ln"/>
+    <text x="320" y="196" class="k">性质</text><text x="320" y="216" class="v">军政长官，领一州</text>
+    <text x="320" y="246" class="k">治所</text><text x="320" y="266" class="v">有固定治所</text>
+    <text x="320" y="296" class="k">兵财</text><text x="320" y="316" class="v">可募兵、调粮</text>
+    <text x="320" y="346" class="k">人事</text><text x="320" y="366" class="v">可自辟僚属</text>
+    <text x="320" y="396" class="k">依据</text><text x="320" y="416" class="v">刘焉：「镇安方夏」</text>
+
+    <!-- 结构变化 -->
+    <text x="552" y="118" class="coltitle">此前 · 郡县二级</text>
+    <text x="808" y="118" class="coltitle">此后 · 州郡县三级</text>
+
+    <rect x="548" y="136" width="168" height="66" rx="6" class="bx-dash2"/>
+    <text x="632" y="164" class="boxtxt" text-anchor="middle">州部 · 监察区</text>
+    <text x="632" y="184" class="boxsub" text-anchor="middle">刺史行部，非常设治所</text>
+
+    <rect x="564" y="226" width="136" height="50" rx="6" class="bx"/>
+    <text x="632" y="256" class="boxtxt" text-anchor="middle">郡 · 守相</text>
+
+    <rect x="564" y="306" width="136" height="50" rx="6" class="bx"/>
+    <text x="632" y="336" class="boxtxt" text-anchor="middle">县 · 令长</text>
+
+    <path d="M632 204 V220" class="arw-d"/>
+    <path d="M632 278 V300" class="arw-s"/>
+
+    <rect x="804" y="136" width="160" height="56" rx="6" class="bx bx-key"/>
+    <text x="884" y="160" class="boxtxt" text-anchor="middle">州 · 牧</text>
+    <text x="884" y="178" class="boxsub" text-anchor="middle">二千石，领军政</text>
+
+    <rect x="804" y="226" width="160" height="50" rx="6" class="bx bx-key"/>
+    <text x="884" y="256" class="boxtxt" text-anchor="middle">郡 · 守相</text>
+
+    <rect x="804" y="306" width="160" height="50" rx="6" class="bx bx-key"/>
+    <text x="884" y="336" class="boxtxt" text-anchor="middle">县 · 令长</text>
+
+    <path d="M884 194 V220" class="arw-s"/>
+    <path d="M884 278 V300" class="arw-s"/>
+
+    <path d="M724 158 H796" class="arw-s"/>
+    <text x="760" y="146" class="k" text-anchor="middle">188 改置</text>
+
+    <!-- 后果链 -->
+    <rect x="30" y="488" width="190" height="60" rx="6" class="bx"/>
+    <text x="125" y="514" class="flow" text-anchor="middle">188 刘焉之议</text>
+    <text x="125" y="534" class="boxsub" text-anchor="middle">太常出为益州牧</text>
+
+    <path d="M224 518 H246" class="arw-s"/>
+    <rect x="250" y="488" width="190" height="60" rx="6" class="bx"/>
+    <text x="345" y="514" class="flow" text-anchor="middle">朝廷改置州牧</text>
+    <text x="345" y="534" class="boxsub" text-anchor="middle">选「清名重臣」出任</text>
+
+    <path d="M444 518 H466" class="arw-s"/>
+    <rect x="470" y="488" width="310" height="60" rx="6" class="bx"/>
+    <text x="625" y="514" class="flow" text-anchor="middle">刘表荆州 · 袁绍冀州 · 曹操兖州</text>
+    <text x="625" y="534" class="boxsub" text-anchor="middle">州一级从监察区变成行政区</text>
+
+    <path d="M784 518 H806" class="arw-s"/>
+    <rect x="810" y="488" width="180" height="60" rx="6" class="bx bx-king"/>
+    <text x="900" y="514" class="flow" text-anchor="middle">189 董卓入洛</text>
+    <text x="900" y="534" class="boxsub" text-anchor="middle">州兵开到洛阳城下</text>
+
+    <text x="60" y="580" class="note">中央多了一层，却失去最上一层：调令难行于地方，州牧的兵却能开到城下。</text>
+    <text x="60" y="604" class="src">据《三国志·蜀书·刘焉传》《后汉书·刘焉传》《百官志五》。改置并非全国一律，州牧与刺史长期并存；刺史治所、兵权为渐变，卡示东汉通行制。</text>
+  </g>
+</svg>

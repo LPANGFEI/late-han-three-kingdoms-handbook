@@ -1,0 +1,447 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const SRC = path.join(ROOT, "src");
+const DIST = path.join(ROOT, "dist");
+const DATA = path.join(SRC, "data");
+const CONTENT = path.join(SRC, "content");
+const ASSETS = path.join(SRC, "assets");
+
+fs.mkdirSync(DIST, { recursive: true });
+
+const read = (p) => fs.readFileSync(p, "utf8");
+const readJSON = (p) => JSON.parse(read(p));
+
+/* ================= 读取数据 ================= */
+const outline = readJSON(path.join(DATA, "outline.json"));
+const entryFiles = fs.readdirSync(DATA).filter((f) => f.endsWith(".json") && f !== "outline.json" && f !== "core-roster.json");
+const rosterPath = path.join(DATA, "core-roster.json");
+const roster = fs.existsSync(rosterPath) ? readJSON(rosterPath) : null;
+let entries = [];
+for (const f of entryFiles) entries = entries.concat(readJSON(path.join(DATA, f)));
+
+/* ================= 校验 ================= */
+const errors = [];
+const warns = [];
+const byId = new Map();
+for (const e of entries) {
+  if (!e.id) { errors.push("条目缺少 id：" + JSON.stringify(e).slice(0, 60)); continue; }
+  if (byId.has(e.id)) errors.push("重复条目 id：" + e.id);
+  byId.set(e.id, e);
+}
+
+const sections = new Map();
+const volumes = new Map();
+for (const v of outline.volumes) {
+  volumes.set(v.id, v);
+  for (const s of v.sections) {
+    if (sections.has(s.id)) errors.push("重复章节 id：" + s.id);
+    sections.set(s.id, { ...s, volume: v });
+  }
+}
+
+for (const e of entries) {
+  if (!volumes.has(e.volume)) errors.push(`条目 ${e.id} 指向不存在的卷 ${e.volume}`);
+  if (!sections.has(e.section)) errors.push(`条目 ${e.id} 指向不存在的节 ${e.section}`);
+  if (e.svg && !fs.existsSync(path.join(ASSETS, e.svg))) errors.push(`条目 ${e.id} 缺少图文件 ${e.svg}`);
+  if (e.related) for (const r of e.related) if (!byId.has(r)) errors.push(`条目 ${e.id} 的相关条目 ${r} 不存在`);
+}
+
+const aliasMap = new Map();
+for (const e of entries) {
+  const names = [e.title, ...(e.aliases || [])];
+  for (const n of names) {
+    if (!n) continue;
+    if (aliasMap.has(n) && aliasMap.get(n) !== e.id) warns.push(`别名冲突：「${n}」同时属于 ${aliasMap.get(n)} 与 ${e.id}`);
+    else aliasMap.set(n, e.id);
+  }
+}
+
+for (const v of outline.volumes) {
+  for (const s of v.sections) {
+    if (s.kind === "prose" && s.file && !fs.existsSync(path.join(CONTENT, s.file))) {
+      errors.push(`章节 ${s.id} 缺少正文文件 ${s.file}`);
+    }
+    if (s.kind === "figure" && s.svg && !fs.existsSync(path.join(ASSETS, s.svg))) {
+      errors.push(`章节 ${s.id} 缺少图文件 ${s.svg}`);
+    }
+    if (s.kind === "figure" && s.svg2 && !fs.existsSync(path.join(ASSETS, s.svg2))) {
+      errors.push(`章节 ${s.id} 缺少图文件 ${s.svg2}`);
+    }
+    if (s.kind === "prose" && s.svg && !fs.existsSync(path.join(ASSETS, s.svg))) {
+      errors.push(`章节 ${s.id} 缺少图文件 ${s.svg}`);
+    }
+  }
+}
+
+/* ================= Markdown ================= */
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function inline(s) {
+  let t = esc(s);
+  t = t.replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="xref" href="#${id}">${label}</a>`);
+  t = t.replace(/\[([^\]]+)\]\(#([\w-]+)\)/g, (m, label, id) => `<a href="#${id}">${label}</a>`);
+  t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  t = t.replace(/`([^`]+)`/g, "<code>$1</code>");
+  return t;
+}
+
+function mdToHtml(md) {
+  const lines = md.replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let i = 0;
+  let list = null;
+  let para = [];
+
+  const flushPara = () => {
+    if (para.length) { out.push("<p>" + inline(para.join("")) + "</p>"); para = []; }
+  };
+  const closeList = () => {
+    if (list) { out.push(list === "ul" ? "</ul>" : "</ol>"); list = null; }
+  };
+
+  while (i < lines.length) {
+    const line = lines[i];
+    const t = line.trim();
+
+    if (!t) { flushPara(); closeList(); i++; continue; }
+
+    const h = t.match(/^(#{2,4})\s+(.*)$/);
+    if (h) {
+      flushPara(); closeList();
+      const level = h[1].length + 2; // ## -> h4
+      out.push(`<h${level}>${inline(h[2])}</h${level}>`);
+      i++; continue;
+    }
+
+    if (t.startsWith("<")) { flushPara(); closeList(); out.push(line); i++; continue; }
+
+    if (/^>\s?/.test(t)) {
+      flushPara(); closeList();
+      const buf = [];
+      while (i < lines.length && /^>\s?/.test(lines[i].trim())) { buf.push(lines[i].trim().replace(/^>\s?/, "")); i++; }
+      out.push("<blockquote>" + inline(buf.join(" ")) + "</blockquote>");
+      continue;
+    }
+
+    if (/^\|/.test(t)) {
+      flushPara(); closeList();
+      const rows = [];
+      while (i < lines.length && /^\|/.test(lines[i].trim())) { rows.push(lines[i].trim()); i++; }
+      const cells = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const head = cells(rows[0]);
+      const body = rows.slice(rows[1] && /^\|[\s:\-|]+\|$/.test(rows[1]) ? 2 : 1);
+      out.push("<table><thead><tr>" + head.map((c) => `<th>${inline(c)}</th>`).join("") + "</tr></thead><tbody>" +
+        body.map((r) => "<tr>" + cells(r).map((c) => `<td>${inline(c)}</td>`).join("") + "</tr>").join("") +
+        "</tbody></table>");
+      continue;
+    }
+
+    const ul = t.match(/^[-*]\s+(.*)$/);
+    if (ul) {
+      flushPara();
+      if (list !== "ul") { closeList(); out.push("<ul>"); list = "ul"; }
+      out.push("<li>" + inline(ul[1]) + "</li>");
+      i++; continue;
+    }
+
+    const ol = t.match(/^\d+\.\s+(.*)$/);
+    if (ol) {
+      flushPara();
+      if (list !== "ol") { closeList(); out.push("<ol>"); list = "ol"; }
+      out.push("<li>" + inline(ol[1]) + "</li>");
+      i++; continue;
+    }
+
+    closeList();
+    para.push(t.replace(/\s{2,}/g, ""));
+    i++;
+  }
+  flushPara(); closeList();
+  return out.join("\n");
+}
+
+function stripMd(md) {
+  return md
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, "$2")
+    .replace(/[#>*`|]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/* ================= 渲染 ================= */
+const entriesBySection = new Map();
+for (const e of entries) {
+  if (!entriesBySection.has(e.section)) entriesBySection.set(e.section, []);
+  entriesBySection.get(e.section).push(e);
+}
+for (const arr of entriesBySection.values()) arr.sort((a, b) => (a.order || 0) - (b.order || 0));
+
+const typeLabel = { office: "官制", place: "地名", person: "人物", event: "事件", card: "速查" };
+
+function renderEntry(e) {
+  const parts = [];
+  parts.push(`<article class="entry" id="${e.id}" data-type="${e.type}" data-depth="${e.depth || "详"}">`);
+  parts.push('<header class="entry-head">');
+  parts.push(`<h4>${esc(e.titleFull || e.title)}</h4>`);
+  parts.push(`<span class="kind">${esc((typeLabel[e.type] || "条目") + (e.kind ? " · " + e.kind : ""))}</span>`);
+  if (e.aliases && e.aliases.length) parts.push(`<span class="alias">别名：${esc(e.aliases.join("、"))}</span>`);
+  parts.push("</header>");
+  if (e.lede) parts.push(`<p class="lede">${inline(e.lede)}</p>`);
+  if (e.svg) {
+    parts.push(`<figure class="fig entry-fig"><div class="canvas">${read(path.join(ASSETS, e.svg))}</div>` +
+      `<figcaption>${inline(e.caption || "")}</figcaption></figure>`);
+  }
+  if (e.points && e.points.length) {
+    parts.push('<ul class="points">' + e.points.map((p) => `<li>${inline(p)}</li>`).join("") + "</ul>");
+  }
+  if (e.caveats) {
+    for (const c of e.caveats) parts.push(`<div class="caveat"><b>⚠ ${esc(c.label || "注")}</b>：${inline(c.text)}</div>`);
+  }
+  if (e.quote && e.quote.text) {
+    parts.push('<details class="orig"><summary>原文</summary>' +
+      `<blockquote>${inline(e.quote.text)}</blockquote><cite>——${esc(e.quote.cite || "")}</cite></details>`);
+  }
+  if (e.source) parts.push(`<div class="src"><b>出处</b> ${esc(e.source)}</div>`);
+  if (e.related && e.related.length) {
+    parts.push(`<div class="src"><b>相关</b> ${e.related.map((r) => {
+      const t = byId.get(r);
+      return t ? `<a href="#${r}">${esc(t.title)}</a>` : esc(r);
+    }).join("、")}</div>`);
+  }
+  parts.push("</article>");
+  return parts.join("\n");
+}
+
+function renderRoster(r) {
+  const total = r.groups.reduce((n, g) => n + g.people.length, 0);
+  const rows = [];
+  for (const g of r.groups) {
+    rows.push(`<tr class="grp"><th colspan="3">${esc(g.camp)} · ${g.people.length} 人</th></tr>`);
+    for (const p of g.people) {
+      rows.push(`<tr><td>${esc(p[0])}</td><td>${esc(p[1] || "—")}</td><td>${esc(p[2] || "")}</td></tr>`);
+    }
+  }
+  return `<details class="roster"><summary>核心名单 · ${total} 人（点开）</summary>` +
+    `<table><thead><tr><th>姓名</th><th>字</th><th>备注</th></tr></thead><tbody>${rows.join("")}</tbody></table>` +
+    `</details>`;
+}
+
+function renderSection(s) {
+  const list = entriesBySection.get(s.id) || [];
+  const out = [];
+  out.push(`<section class="sec" id="${s.id}">`);
+  out.push(`<h3><span class="sid">${esc(s.num || "")}</span>${esc(s.title)}</h3>`);
+
+  if (s.kind === "prose") {
+    let fig = "";
+    if (s.svg) {
+      fig = '<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg)) + "</div>" +
+        `<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption></figure>`;
+    }
+    if (fig && s.figPlace !== "after") out.push(fig);
+    if (s.file) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
+    else out.push(`<div class="pending"><b>待填</b> ${inline(s.brief || "")}</div>`);
+    if (fig && s.figPlace === "after") out.push(fig);
+  } else if (s.kind === "figure") {
+    const svg = read(path.join(ASSETS, s.svg));
+    out.push('<figure class="fig">');
+    if (s.toggle) out.push(`<div class="fig-tools"><button class="fig-toggle" data-layer="${s.toggle}" aria-pressed="false">今省</button></div>`);
+    out.push(`<div class="canvas">${svg}</div>`);
+    out.push(`<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
+    out.push("</figure>");
+    const fig2 = s.svg2
+      ? '<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg2)) + "</div>" +
+        `<figcaption>${inline(s.caption2 || "")}${s.disclaim2 ? ` <span class="disclaim">${inline(s.disclaim2)}</span>` : ""}</figcaption></figure>`
+      : "";
+    if (fig2 && s.svg2Place !== "after") out.push(fig2);
+    if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
+    if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
+    if (fig2 && s.svg2Place === "after") out.push(fig2);
+  } else if (s.kind === "figure-pending") {
+    out.push('<figure class="fig"><div class="canvas pending-canvas"><span>图 · 待绘</span><p>' + inline(s.caption || "") + "</p></div></figure>");
+    if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
+  } else if (s.kind === "entries") {
+    if (s.svg) {
+      out.push('<figure class="fig">');
+      out.push(`<div class="canvas">${read(path.join(ASSETS, s.svg))}</div>`);
+      out.push(`<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
+      out.push("</figure>");
+    }
+    let lastGroup = null;
+    for (const e of list) {
+      if (e.group && e.group !== lastGroup) {
+        out.push(`<h4 class="group-title">${esc(e.group)}</h4>`);
+        lastGroup = e.group;
+      }
+      out.push(renderEntry(e));
+    }
+    if (s.after) {
+      const ap = path.join(CONTENT, s.after);
+      if (fs.existsSync(ap)) out.push(mdToHtml(read(ap)));
+    }
+    if (s.roster && roster) out.push(renderRoster(roster));
+    if (s.planned) {
+      out.push(`<div class="pending"><b>扩容位 · ${esc(s.planned)}</b> ${inline(s.brief || "")}</div>`);
+    } else if (!list.length) {
+      out.push(`<div class="pending"><b>待填</b> ${inline(s.brief || "")}</div>`);
+    }
+  }
+  out.push("</section>");
+  return out.join("\n");
+}
+
+function renderVolume(v) {
+  const out = [];
+  out.push(`<div class="vol" id="${v.id}" data-depth="${v.depth}">`);
+  out.push(`<header class="vol-head"><span class="num">${esc(v.label)}</span><h2>${esc(v.title)}</h2><span class="depth-tag depth-${v.depth}">${v.depth}写</span></header>`);
+  if (v.intro) out.push(`<p class="vol-intro">${inline(v.intro)}</p>`);
+  for (const s of v.sections) out.push(renderSection(s));
+  out.push("</div>");
+  return out.join("\n");
+}
+
+function renderSidebar() {
+  const out = ['<div class="filters">'];
+  for (const f of ["全部", "详", "中", "略"]) {
+    out.push(`<button class="chip${f === "全部" ? " on" : ""}" data-depth="${f}">${f}</button>`);
+  }
+  out.push("</div>");
+  out.push('<div class="side-title">全书目录</div>');
+  for (const v of outline.volumes) {
+    out.push(`<div class="nav-vol" data-depth="${v.depth}">`);
+    out.push(`<a href="#${v.id}"><span class="num">${esc(v.label)}</span>${esc(v.title)}</a>`);
+    out.push('<div class="nav-sec">');
+    for (const s of v.sections) {
+      const n = (entriesBySection.get(s.id) || []).length;
+      out.push(`<a href="#${s.id}">${esc(s.num)} ${esc(s.title)}${n ? `<span class="cnt" title="已填条目">${n}</span>` : ""}</a>`);
+    }
+    out.push("</div></div>");
+  }
+  return out.join("\n");
+}
+
+/* ================= 搜索索引 ================= */
+const index = [];
+for (const v of outline.volumes) {
+  for (const s of v.sections) {
+    let text = "";
+    if (s.file && fs.existsSync(path.join(CONTENT, s.file))) text = stripMd(read(path.join(CONTENT, s.file))).slice(0, 4000);
+    else text = stripMd(s.brief || "");
+    if (s.after && fs.existsSync(path.join(CONTENT, s.after))) text += " " + stripMd(read(path.join(CONTENT, s.after))).slice(0, 4000);
+    index.push({
+      id: s.id,
+      t: `${s.num} ${s.title}`,
+      a: "",
+      v: `${v.label} ${v.title}`,
+      s: "",
+      k: "章节",
+      d: text
+    });
+    for (const e of entriesBySection.get(s.id) || []) {
+      index.push({
+        id: e.id,
+        t: e.titleFull || e.title,
+        a: [e.title, ...(e.aliases || [])].join(" "),
+        v: `${v.label} ${v.title}`,
+        s: `${s.num} ${s.title}`,
+        k: "条目",
+        d: stripMd([e.lede || "", ...(e.points || []), ...(e.caveats || []).map((c) => c.text), e.source || ""].join(" ")).slice(0, 2000)
+      });
+    }
+    if (s.planned) {
+      index.push({ id: s.id + "-plan", t: `${s.num} ${s.title}（待填）`, a: "", v: `${v.label} ${v.title}`, s: "", k: "条目占位", d: stripMd(s.brief || "") });
+    }
+  }
+}
+
+/* ================= 组装 ================= */
+const css = read(path.join(ASSETS, "style.css"));
+const js = read(path.join(ASSETS, "app.js"));
+const body = outline.volumes.map(renderVolume).join("\n");
+const searchJSON = JSON.stringify(index).replace(/</g, "\\u003c");
+const now = new Date();
+const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
+const html = `<!doctype html>
+<html lang="zh-CN" data-theme="light" data-density="cozy" data-filter="全部">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem("sg.theme"),d=localStorage.getItem("sg.density");if(t)document.documentElement.setAttribute("data-theme",t);if(d)document.documentElement.setAttribute("data-density",d)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(outline.title)} · ${esc(outline.subtitle)}</title>
+<meta name="description" content="汉末三国至西晋统一（146—280）的制度、地理、人物与大事手册：条目化、可搜索、标出处。">
+<style>
+${css}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="tbtn menu-btn" id="btn-menu" aria-label="目录">目</button>
+  <div class="brand"><span class="brand-seal">三</span><b>${esc(outline.title)}</b><span>${esc(outline.version)}</span></div>
+  <div class="spacer"></div>
+  <div class="search-wrap">
+    <input id="q" type="search" placeholder="搜官职、地名、人物、表字　按 / 聚焦" autocomplete="off" spellcheck="false">
+    <div class="search-pop" id="results"></div>
+  </div>
+  <div class="tools">
+    <button class="tbtn" id="btn-dense" aria-pressed="false" title="切换密度">密</button>
+    <button class="tbtn" id="btn-theme" aria-pressed="false" title="切换明暗">夜</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" aria-label="全书目录">
+${renderSidebar()}
+  </nav>
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div class="kicker">汉末三国 · 146—280</div>
+        <h1>${esc(outline.title)}</h1>
+        <p class="sub">制度、地理、人物、大事，按“查得到、串得起、可核查”编排的读史与写作底本。</p>
+        <div class="meta">
+          <span class="tag">${esc(outline.version)}</span>
+          <span class="tag">12 板块 · 11 卷正编 + 附卷</span>
+          <span class="tag">正文约 15 万字</span>
+          <span class="tag">单文件 · 离线可用</span>
+        </div>
+        <p class="samples">样章：<a href="#o-cishi">刺史 → 州牧</a> · <a href="#p-xuchang">许昌</a> · <a href="#n-xunyu">荀彧</a></p>
+      </section>
+${body}
+      <footer class="page">
+        <p>${esc(outline.title)} · ${esc(outline.version)} · 生成于 ${stamp}</p>
+        <p>源文件见本目录 src，运行 node build.mjs 重新生成。史实核查：关键处核原文，一般叙述标通行说法，存疑并列异说。</p>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<button class="totop" id="totop" aria-label="回到顶部">顶</button>
+<script id="search-data" type="application/json">${searchJSON}</script>
+<script>
+${js}
+</script>
+</body>
+</html>
+`;
+
+fs.writeFileSync(path.join(DIST, "汉末三国手册.html"), html, "utf8");
+
+/* ================= 报告 ================= */
+console.log("载入条目：" + entries.length + " 条");
+console.log("章节：" + sections.size + " 节，" + outline.volumes.length + " 卷");
+console.log("搜索索引：" + index.length + " 项");
+console.log("输出大小：" + (Buffer.byteLength(html, "utf8") / 1024).toFixed(1) + " KB");
+for (const w of warns) console.log("⚠ " + w);
+if (errors.length) {
+  console.error("\\n校验失败：");
+  for (const e of errors) console.error(" ✗ " + e);
+  process.exit(1);
+}
+console.log("校验通过。");

@@ -1,0 +1,75 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="襄樊之战示意图：关羽围樊城，吕蒙袭取江陵">
+  <defs>
+    <marker id="xf-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+    </marker>
+    <marker id="xf-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+    </marker>
+    <marker id="xf-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+    </marker>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">襄樊之战</text>
+    <text x="44" y="80" class="b-sub">公元 219 年 · 关羽北伐襄阳、樊城，吕蒙白衣渡江</text>
+
+    <!-- 山川 -->
+    <path d="M480 60 C500 140 520 180 500 220 C480 280 470 360 480 470 C490 510 560 520 690 498" class="water"/>
+    <text x="492" y="320" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">汉　水</text>
+    <path d="M100 480 C250 460 350 492 450 480 C550 468 620 500 700 490 C800 478 880 500 970 480" class="water"/>
+    <text x="108" y="466" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">长　江</text>
+    <path d="M170 120 L210 90 L250 125 L290 95 L330 130" class="mtn" opacity=".5"/>
+    <path d="M700 140 L740 110 L780 145 L820 115" class="mtn" opacity=".45"/>
+    <text x="705" y="175" class="b-sub">大洪山</text>
+
+    <!-- 水淹七军 -->
+    <ellipse cx="505" cy="165" rx="78" ry="30" fill="#5b8ba5" opacity=".18"/>
+    <text x="535" y="145" class="city-small">汉水暴涨</text>
+    <text x="535" y="162" class="city-small">于禁七军没</text>
+
+    <!-- 关羽 -->
+    <path d="M425 455 C435 380 452 300 470 210" class="route-green" marker-end="url(#xf-green)"/>
+    <text x="300" y="390" class="army-label txt-green">关羽围樊</text>
+    <path d="M468 215 C455 265 442 310 432 348" class="route-green route-dash" marker-end="url(#xf-green)"/>
+    <text x="365" y="285" class="b-sub txt-green">退麦城</text>
+
+    <!-- 曹魏救兵 -->
+    <path d="M432 82 L462 185" class="route-red" marker-end="url(#xf-red)"/>
+    <text x="438" y="120" class="army-label txt-red">徐晃救樊</text>
+    <text x="515" y="235" class="b-sub txt-red">曹仁守樊城</text>
+
+    <!-- 吕蒙 -->
+    <path d="M620 522 C570 518 520 512 486 505 C458 498 438 485 428 470" class="route-blue route-dash" marker-end="url(#xf-blue)"/>
+    <text x="505" y="548" class="army-label txt-blue">吕蒙白衣渡江</text>
+    <text x="555" y="505" class="city-small">先取公安，再取江陵</text>
+
+    <!-- 城邑 -->
+    <circle cx="432" cy="72" r="4.2" class="city"/><text x="443" y="77" class="city-label">宛</text>
+    <circle cx="452" cy="132" r="4.2" class="city"/><text x="463" y="137" class="city-label">新野</text>
+    <circle cx="500" cy="210" r="5" class="city-key"/><text x="511" y="215" class="city-label key">襄阳</text>
+    <circle cx="468" cy="192" r="4.8" class="city-key"/><text x="479" y="188" class="city-label key">樊城</text>
+    <circle cx="432" cy="350" r="4.2" class="city"/><text x="443" y="355" class="city-label">麦城</text>
+    <circle cx="425" cy="468" r="5" class="city-key"/><text x="436" y="473" class="city-label key">江陵</text>
+    <circle cx="486" cy="508" r="4.2" class="city"/><text x="497" y="513" class="city-label">公安</text>
+    <circle cx="620" cy="525" r="4.5" class="city"/><text x="631" y="530" class="city-label">陆口</text>
+    <circle cx="690" cy="498" r="4.5" class="city"/><text x="701" y="503" class="city-label">夏口</text>
+    <circle cx="400" cy="315" r="4.2" class="city"/><text x="411" y="320" class="city-label">当阳</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-green" marker-end="url(#xf-green)"/>
+      <text x="46" y="22" class="b-legend">关羽军</text>
+      <line x1="145" y1="18" x2="181" y2="18" class="route-red" marker-end="url(#xf-red)"/>
+      <text x="191" y="22" class="b-legend">曹魏援军</text>
+      <line x1="310" y1="18" x2="346" y2="18" class="route-blue" marker-end="url(#xf-blue)"/>
+      <text x="356" y="22" class="b-legend">吕蒙偷袭</text>
+      <circle cx="480" cy="18" r="5" class="city-key"/>
+      <text x="492" y="22" class="b-legend">决战地点</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；水淹七军是汉水暴涨，非关羽决堤</text>
+  </g>
+</svg>

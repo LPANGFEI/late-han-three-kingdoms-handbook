@@ -1,0 +1,147 @@
+<svg viewBox="0 0 1040 840" role="img" aria-label="汉末十三州部示意图，附今地对照">
+  <defs>
+    <style>
+      .mapframe { fill: rgba(181,138,76,0.05); stroke: var(--line-strong); stroke-width: 1.4; }
+      .river { fill: none; stroke: #5b8ba5; stroke-width: 3.2; opacity: .6; stroke-linecap: round; }
+      .river2 { fill: none; stroke: #5b8ba5; stroke-width: 2.2; opacity: .4; stroke-linecap: round; }
+      .zblock { stroke-width: 1.6; }
+      .halo { paint-order: stroke; stroke: var(--paper); stroke-width: 3.4; stroke-linejoin: round; }
+      .zlabel { font-family: var(--display); font-size: 25px; fill: var(--ink); letter-spacing: .06em; }
+      .ztoday { font-family: var(--sans); font-size: 13px; fill: var(--ink-soft); }
+      .zcount { font-family: var(--sans); font-size: 13px; fill: var(--ink-faint); }
+      .city { fill: var(--cinnabar); }
+      .citykey { fill: var(--jade); }
+      .citylabel { font-family: var(--serif); font-size: 15px; fill: var(--ink); }
+      .citylabel.key { fill: var(--cinnabar); font-weight: 600; }
+      .citytoday { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+      .ptoday { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); text-anchor: end; }
+      .sea { font-family: var(--display); font-size: 15px; fill: #5b8ba5; letter-spacing: .35em; opacity: .75; }
+      .legend-title { font-family: var(--sans); font-size: 11.5px; fill: var(--cinnabar); letter-spacing: .2em; }
+      .legend-text { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
+      .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <rect x="20" y="20" width="1000" height="700" rx="10" class="mapframe"/>
+
+  <!-- 水道 -->
+  <path d="M80 190 C180 170 250 205 330 220 C420 240 480 185 560 200 C650 215 710 190 790 215" class="river"/>
+  <path d="M110 500 C210 480 310 530 400 525 C490 520 570 500 660 512 C720 520 762 495 795 485" class="river"/>
+  <path d="M540 420 C610 430 670 412 740 424" class="river2"/>
+
+  <!-- 凉州 -->
+  <rect x="60" y="120" width="180" height="180" rx="6" class="zblock" fill="#d8bd93" fill-opacity="0.55" stroke="#8a6a44"/>
+  <text x="76" y="152" class="zlabel halo">凉州</text>
+  <text x="76" y="284" class="zcount halo">12 郡国</text><text x="226" y="286" class="ptoday halo">今甘宁青</text>
+
+  <!-- 并州 -->
+  <rect x="265" y="80" width="160" height="150" rx="6" class="zblock" fill="#bcc58f" fill-opacity="0.55" stroke="#6f7847"/>
+  <text x="281" y="112" class="zlabel halo">并州</text>
+  <text x="281" y="204" class="zcount halo">9 郡国</text><text x="411" y="214" class="ptoday halo">今晋陕蒙</text>
+
+  <!-- 幽州 -->
+  <rect x="450" y="50" width="260" height="120" rx="6" class="zblock" fill="#a3bcba" fill-opacity="0.55" stroke="#56716f"/>
+  <text x="466" y="82" class="zlabel halo">幽州</text>
+  <text x="466" y="162" class="zcount halo">11 郡国</text><text x="696" y="156" class="ptoday halo">今京津冀辽</text>
+
+  <!-- 冀州 -->
+  <rect x="450" y="190" width="170" height="140" rx="6" class="zblock" fill="#d3ab96" fill-opacity="0.55" stroke="#8a5f4c"/>
+  <text x="466" y="222" class="zlabel halo">冀州</text>
+  <text x="466" y="314" class="zcount halo">9 郡国</text><text x="606" y="314" class="ptoday halo">今河北</text>
+
+  <!-- 青州 -->
+  <rect x="645" y="180" width="150" height="120" rx="6" class="zblock" fill="#a9bed4" fill-opacity="0.55" stroke="#5a708c"/>
+  <text x="661" y="212" class="zlabel halo">青州</text>
+  <text x="661" y="292" class="zcount halo">6 郡国</text><text x="781" y="284" class="ptoday halo">今鲁</text>
+
+  <!-- 司隶 -->
+  <rect x="285" y="245" width="150" height="165" rx="6" class="zblock" fill="#ddc27a" fill-opacity="0.65" stroke="#8f7530" stroke-width="2.2"/>
+  <text x="301" y="277" class="zlabel halo">司隶</text>
+  <text x="301" y="398" class="zcount halo">7 郡</text><text x="421" y="396" class="ptoday halo">今豫陕晋</text>
+
+  <!-- 兖州 -->
+  <rect x="460" y="335" width="160" height="90" rx="6" class="zblock" fill="#c2a8c2" fill-opacity="0.55" stroke="#765f76"/>
+  <text x="476" y="367" class="zlabel halo">兖州</text>
+  <text x="476" y="417" class="zcount halo">8 郡国</text><text x="606" y="409" class="ptoday halo">今鲁豫</text>
+
+  <!-- 徐州 -->
+  <rect x="630" y="310" width="160" height="120" rx="6" class="zblock" fill="#b0c9a6" fill-opacity="0.55" stroke="#637f59"/>
+  <text x="646" y="342" class="zlabel halo">徐州</text>
+  <text x="646" y="420" class="zcount halo">5 郡国</text><text x="776" y="414" class="ptoday halo">今苏鲁</text>
+
+  <!-- 豫州 -->
+  <rect x="340" y="405" width="170" height="110" rx="6" class="zblock" fill="#d9c6a3" fill-opacity="0.55" stroke="#8c7752"/>
+  <text x="356" y="437" class="zlabel halo">豫州</text>
+  <text x="356" y="508" class="zcount halo">6 郡国</text><text x="496" y="508" class="ptoday halo">今豫皖</text>
+
+  <!-- 益州 -->
+  <rect x="60" y="320" width="210" height="240" rx="6" class="zblock" fill="#afc7b2" fill-opacity="0.55" stroke="#617c65"/>
+  <text x="76" y="352" class="zlabel halo">益州</text>
+  <text x="76" y="548" class="zcount halo">12 郡国</text><text x="256" y="550" class="ptoday halo">今川渝云贵</text>
+
+  <!-- 荆州 -->
+  <rect x="300" y="515" width="250" height="115" rx="6" class="zblock" fill="#bab2ca" fill-opacity="0.55" stroke="#6c6482"/>
+  <text x="316" y="547" class="zlabel halo">荆州</text>
+  <text x="500" y="610" class="zcount halo">7 郡国</text><text x="316" y="616" text-anchor="start" class="halo" style="font-family:var(--sans);font-size:12.5px;fill:var(--ink-soft)">今鄂湘豫</text>
+
+  <!-- 扬州 -->
+  <rect x="570" y="440" width="230" height="150" rx="6" class="zblock" fill="#b6d0d2" fill-opacity="0.55" stroke="#647f81"/>
+  <text x="586" y="472" class="zlabel halo">扬州</text>
+  <text x="586" y="584" class="zcount halo">6 郡国</text><text x="786" y="576" class="ptoday halo">今皖苏浙赣闽</text>
+
+  <!-- 交州 -->
+  <rect x="560" y="610" width="230" height="70" rx="6" class="zblock" fill="#d2bba7" fill-opacity="0.55" stroke="#85705c"/>
+  <text x="576" y="640" class="zlabel halo">交州</text>
+  <text x="740" y="668" class="zcount halo">7 郡国</text><text x="576" y="676" text-anchor="start" class="halo" style="font-family:var(--sans);font-size:12.5px;fill:var(--ink-soft)">今粤桂越</text>
+
+
+
+  <text x="800" y="320" class="sea">东海</text>
+
+  <!-- 州治（后汉，据《郡国志》140 年） -->
+  <g>
+    <circle cx="185" cy="225" r="4.5" class="city"/><text x="195" y="230" class="citylabel halo">陇</text><text x="195" y="244" class="citytoday halo">张家川</text>
+    <circle cx="345" cy="150" r="4.5" class="city"/><text x="355" y="155" class="citylabel halo">晋阳</text><text x="355" y="169" class="citytoday halo">太原</text>
+    <circle cx="520" cy="100" r="4.5" class="city"/><text x="530" y="105" class="citylabel halo">蓟</text><text x="530" y="119" class="citytoday halo">北京</text>
+    <circle cx="560" cy="205" r="4.5" class="city"/><text x="570" y="210" class="citylabel halo">高邑</text><text x="570" y="224" class="citytoday halo">柏乡</text>
+    <circle cx="720" cy="240" r="4.5" class="city"/><text x="730" y="245" class="citylabel halo">临淄</text><text x="730" y="259" class="citytoday halo">淄博</text>
+    <circle cx="350" cy="340" r="5" class="city"/><text x="362" y="345" class="citylabel key halo">洛阳</text>
+    <circle cx="462" cy="478" r="4.5" class="city"/><text x="472" y="483" class="citylabel halo">谯</text><text x="472" y="497" class="citytoday halo">亳州</text>
+    <circle cx="535" cy="375" r="4.5" class="city"/><text x="545" y="380" class="citylabel halo">昌邑</text><text x="545" y="394" class="citytoday halo">金乡</text>
+    <circle cx="745" cy="350" r="4.5" class="city"/><text x="755" y="355" class="citylabel halo">郯</text><text x="755" y="369" class="citytoday halo">郯城</text>
+    <circle cx="165" cy="445" r="4.5" class="city"/><text x="175" y="450" class="citylabel halo">雒</text><text x="175" y="464" class="citytoday halo">广汉</text>
+    <circle cx="350" cy="570" r="4.5" class="city"/><text x="360" y="575" class="citylabel halo">汉寿</text><text x="360" y="589" class="citytoday halo">常德</text>
+    <circle cx="636" cy="540" r="4.5" class="city"/><text x="646" y="545" class="citylabel halo">历阳</text><text x="646" y="559" class="citytoday halo">和县</text>
+    <circle cx="700" cy="630" r="4.5" class="city"/><text x="710" y="635" class="citylabel halo">龙编</text><text x="710" y="649" class="citytoday halo">越南河内</text>
+  </g>
+
+  <!-- 战略要地与汉末新治 -->
+  <g>
+    <circle cx="315" cy="300" r="4.5" class="citykey"/><text x="325" y="305" class="citylabel halo">长安</text><text x="325" y="319" class="citytoday halo">西安</text>
+    <circle cx="405" cy="448" r="4.5" class="citykey"/><text x="415" y="453" class="citylabel halo">许</text><text x="415" y="467" class="citytoday halo">许昌</text>
+    <circle cx="560" cy="262" r="4.5" class="citykey"/><text x="570" y="267" class="citylabel halo">邺</text><text x="570" y="281" class="citytoday halo">临漳</text>
+    <circle cx="228" cy="425" r="4.5" class="citykey"/><text x="238" y="430" class="citylabel halo">汉中</text>
+    <circle cx="400" cy="590" r="4.5" class="citykey"/><text x="410" y="595" class="citylabel halo">江陵</text><text x="410" y="609" class="citytoday halo">荆州</text>
+    <circle cx="455" cy="550" r="4.5" class="citykey"/><text x="465" y="555" class="citylabel halo">襄阳</text>
+    <circle cx="648" cy="488" r="4.5" class="citykey"/><text x="658" y="493" class="citylabel halo">寿春</text><text x="658" y="507" class="citytoday halo">寿县</text>
+    <circle cx="700" cy="360" r="4.5" class="citykey"/><text x="710" y="375" class="citylabel halo">下邳</text><text x="710" y="389" class="citytoday halo">睢宁</text>
+    <circle cx="790" cy="500" r="4.5" class="citykey"/><text x="800" y="505" class="citylabel halo">建业</text><text x="800" y="519" class="citytoday halo">南京</text>
+    <circle cx="150" cy="485" r="4.5" class="citykey"/><text x="160" y="490" class="citylabel halo">成都</text>
+    <circle cx="706" cy="512" r="4.5" class="citykey"/><text x="716" y="516" class="citylabel halo">合肥</text>
+    <circle cx="700" cy="566" r="4.5" class="citykey"/><text x="710" y="571" class="citylabel halo">柴桑</text><text x="710" y="585" class="citytoday halo">今九江</text>
+  </g>
+
+  <!-- 图例 -->
+  <text x="40" y="752" class="legend-title">图例</text>
+  <rect x="40" y="764" width="26" height="14" rx="3" fill="#d8bd93" fill-opacity="0.55" stroke="#8a6a44"/>
+  <text x="74" y="776" class="legend-text">州部</text>
+  <circle cx="410" cy="771" r="4.5" class="city"/>
+  <text x="422" y="776" class="legend-text">州治（后汉）</text>
+  <circle cx="585" cy="771" r="4.5" class="citykey"/>
+  <text x="597" y="776" class="legend-text">战略要地／汉末新治</text>
+  <line x1="745" y1="771" x2="790" y2="771" class="river"/>
+  <text x="800" y="776" class="legend-text">水道（示意）</text>
+
+  <text x="40" y="808" class="note">以《后汉书·郡国志》顺帝时州郡为底（公元 140 年），汉末增置从略：十二州部九十八郡国，另司隶七郡，合一百零五郡国。</text>
+  <text x="40" y="828" class="note">示意图：州界、水道与治所位置均为近似。块内右下角小字为大致今省；各州与治所的今地对照见下方“州部与今地对读”表。</text>
+</svg>

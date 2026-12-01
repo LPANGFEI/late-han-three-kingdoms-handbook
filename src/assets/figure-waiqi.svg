@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1040 470" role="img" aria-label="146—189 年外戚与宦官轮替掌权示意图">
+  <defs>
+    <marker id="wq-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7d7566"/>
+    </marker>
+    <style>
+      .band-wq { fill: rgba(161,58,44,0.13); stroke: var(--cinnabar); stroke-width: 1.3; }
+      .band-hg { fill: rgba(79,111,143,0.15); stroke: #4f6f8f; stroke-width: 1.3; }
+      .band-xn { fill: rgba(161,58,44,0.32); stroke: var(--cinnabar); stroke-width: 1.3; }
+      .rowtag { font-family: var(--sans); font-size: 13px; fill: var(--ink-faint); letter-spacing: 0.12em; }
+      .t1 { font-family: var(--display); font-size: 17px; fill: var(--ink); letter-spacing: 0.04em; }
+      .t2 { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
+      .span-year { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); letter-spacing: 0.06em; }
+      .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
+      .bmap .src { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
+      .handover { fill: none; stroke: #7d7566; stroke-width: 1.5; marker-end: url(#wq-ar); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="430" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">外戚与宦官的轮替</text>
+    <text x="44" y="82" class="b-sub">公元 146—189 · 谁在掌权，靠谁掌权</text>
+
+    <text x="44" y="146" class="rowtag">外戚</text>
+    <text x="44" y="234" class="rowtag">宦官</text>
+
+    <!-- 146 起：梁冀 -->
+    <rect x="80" y="108" width="266" height="60" rx="5" class="band-wq"/>
+    <text x="94" y="134" class="t1">梁冀 · 大将军</text>
+    <text x="94" y="154" class="t2">太后兄；159 伏诛</text>
+    <text x="330" y="126" class="span-year" text-anchor="end">146—159</text>
+
+    <!-- 159—168：五侯与诸常侍 -->
+    <rect x="346" y="196" width="184" height="60" rx="5" class="band-hg"/>
+    <text x="360" y="222" class="t1">五侯与诸常侍</text>
+    <text x="360" y="242" class="t2">单超等五人同日封侯</text>
+    <text x="362" y="190" class="span-year">159—168</text>
+
+    <!-- 168：窦武（窄，另标；正月拜大将军，九月败） -->
+    <rect x="530" y="108" width="14" height="60" rx="4" class="band-xn"/>
+    <line x1="537" y1="104" x2="537" y2="108" class="ln"/>
+    <text x="548" y="100" class="t2">窦武 · 168，一年而败</text>
+
+    <!-- 168—189：十常侍 -->
+    <rect x="544" y="196" width="416" height="60" rx="5" class="band-hg"/>
+    <text x="565" y="222" class="t1">十常侍（张让、赵忠等）</text>
+    <text x="565" y="242" class="t2">灵帝称「张常侍是我父，赵常侍是我母」</text>
+    <text x="946" y="214" class="span-year" text-anchor="end">168—189</text>
+
+    <!-- 换手箭头 -->
+    <path d="M346 170 V192" class="handover"/>
+    <path d="M527 196 V172" class="handover"/>
+    <path d="M547 170 V192" class="handover"/>
+
+    <line x1="60" y1="296" x2="980" y2="296" class="ln"/>
+
+    <!-- 图例 -->
+    <rect x="60" y="316" width="16" height="12" rx="2" class="band-wq"/>
+    <text x="84" y="327" class="note">外戚掌权</text>
+    <rect x="180" y="316" width="16" height="12" rx="2" class="band-hg"/>
+    <text x="204" y="327" class="note">宦官掌权</text>
+
+    <text x="60" y="364" class="note">换手靠政变，不靠制度：159 诛梁冀、168 诛窦武，都是皇帝、宦官、外戚三角的一次重排。</text>
+    <text x="60" y="392" class="note">189 灵帝崩，何进为宦官所杀，袁绍随即尽诛宦官，「轮子」停转——兵权此后归州牧与军阀。</text>
+    <text x="60" y="428" class="src">据《后汉书·梁冀传》《宦者列传》《窦武传》《何进传》。示意：只画在位起止，不表实际影响力强弱。</text>
+  </g>
+</svg>

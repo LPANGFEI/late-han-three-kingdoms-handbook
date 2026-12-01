@@ -1,0 +1,16 @@
+# Chrome 调试缓存（数 GB）
+.cache/
+.chrome-*/
+
+# 临时截图与中间产物
+shot-*.png
+crop-*.png
+roster.tmp.txt
+
+# 构建产物（node build.mjs 可重建）
+dist/
+
+# 备份快照
+backup/
+
+node_modules/

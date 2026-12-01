@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="官渡之战示意图：袁绍南下与曹操奇袭乌巢">
+  <defs>
+    <marker id="gd-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+    </marker>
+    <marker id="gd-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+    </marker>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">官渡之战</text>
+    <text x="44" y="80" class="b-sub">公元 200 年 · 袁绍南下，曹操守官渡、袭乌巢</text>
+
+    <!-- 山川 -->
+    <path d="M60 150 C180 130 260 160 360 150 C470 140 560 165 660 150 C760 135 860 160 960 145" class="water"/>
+    <text x="70" y="136" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">黄　河</text>
+    <path d="M420 300 C500 320 580 330 680 350 C760 365 820 380 900 390" class="water2"/>
+    <text x="700" y="378" class="b-sub" fill="#4a7a94">鸿沟（汴水）</text>
+    <path d="M145 95 L185 155 L225 115 L265 185 L305 135 L345 195" class="mtn"/>
+    <path d="M145 115 L185 170 L225 135 L265 200 L305 150" class="mtn" opacity=".35"/>
+    <text x="170" y="215" class="b-sub">太行山</text>
+
+    <!-- 袁军行动 -->
+    <path d="M540 120 L545 180 L600 230 L650 250 L610 375" class="route-blue" marker-end="url(#gd-blue)"/>
+    <text x="548" y="160" class="army-label txt-blue">袁军南下</text>
+    <path d="M540 120 C620 160 680 235 690 292" class="route-blue route-dash" marker-end="url(#gd-blue)"/>
+    <text x="632" y="205" class="b-sub txt-blue">袁军粮道</text>
+
+    <!-- 曹军行动 -->
+    <path d="M540 480 L590 400" class="route-red" marker-end="url(#gd-red)"/>
+    <text x="505" y="455" class="army-label txt-red">曹操退守</text>
+    <path d="M540 480 C540 390 565 285 600 240" class="route-red route-dash" marker-end="url(#gd-red)"/>
+    <text x="492" y="300" class="b-sub txt-red">救白马</text>
+    <path d="M606 380 C640 350 660 330 686 306" class="route-red route-dash" marker-end="url(#gd-red)"/>
+    <text x="620" y="340" class="army-label txt-red">夜袭乌巢</text>
+
+    <!-- 城邑 -->
+    <circle cx="540" cy="110" r="4.5" class="city"/><text x="552" y="115" class="city-label">邺</text>
+    <circle cx="545" cy="185" r="4.2" class="city"/><text x="556" y="190" class="city-label">黎阳</text>
+    <circle cx="600" cy="235" r="4.2" class="city"/><text x="611" y="240" class="city-label">白马</text>
+    <circle cx="650" cy="255" r="4.2" class="city"/><text x="661" y="260" class="city-label">延津</text>
+    <circle cx="690" cy="300" r="5.2" class="city-key"/><text x="701" y="305" class="city-label key">乌巢</text>
+    <text x="701" y="320" class="city-small">袁军粮囤</text>
+    <circle cx="600" cy="390" r="5.2" class="city-key"/><text x="611" y="395" class="city-label key">官渡</text>
+    <circle cx="540" cy="490" r="5" class="city-key"/><text x="551" y="495" class="city-label key">许</text>
+    <text x="551" y="510" class="city-small">献帝都城</text>
+    <circle cx="760" cy="400" r="4.2" class="city"/><text x="771" y="405" class="city-label">陈留</text>
+    <circle cx="700" cy="360" r="4.2" class="city"/><text x="711" y="365" class="city-label">酸枣</text>
+    <circle cx="400" cy="360" r="4.2" class="city"/><text x="411" y="365" class="city-label">洛阳</text>
+    
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue" marker-end="url(#gd-blue)"/>
+      <text x="46" y="22" class="b-legend">袁军行动</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="route-red" marker-end="url(#gd-red)"/>
+      <text x="196" y="22" class="b-legend">曹军行动</text>
+      <line x1="300" y1="18" x2="336" y2="18" class="route-red route-dash"/>
+      <text x="346" y="22" class="b-legend">奇袭／粮道</text>
+      <circle cx="470" cy="18" r="5" class="city-key"/>
+      <text x="482" y="22" class="b-legend">决战地点</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例，城邑与路线取大势</text>
+  </g>
+</svg>

@@ -1,0 +1,263 @@
+<svg viewBox="0 0 1040 790" role="img" aria-label="184、200、208、219、263、280 六个年份的势力形势小图组">
+  <defs>
+    <pattern id="hjx" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#a13a2c" stroke-width="1.6" opacity=".55"/>
+    </pattern>
+    <style>
+      .bmap .fillc { fill-opacity: .55; stroke: rgba(57,48,35,.35); stroke-width: .8; }
+      .bmap .hjz { fill: url(#hjx); stroke: #a13a2c; stroke-width: .9; }
+      .bmap .plab { font-family: var(--sans); font-size: 11px; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 1.7; stroke-linejoin: round; }
+      .bmap .ptitle { font-family: var(--display); font-size: 15px; fill: var(--ink); letter-spacing: .04em; }
+      .bmap .psub { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
+      .bmap .lg { font-family: var(--sans); font-size: 12px; fill: var(--ink-soft); }
+      .bmap .note { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-faint); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="760" rx="10" class="framex"/>
+    <text x="44" y="56" class="b-title">六帧势力形势：谁在什么年份占着哪</text>
+    <text x="44" y="80" class="b-sub">色块只表州级归属大势，不画郡界；同一州内多股并存时按主要控制者分色</text>
+  <g transform="translate(30,102)">
+    <text x="0" y="0" class="ptitle">184 · 黄巾起</text>
+    <text x="0" y="16" class="psub">八州响应，州郡募兵</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="hjz" fill="#a13a2c"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(370,102)">
+    <text x="0" y="0" class="ptitle">200 · 官渡之后</text>
+    <text x="0" y="16" class="psub">曹操守兖豫，袁绍据河北四州</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#8f6b4a"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#6b7f9e"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#6b7f9e"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#6b7f9e"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#6b7f9e"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d9a95c"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#8a9a6b"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#9c8b74"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(710,102)">
+    <text x="0" y="0" class="ptitle">208 · 赤壁之前</text>
+    <text x="0" y="16" class="psub">曹操新得荆州，孙刘联手</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#8f6b4a"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d9a95c"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#9c8b74"/>
+      <rect x="140.2" y="148.5" width="18.8" height="31.5" fill="#c07a3e" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(30,362)">
+    <text x="0" y="0" class="ptitle">219 · 关羽北伐</text>
+    <text x="0" y="16" class="psub">刘备跨有荆益，孙权全据江东</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#c07a3e"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#c07a3e"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="129.0" y="148.5" width="30.0" height="31.5" fill="#4f7f74" fill-opacity=".55"/>
+      <rect x="84" y="148.5" width="75" height="7.9" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(370,362)">
+    <text x="0" y="0" class="ptitle">263 · 蜀亡</text>
+    <text x="0" y="16" class="psub">邓艾入成都，益州入魏</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#a13a2c"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="84" y="148.5" width="75" height="17.3" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="14.4" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" fill="none" stroke="#c07a3e" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(710,362)">
+    <text x="0" y="0" class="ptitle">280 · 吴亡</text>
+    <text x="0" y="16" class="psub">王濬下建业，三家归晋</text>
+    <g transform="translate(0,24)">
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#a67c3d"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
+      <rect x="84" y="165.8" width="75" height="14.2" fill="#4f7f74" fill-opacity=".55"/>
+      <rect x="165" y="143.1" width="69" height="27.9" fill="#4f7f74" fill-opacity=".55"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="84" y="165.8" width="75" height="14.2" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <rect x="165" y="143.1" width="69" height="27.9" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
+      <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
+      <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
+      <text x="154.5" y="75.5" class="plab" text-anchor="middle" style="font-size:11px">冀</text>
+      <text x="210.0" y="69.5" class="plab" text-anchor="middle" style="font-size:11px">青</text>
+      <text x="102.0" y="95.8" class="plab" text-anchor="middle" style="font-size:11px">司</text>
+      <text x="156.0" y="111.5" class="plab" text-anchor="middle" style="font-size:11px">兖</text>
+      <text x="207.0" y="108.5" class="plab" text-anchor="middle" style="font-size:11px">徐</text>
+      <text x="121.5" y="135.5" class="plab" text-anchor="middle" style="font-size:11px">豫</text>
+      <text x="43.5" y="129.5" class="plab" text-anchor="middle" style="font-size:11px">益</text>
+      <text x="121.5" y="167.8" class="plab" text-anchor="middle" style="font-size:11px">荆</text>
+      <text x="199.5" y="152.0" class="plab" text-anchor="middle" style="font-size:11px">扬</text>
+      <text x="196.5" y="191.0" class="plab" text-anchor="middle" style="font-size:11px">交</text>
+    </g>
+  </g>
+  <g transform="translate(30,620)">
+    <text x="0" y="0" class="lg" style="fill:var(--cinnabar);letter-spacing:.18em;font-size:11px">图例</text>
+    <rect x="0" y="10" width="18" height="12" rx="2" fill="#d8cbb0" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="26" y="20" class="lg">汉（184）</text>
+    <rect x="196" y="10" width="18" height="12" rx="2" fill="#a13a2c" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="222" y="20" class="lg">曹操／魏</text>
+    <rect x="392" y="10" width="18" height="12" rx="2" fill="#6b7f9e" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="418" y="20" class="lg">袁绍</text>
+    <rect x="588" y="10" width="18" height="12" rx="2" fill="#8a9a6b" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="614" y="20" class="lg">刘表</text>
+    <rect x="784" y="10" width="18" height="12" rx="2" fill="#d9a95c" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="810" y="20" class="lg">刘璋</text>
+    <rect x="0" y="36" width="18" height="12" rx="2" fill="#8f6b4a" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="26" y="46" class="lg">马腾·韩遂</text>
+    <rect x="196" y="36" width="18" height="12" rx="2" fill="#c07a3e" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="222" y="46" class="lg">刘备／蜀</text>
+    <rect x="392" y="36" width="18" height="12" rx="2" fill="#4f7f74" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="418" y="46" class="lg">孙权／吴</text>
+    <rect x="588" y="36" width="18" height="12" rx="2" fill="#a67c3d" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="614" y="46" class="lg">晋</text>
+    <rect x="784" y="36" width="18" height="12" rx="2" fill="#9c8b74" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <text x="810" y="46" class="lg">士燮</text>
+    <rect x="4" y="66" width="18" height="12" rx="2" fill="url(#hjx)" stroke="#a13a2c" stroke-width=".7"/>
+    <text x="30" y="76" class="lg">黄巾（响应八州）</text>
+    <rect x="220" y="66" width="18" height="12" rx="2" fill="none" stroke="var(--ink-faint)" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="246" y="76" class="lg">虚线框：该年亡国（蜀 263、吴 280）</text>
+  </g>
+  <text x="44" y="736" class="note">底图同 4.1：州郡骨架取《后汉书·郡国志》（140 年），汉末增置从略。184 年黄巾为流动起事，斜线只标响应八州，不表实际控制。</text>
+  <text x="44" y="758" class="note">分色口径：200 年司隶关中诸将名义附曹，未细分；208 荆州大部属曹操，江夏刘琦、刘备据之；219 荆州北属曹操、西属刘备、东属孙权；263、280 荆州按南北分色。交界与郡级归属从略。</text>
+  </g>
+</svg>

@@ -1,0 +1,108 @@
+<svg viewBox="0 0 1040 632" role="img" aria-label="汉末三国官制总图：中央、加官监察、地方、军职">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- 皇帝 -->
+  <rect x="440" y="14" width="160" height="46" rx="6" class="bx bx-king"/>
+  <text x="520" y="44" class="lbl" text-anchor="middle">皇　帝</text>
+
+  <path d="M520 60 V78 M130 78 H910 M130 78 V94 M390 78 V94 M650 78 V94 M910 78 V94" class="ln"/>
+
+  <!-- 三公 + 尚书台 -->
+  <rect x="20" y="94" width="220" height="54" rx="6" class="bx"/>
+  <text x="130" y="118" class="lbl" text-anchor="middle">太　尉</text>
+  <text x="130" y="137" class="sm" text-anchor="middle">掌兵事</text>
+
+  <rect x="280" y="94" width="220" height="54" rx="6" class="bx"/>
+  <text x="390" y="118" class="lbl" text-anchor="middle">司　徒</text>
+  <text x="390" y="137" class="sm" text-anchor="middle">掌民事</text>
+
+  <rect x="540" y="94" width="220" height="54" rx="6" class="bx"/>
+  <text x="650" y="118" class="lbl" text-anchor="middle">司　空</text>
+  <text x="650" y="137" class="sm" text-anchor="middle">掌水土</text>
+
+  <rect x="800" y="94" width="220" height="54" rx="6" class="bx bx-key"/>
+  <text x="910" y="116" class="lbl" text-anchor="middle">尚书台</text>
+  <text x="910" y="137" class="sm" text-anchor="middle">尚书令 · 仆射 · 六曹</text>
+
+  <!-- 九卿 -->
+  <path d="M130 148 V176 M390 148 V176 M650 148 V176" class="ln"/>
+  <path d="M18 176 H1018" class="ln"/>
+  <path d="M68 176 V196 M181 176 V196 M294 176 V196 M407 176 V196 M520 176 V196 M633 176 V196 M746 176 V196 M859 176 V196 M972 176 V196" class="ln"/>
+
+  <g class="row9">
+    <rect x="18" y="196" width="100" height="42" rx="5" class="bx"/><text x="68" y="222" class="sml" text-anchor="middle">太常</text>
+    <rect x="131" y="196" width="100" height="42" rx="5" class="bx"/><text x="181" y="222" class="sml" text-anchor="middle">光禄勋</text>
+    <rect x="244" y="196" width="100" height="42" rx="5" class="bx"/><text x="294" y="222" class="sml" text-anchor="middle">卫尉</text>
+    <rect x="357" y="196" width="100" height="42" rx="5" class="bx"/><text x="407" y="222" class="sml" text-anchor="middle">太仆</text>
+    <rect x="470" y="196" width="100" height="42" rx="5" class="bx"/><text x="520" y="222" class="sml" text-anchor="middle">廷尉</text>
+    <rect x="583" y="196" width="100" height="42" rx="5" class="bx"/><text x="633" y="222" class="sml" text-anchor="middle">大鸿胪</text>
+    <rect x="696" y="196" width="100" height="42" rx="5" class="bx"/><text x="746" y="222" class="sml" text-anchor="middle">宗正</text>
+    <rect x="809" y="196" width="100" height="42" rx="5" class="bx"/><text x="859" y="222" class="sml" text-anchor="middle">大司农</text>
+    <rect x="922" y="196" width="100" height="42" rx="5" class="bx"/><text x="972" y="222" class="sml" text-anchor="middle">少府</text>
+  </g>
+
+  <!-- 加官与监察 -->
+  <text x="20" y="278" class="rowlab">加官 · 监察</text>
+  <rect x="30" y="292" width="300" height="44" rx="6" class="bx bx-dash"/>
+  <text x="180" y="319" class="sml" text-anchor="middle">加官：侍中 · 给事中 · 诸吏</text>
+
+  <rect x="350" y="292" width="300" height="44" rx="6" class="bx bx-dash"/>
+  <text x="500" y="319" class="sml" text-anchor="middle">御史台：御史中丞</text>
+
+  <rect x="670" y="292" width="300" height="44" rx="6" class="bx bx-dash"/>
+  <text x="820" y="319" class="sml" text-anchor="middle">司隶校尉（京畿监察）</text>
+
+  <!-- 地方 -->
+  <text x="20" y="380" class="rowlab">地　方</text>
+  <rect x="20" y="392" width="180" height="50" rx="6" class="bx"/>
+  <text x="110" y="414" class="lbl" text-anchor="middle">州牧 · 刺史</text>
+  <text x="110" y="432" class="sm" text-anchor="middle">州（十三部）</text>
+
+  <line x1="200" y1="417" x2="268" y2="417" class="ln arw"/>
+
+  <rect x="270" y="392" width="180" height="50" rx="6" class="bx"/>
+  <text x="360" y="414" class="lbl" text-anchor="middle">郡守 · 国相</text>
+  <text x="360" y="432" class="sm" text-anchor="middle">郡、王国（约百）</text>
+
+  <line x1="450" y1="417" x2="518" y2="417" class="ln arw"/>
+
+  <rect x="520" y="392" width="180" height="50" rx="6" class="bx"/>
+  <text x="610" y="414" class="lbl" text-anchor="middle">县令 · 县长</text>
+  <text x="610" y="432" class="sm" text-anchor="middle">县、侯国（千余）</text>
+
+  <line x1="700" y1="417" x2="768" y2="417" class="ln arw"/>
+
+  <rect x="770" y="392" width="180" height="50" rx="6" class="bx"/>
+  <text x="860" y="414" class="lbl" text-anchor="middle">乡 · 亭 · 里</text>
+  <text x="860" y="432" class="sm" text-anchor="middle">三老 · 啬夫 · 游徼</text>
+
+  <!-- 军职 -->
+  <text x="20" y="480" class="rowlab">军　职</text>
+  <rect x="20" y="492" width="150" height="46" rx="6" class="bx"/>
+  <text x="95" y="520" class="sml" text-anchor="middle">大将军</text>
+
+  <line x1="170" y1="515" x2="208" y2="515" class="ln arw"/>
+
+  <rect x="210" y="492" width="230" height="46" rx="6" class="bx"/>
+  <text x="325" y="520" class="sml" text-anchor="middle">骠骑 · 车骑 · 卫将军</text>
+
+  <line x1="440" y1="515" x2="478" y2="515" class="ln arw"/>
+
+  <rect x="480" y="492" width="260" height="46" rx="6" class="bx"/>
+  <text x="610" y="520" class="sml" text-anchor="middle">四征 · 四镇 · 四安 · 四平</text>
+
+  <line x1="740" y1="515" x2="778" y2="515" class="ln arw"/>
+
+  <rect x="780" y="492" width="170" height="46" rx="6" class="bx"/>
+  <text x="865" y="520" class="sml" text-anchor="middle">杂号将军</text>
+
+  <path d="M865 538 V556 H625" class="ln"/>
+  <rect x="480" y="556" width="260" height="42" rx="6" class="bx bx-dash"/>
+  <text x="610" y="582" class="sml" text-anchor="middle">校尉 · 中郎将 · 都尉</text>
+
+  <text x="20" y="620" class="note">示意图，非严格品序。建安十三年（公元 208 年）曹操罢三公、置丞相；魏晋以后尚书台渐掌实权，三公多成虚位。</text>
+</svg>
