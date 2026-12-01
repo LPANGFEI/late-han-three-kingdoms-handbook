@@ -1,0 +1,73 @@
+<svg viewBox="0 0 1040 560" role="img" aria-label="汉末谷价对数刻度散点图：从丰年石五钱到兴平元年斛五十万钱">
+  <defs>
+    <style>
+      .gj-pt { font-family: var(--sans); font-size: 13px; font-weight: 600; fill: var(--ink); }
+      .gj-sub { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+      .gj-tick { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
+      .gj-stem { stroke: var(--line-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+      .gj-span { stroke: var(--cinnabar); stroke-width: 1.2; stroke-dasharray: 5 4; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="520" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">谷价腾踊：同一商品百倍千倍的价差</text>
+    <text x="44" y="80" class="b-sub">钱／斛（石）· 对数刻度 · 各点为约数</text>
+
+    <!-- 跨度标 -->
+    <line x1="140" y1="118" x2="960" y2="118" class="gj-span"/>
+    <line x1="140" y1="112" x2="140" y2="124" stroke="var(--cinnabar)" stroke-width="1.2"/>
+    <line x1="960" y1="112" x2="960" y2="124" stroke="var(--cinnabar)" stroke-width="1.2"/>
+    <text x="550" y="110" class="gj-pt" text-anchor="middle" fill="var(--cinnabar)">同一斛谷：5 钱 → 500000 钱 · 十万倍</text>
+
+    <!-- 竖茎 -->
+    <line x1="140" y1="380" x2="140" y2="440" class="gj-stem"/>
+    <line x1="304" y1="330" x2="304" y2="440" class="gj-stem"/>
+    <line x1="759.6" y1="270" x2="759.6" y2="440" class="gj-stem"/>
+    <line x1="894.8" y1="210" x2="894.8" y2="440" class="gj-stem"/>
+    <line x1="960" y1="150" x2="960" y2="440" class="gj-stem"/>
+
+    <!-- 点与标 -->
+    <circle cx="140" cy="380" r="5.5" fill="var(--gold)"/>
+    <text x="152" y="372" class="gj-pt">丰年 · 谷石五钱</text>
+    <text x="152" y="390" class="gj-sub">汉宣帝时 ·《汉书·食货志》</text>
+
+    <circle cx="304" cy="330" r="5.5" fill="var(--gold)"/>
+    <text x="316" y="322" class="gj-pt">太平年景 · 谷石数十钱</text>
+    <text x="316" y="340" class="gj-sub">约数 · 写作量级参照</text>
+
+    <circle cx="759.6" cy="270" r="5.5" fill="var(--cinnabar)"/>
+    <text x="748" y="262" class="gj-pt" text-anchor="end">190 董卓坏钱后 · 谷石数万</text>
+    <text x="748" y="280" class="gj-sub" text-anchor="end">劣币驱逐良币 ·《后汉书·董卓传》</text>
+
+    <circle cx="894.8" cy="210" r="5.5" fill="var(--cinnabar)"/>
+    <text x="883" y="202" class="gj-pt" text-anchor="end">194 · 豆麦一斛二十万钱</text>
+
+    <circle cx="960" cy="150" r="6.5" fill="var(--cinnabar-dark)"/>
+    <text x="948" y="142" class="gj-pt" text-anchor="end">194 · 谷一斛五十万钱</text>
+    <text x="948" y="160" class="gj-sub" text-anchor="end">兴平元年三辅大旱 · 人相食啖 ·《后汉书·献帝纪》</text>
+
+    <!-- 对数轴 -->
+    <line x1="140" y1="440" x2="960" y2="440" stroke="var(--line-strong)" stroke-width="1.2"/>
+    <g stroke="var(--line-strong)" stroke-width="1">
+      <line x1="140" y1="440" x2="140" y2="447"/>
+      <line x1="189.4" y1="440" x2="189.4" y2="447"/>
+      <line x1="353.4" y1="440" x2="353.4" y2="447"/>
+      <line x1="517.4" y1="440" x2="517.4" y2="447"/>
+      <line x1="681.4" y1="440" x2="681.4" y2="447"/>
+      <line x1="845.4" y1="440" x2="845.4" y2="447"/>
+      <line x1="960" y1="440" x2="960" y2="447"/>
+    </g>
+    <text x="140" y="464" class="gj-tick" text-anchor="middle">5</text>
+    <text x="189.4" y="464" class="gj-tick" text-anchor="middle">10</text>
+    <text x="353.4" y="464" class="gj-tick" text-anchor="middle">100</text>
+    <text x="517.4" y="464" class="gj-tick" text-anchor="middle">1000</text>
+    <text x="681.4" y="464" class="gj-tick" text-anchor="middle">1万</text>
+    <text x="845.4" y="464" class="gj-tick" text-anchor="middle">10万</text>
+    <text x="960" y="464" class="gj-tick" text-anchor="middle">50万</text>
+    <text x="140" y="486" class="gj-sub">对数刻度：每格十倍，不是等差</text>
+
+    <text x="44" y="512" class="b-note">谷一斛五十万是极端饥荒叠加币崩，不可当常态物价；「数万」「数十」皆约数，图中取量级定位。示意。</text>
+    <text x="44" y="532" class="b-note">据《汉书·食货志》《后汉书·董卓传》《献帝纪》；详见卷七 7.3。</text>
+  </g>
+</svg>

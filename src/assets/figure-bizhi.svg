@@ -1,0 +1,144 @@
+<svg viewBox="0 0 1040 600" role="img" aria-label="190—280年币制演变时间轴：五铢基准、董卓小钱、谷帛令、蜀直百、吴大泉序列">
+  <defs>
+    <marker id="bz-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+    <style>
+      .bz-t { font-family: var(--sans); font-size: 13px; font-weight: 600; fill: var(--ink); }
+      .bz-v { font-family: var(--display); font-size: 19px; fill: var(--cinnabar-dark); }
+      .bz-s { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
+      .bz-tick { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
+      .bz-stem { stroke: var(--line-strong); stroke-width: 1.1; }
+      .bz-chain { fill: none; stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 5 4; color: var(--jade); marker-end: url(#bz-ar); }
+      .bz-han { fill: rgba(203,182,143,0.28); stroke: #8a6a44; stroke-width: 1.2; }
+      .bz-wu { fill: rgba(79,127,116,0.14); stroke: var(--jade); stroke-width: 1.2; }
+      .bz-shu { fill: rgba(192,122,62,0.16); stroke: #8a5528; stroke-width: 1.2; }
+      .bz-wei { fill: rgba(161,58,44,0.10); stroke: var(--cinnabar); stroke-width: 1.2; }
+      .bz-neutral { fill: var(--paper); stroke: var(--line-strong); stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="560" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">从五铢到当千：面值膨胀与信用崩溃</text>
+    <text x="44" y="80" class="b-sub">公元 190—280 · 面值倍数以五铢钱为基准 1 · 虚价货币收兑民间财富</text>
+
+    <!-- 基准与图例 -->
+    <rect x="44" y="100" width="252" height="32" rx="6" class="bz-neutral"/>
+    <text x="58" y="121" class="bz-t">基准：东汉中五铢钱 ＝ 1</text>
+    <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
+      <rect x="640" y="106" width="14" height="14" fill="#cbb68f" fill-opacity=".6" stroke="#8a6a44"/>
+      <text x="660" y="117">汉廷</text>
+      <rect x="712" y="106" width="14" height="14" fill="#a13a2c" fill-opacity=".45" stroke="#76271f"/>
+      <text x="732" y="117">魏</text>
+      <rect x="768" y="106" width="14" height="14" fill="#c07a3e" fill-opacity=".5" stroke="#8a5528"/>
+      <text x="788" y="117">蜀</text>
+      <rect x="824" y="106" width="14" height="14" fill="#4f7f74" fill-opacity=".45" stroke="#35594d"/>
+      <text x="844" y="117">吴</text>
+      <line x1="884" y1="113" x2="918" y2="113" class="bz-chain"/>
+      <text x="926" y="117">年份未明</text>
+    </g>
+
+    <!-- 吴大泉序列题 -->
+    <text x="470" y="166" class="bz-s" fill="var(--jade)">孙吴大泉序列 · 面值越铸越大</text>
+
+    <!-- 轴上卡：190 董卓小钱 -->
+    <rect x="60" y="180" width="170" height="84" rx="7" class="bz-han"/>
+    <text x="74" y="204" class="bz-t">190 · 董卓小钱</text>
+    <text x="74" y="226" class="bz-s">坏五铢 · 取铜人钟虡充铸</text>
+    <text x="74" y="244" class="bz-s">无轮郭文章 · 劣币</text>
+    <line x1="120" y1="264" x2="120" y2="340" class="bz-stem"/>
+
+    <!-- 轴上卡：221 谷帛令 -->
+    <rect x="300" y="180" width="150" height="84" rx="7" class="bz-neutral"/>
+    <text x="314" y="204" class="bz-t">221 · 曹丕罢五铢</text>
+    <text x="314" y="226" class="bz-s">以谷帛为市 · 实物货币</text>
+    <text x="314" y="244" class="bz-s">湿谷薄绢之弊</text>
+    <line x1="409.3" y1="264" x2="409.3" y2="340" class="bz-stem"/>
+
+    <!-- 吴四卡 -->
+    <rect x="470" y="180" width="130" height="84" rx="7" class="bz-wu"/>
+    <text x="482" y="202" class="bz-t">236 · 大泉五百</text>
+    <text x="482" y="230" class="bz-v" fill="var(--jade)">×500</text>
+    <text x="482" y="252" class="bz-s">嘉禾五年</text>
+    <line x1="549.3" y1="264" x2="549.3" y2="340" class="bz-stem"/>
+
+    <rect x="610" y="180" width="130" height="84" rx="7" class="bz-wu"/>
+    <text x="622" y="202" class="bz-t">238 · 大泉当千</text>
+    <text x="622" y="230" class="bz-v" fill="var(--jade)">×1000</text>
+    <text x="622" y="252" class="bz-s">赤乌元年</text>
+    <path d="M568 340 V302 H675 V264" fill="none" class="bz-stem"/>
+
+    <rect x="750" y="180" width="130" height="84" rx="7" class="bz-wu" stroke-dasharray="5 4"/>
+    <text x="762" y="202" class="bz-t">其后 · 大泉二千</text>
+    <text x="762" y="230" class="bz-v" fill="var(--jade)">×2000</text>
+    <text x="762" y="252" class="bz-s">年份史无明文</text>
+    <path d="M740 222 H750" class="bz-chain"/>
+
+    <rect x="890" y="180" width="118" height="84" rx="7" class="bz-wu" stroke-dasharray="5 4"/>
+    <text x="900" y="202" class="bz-t">其后 · 大泉五千</text>
+    <text x="900" y="230" class="bz-v" fill="var(--jade)">×5000</text>
+    <text x="900" y="252" class="bz-s">年份史无明文</text>
+    <path d="M880 222 H890" class="bz-chain"/>
+
+    <!-- 时间轴 -->
+    <line x1="120" y1="340" x2="960" y2="340" stroke="var(--line-strong)" stroke-width="1.3"/>
+    <g stroke="var(--line-strong)" stroke-width="1">
+      <line x1="120" y1="340" x2="120" y2="347"/>
+      <line x1="213.3" y1="340" x2="213.3" y2="347"/>
+      <line x1="306.7" y1="340" x2="306.7" y2="347"/>
+      <line x1="400" y1="340" x2="400" y2="347"/>
+      <line x1="493.3" y1="340" x2="493.3" y2="347"/>
+      <line x1="586.7" y1="340" x2="586.7" y2="347"/>
+      <line x1="680" y1="340" x2="680" y2="347"/>
+      <line x1="773.3" y1="340" x2="773.3" y2="347"/>
+      <line x1="866.7" y1="340" x2="866.7" y2="347"/>
+      <line x1="960" y1="340" x2="960" y2="347"/>
+    </g>
+    <g class="bz-tick" text-anchor="middle">
+      <text x="120" y="362">190</text>
+      <text x="213.3" y="362">200</text>
+      <text x="306.7" y="362">210</text>
+      <text x="400" y="362">220</text>
+      <text x="493.3" y="362">230</text>
+      <text x="586.7" y="362">240</text>
+      <text x="680" y="362">250</text>
+      <text x="773.3" y="362">260</text>
+      <text x="866.7" y="362">270</text>
+      <text x="960" y="362">280</text>
+    </g>
+    <g fill="var(--ink)">
+      <circle cx="120" cy="340" r="4"/>
+      <circle cx="344" cy="340" r="4"/>
+      <circle cx="409.3" cy="340" r="4"/>
+      <circle cx="465.3" cy="340" r="4"/>
+      <circle cx="549.3" cy="340" r="4"/>
+      <circle cx="568" cy="340" r="4"/>
+      <circle cx="642.7" cy="340" r="4"/>
+    </g>
+
+    <!-- 轴下卡：214 蜀直百 -->
+    <line x1="344" y1="340" x2="344" y2="380" class="bz-stem"/>
+    <rect x="270" y="380" width="160" height="84" rx="7" class="bz-shu"/>
+    <text x="284" y="404" class="bz-t">214 · 蜀直百五铢</text>
+    <text x="284" y="432" class="bz-v" fill="#8a5528">×100</text>
+    <text x="284" y="454" class="bz-s">刘巴议 · 数月府库充实</text>
+
+    <!-- 轴下卡：227 复五铢 -->
+    <line x1="465.3" y1="340" x2="465.3" y2="380" class="bz-stem"/>
+    <rect x="440" y="380" width="150" height="84" rx="7" class="bz-wei"/>
+    <text x="454" y="404" class="bz-t">227 · 明帝复五铢</text>
+    <text x="454" y="432" class="bz-v">回到基准 1</text>
+    <text x="454" y="454" class="bz-s">谷帛并未退场 · 钱帛并行</text>
+
+    <!-- 轴下卡：246 罢大钱 -->
+    <line x1="642.7" y1="340" x2="642.7" y2="380" class="bz-stem"/>
+    <rect x="610" y="380" width="160" height="84" rx="7" class="bz-wu" stroke-dasharray="5 4"/>
+    <text x="624" y="404" class="bz-t">246 · 尝诏罢大钱</text>
+    <text x="624" y="426" class="bz-s">赤乌九年 · 民不堪命</text>
+    <text x="624" y="444" class="bz-s">私铸越禁越多 · 物价腾踊</text>
+
+    <text x="44" y="508" class="b-note">面值倍数只是名目，不是购买力；「其后」不系年。示意。</text>
+    <text x="44" y="530" class="b-note">大泉二千、五千年份史无明文。据《三国志·吴主传》《文帝纪》《晋书·食货志》、卷七 7.3。</text>
+  </g>
+</svg>

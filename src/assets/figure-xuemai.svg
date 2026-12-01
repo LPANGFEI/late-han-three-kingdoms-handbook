@@ -1,0 +1,117 @@
+<svg viewBox="0 0 1040 680" role="img" aria-label="汉末三国学脉图：今古文经学、清议到玄学、荆州学术与建安文学">
+  <defs>
+    <marker id="xm-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+    <style>
+      .xm-h { font-family: var(--sans); font-size: 11px; fill: var(--cinnabar); letter-spacing: .18em; }
+      .xm-t { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .xm-s { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
+      .xm-flow { fill: none; stroke: var(--line-strong); stroke-width: 1.3; color: var(--line-strong); marker-end: url(#xm-ar); }
+      .xm-dash { fill: none; stroke: var(--line-strong); stroke-width: 1.1; stroke-dasharray: 5 4; }
+      .xm-key { fill: rgba(161,58,44,0.08); stroke: var(--cinnabar); stroke-width: 1.2; }
+      .xm-jade { fill: rgba(53,89,77,0.08); stroke: var(--jade); stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="640" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">学脉三股：经学合流、清议转玄、建安文章</text>
+    <text x="44" y="80" class="b-sub">汉末三国学术地图 · 连线表影响与并行，非严格师承</text>
+
+    <!-- 列题 -->
+    <text x="44" y="108" class="xm-h">经学 · 今古文与郑王</text>
+    <text x="380" y="108" class="xm-h">名士话语 · 清议到玄学</text>
+    <text x="716" y="108" class="xm-h">荆州学术 · 建安文学</text>
+
+    <!-- 列A：经学 -->
+    <rect x="44" y="120" width="280" height="74" rx="7" class="bx"/>
+    <text x="58" y="144" class="xm-t">今文经 · 官学</text>
+    <text x="58" y="164" class="xm-s">十四博士守家法 · 微言大义灾异谶纬</text>
+    <text x="58" y="182" class="xm-s">白虎观论经（79）·《白虎通义》钦定</text>
+
+    <rect x="44" y="210" width="280" height="74" rx="7" class="bx"/>
+    <text x="58" y="234" class="xm-t">古文经 · 民间</text>
+    <text x="58" y="254" class="xm-s">《左传》《毛诗》《周官》· 名物训诂</text>
+    <text x="58" y="272" class="xm-s">刘歆争立博士 · 贾逵、马融治《左氏》</text>
+
+    <rect x="44" y="300" width="280" height="80" rx="7" class="xm-key"/>
+    <text x="58" y="324" class="xm-t">郑玄（127—200）· 合流</text>
+    <text x="58" y="344" class="xm-s">遍注群经 · 拆今古文壁垒 · 弟子数百千人</text>
+    <text x="58" y="362" class="xm-s">驳何休《公羊》· 何休叹「操吾矛以伐我」</text>
+
+    <rect x="44" y="396" width="280" height="74" rx="7" class="bx"/>
+    <text x="58" y="420" class="xm-t">王肃（195—256）· 立异</text>
+    <text x="58" y="440" class="xm-s">专与郑玄立异 ·《圣证论》托孔子家语</text>
+    <text x="58" y="458" class="xm-s">借司马氏之势立官学 · 郑王之争贯穿魏晋</text>
+
+    <path d="M44 157 H32 V340 H44" class="xm-flow"/>
+    <path d="M184 284 V300" class="xm-flow"/>
+    <path d="M184 380 V396" class="xm-flow"/>
+
+    <!-- 列B：清议到玄学 -->
+    <rect x="380" y="120" width="280" height="74" rx="7" class="bx"/>
+    <text x="394" y="144" class="xm-t">清议 · 月旦评</text>
+    <text x="394" y="164" class="xm-s">许靖许劭兄弟每月品题乡党人物</text>
+    <text x="394" y="182" class="xm-s">舆论定价的名声市场 · 曹操求评「乱世英雄」</text>
+
+    <rect x="380" y="210" width="280" height="64" rx="7" class="bx"/>
+    <text x="394" y="234" class="xm-t">党锢（166—184）</text>
+    <text x="394" y="254" class="xm-s">清议抨击宦官失败 · 话语转向鉴人与论理</text>
+
+    <rect x="380" y="290" width="280" height="74" rx="7" class="bx"/>
+    <text x="394" y="314" class="xm-t">才性四本 ·《人物志》</text>
+    <text x="394" y="334" class="xm-s">傅嘏同 · 李丰异 · 钟会合 · 王广离</text>
+    <text x="394" y="352" class="xm-s">刘邵十二流业 · 品题之学系统化</text>
+
+    <rect x="380" y="380" width="280" height="80" rx="7" class="xm-key"/>
+    <text x="394" y="404" class="xm-t">正始之音 · 何晏 王弼</text>
+    <text x="394" y="424" class="xm-s">240—249 洛阳谈《老》《庄》《易》· 贵无</text>
+    <text x="394" y="442" class="xm-s">得意忘象 · 解经从章句转向义理思辨</text>
+
+    <rect x="380" y="476" width="280" height="74" rx="7" class="xm-jade"/>
+    <text x="394" y="500" class="xm-t">竹林名士 · 嵇康 阮籍</text>
+    <text x="394" y="520" class="xm-s">越名教而任自然 · 七贤结局分化</text>
+    <text x="394" y="538" class="xm-s">262 嵇康被杀 · 放达是玄学的政治注脚</text>
+
+    <path d="M520 194 V210" class="xm-flow"/>
+    <path d="M520 274 V290" class="xm-flow"/>
+    <path d="M520 364 V380" class="xm-flow"/>
+    <path d="M520 460 V476" class="xm-flow"/>
+
+    <!-- 郑玄到正始：方法转向 -->
+    <path d="M324 350 H352 V410 H380" class="xm-flow"/>
+    <text x="367" y="380" class="xm-s" transform="rotate(-90 367 380)" text-anchor="middle">拆家法 → 扫象数</text>
+
+    <!-- 列C：荆州与建安 -->
+    <rect x="716" y="120" width="280" height="96" rx="7" class="bx"/>
+    <text x="730" y="144" class="xm-t">荆州 · 学术避难所</text>
+    <text x="730" y="164" class="xm-s">刘表安慰赈赡 · 关西兖豫学士归者以千数</text>
+    <text x="730" y="182" class="xm-s">司马徽品题 · 庞德公（见庞统条）</text>
+    <text x="730" y="200" class="xm-s">王粲依刘表 ·《登楼赋》「虽信美而非吾土」</text>
+
+    <rect x="716" y="250" width="280" height="130" rx="7" class="xm-key"/>
+    <text x="730" y="274" class="xm-t">建安文学 · 三曹七子</text>
+    <text x="730" y="294" class="xm-s">三曹：曹操 · 曹丕 · 曹植 · 乐府旧题写时事</text>
+    <text x="730" y="312" class="xm-s">七子：孔融 陈琳 王粲 徐幹 阮瑀 应玚 刘桢</text>
+    <text x="730" y="330" class="xm-s">曹丕《典论·论文》：文章经国之大业</text>
+    <text x="730" y="348" class="xm-s">建安风骨 · 慷慨悲凉梗概多气</text>
+    <text x="730" y="366" class="xm-s">217 大疫五子俱尽 · 邺下唱和终结</text>
+
+    <rect x="716" y="414" width="280" height="64" rx="7" class="bx"/>
+    <text x="730" y="438" class="xm-t">蔡琰 ·《悲愤诗》</text>
+    <text x="730" y="458" class="xm-s">战乱的第一人称证词 · 文姬归汉约 207（通行）</text>
+
+    <path d="M856 216 V250" class="xm-flow"/>
+    <text x="866" y="238" class="xm-s">王粲入邺</text>
+    <path d="M856 380 V414" class="xm-dash"/>
+
+    <!-- 才性与建安并行 -->
+    <path d="M660 327 H716" class="xm-dash"/>
+
+    <!-- 注 -->
+    <text x="44" y="580" class="b-note">清议一支被收编为九品中正（220），一支升华为玄学清谈；郑玄拆家法与王弼扫象数是同一条路的两段。文学自觉与思辨转向同期。</text>
+    <text x="44" y="602" class="b-note">示意。荆州节点据卷七 7.5 刘表学士与庞统条（司马徽、庞德公）；宋衷未见于本书正文，不立节点。</text>
+    <text x="44" y="624" class="b-note">据《后汉书·儒林列传》《郑玄传》《党锢列传》《许劭传》；《三国志·王粲传》《钟会传》裴注；《世说新语·文学》；卷八 8.1—8.3、8.7。</text>
+  </g>
+</svg>

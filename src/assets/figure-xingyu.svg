@@ -1,0 +1,106 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="汉末刑狱九步流程图：告劾、逮系、掠讯、爰书、读鞫、乞鞫、覆案、谳报、行刑">
+  <defs>
+    <marker id="xy-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+    <style>
+      .xy-t { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .xy-s { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
+      .xy-f { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .xy-flow { fill: none; stroke: var(--line-strong); stroke-width: 1.4; color: var(--line-strong); marker-end: url(#xy-ar); }
+      .xy-side { fill: none; stroke: var(--cinnabar); stroke-width: 1.2; stroke-dasharray: 5 4; color: var(--cinnabar); marker-end: url(#xy-ar); }
+      .xy-warn { fill: rgba(161,58,44,0.06); stroke: var(--cinnabar); stroke-width: 1.1; }
+      .xy-gate { fill: rgba(53,89,77,0.08); stroke: var(--jade); stroke-width: 1.1; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="580" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">刑狱九步：一个案子怎么走完</text>
+    <text x="44" y="80" class="b-sub">郡县常规程序 · 乞鞫与录囚是两道纠偏闸 · 诏狱是另一条轨</text>
+
+    <!-- 上排五步 -->
+    <rect x="44" y="120" width="172" height="100" rx="7" class="bx"/>
+    <text x="58" y="144" class="xy-t">① 告劾</text>
+    <text x="58" y="166" class="xy-s">民告发 · 官劾举</text>
+    <text x="58" y="184" class="xy-s">审讯不得超出告劾范围</text>
+    <text x="58" y="202" class="xy-f">张家山《二年律令》简113</text>
+
+    <rect x="235" y="120" width="172" height="100" rx="7" class="bx"/>
+    <text x="249" y="144" class="xy-t">② 逮系</text>
+    <text x="249" y="166" class="xy-s">收捕系狱</text>
+    <text x="249" y="184" class="xy-s">郡县狱：县初审→郡决狱</text>
+    <text x="249" y="202" class="xy-f">疑狱谳廷尉 · 诏狱另轨</text>
+
+    <rect x="426" y="120" width="172" height="100" rx="7" class="bx"/>
+    <text x="440" y="144" class="xy-t">③ 掠讯</text>
+    <text x="440" y="166" class="xy-s">拷问取囚辞</text>
+    <text x="440" y="184" class="xy-s">古义：五听三刺三宥</text>
+    <text x="440" y="202" class="xy-f">阳球考王甫「五毒备极」</text>
+
+    <rect x="617" y="120" width="172" height="100" rx="7" class="bx"/>
+    <text x="631" y="144" class="xy-t">④ 爰书</text>
+    <text x="631" y="166" class="xy-s">记录囚辞的文书</text>
+    <text x="631" y="184" class="xy-s">「以此书易其辞处」</text>
+    <text x="631" y="202" class="xy-f">苏林注《汉书·张汤传》</text>
+
+    <rect x="808" y="120" width="172" height="100" rx="7" class="bx"/>
+    <text x="822" y="144" class="xy-t">⑤ 读鞫</text>
+    <text x="822" y="166" class="xy-s">鞫狱毕 · 宣读判决</text>
+    <text x="822" y="184" class="xy-f">「读鞫」之名据通行说法</text>
+
+    <path d="M216 170 H235" class="xy-flow"/>
+    <path d="M407 170 H426" class="xy-flow"/>
+    <path d="M598 170 H617" class="xy-flow"/>
+    <path d="M789 170 H808" class="xy-flow"/>
+    <path d="M894 220 V280" class="xy-flow"/>
+
+    <!-- 下排四步（右起） -->
+    <rect x="808" y="280" width="172" height="100" rx="7" class="bx-key"/>
+    <text x="822" y="302" class="xy-t">⑥ 乞鞫 · 上诉</text>
+    <text x="822" y="322" class="xy-s">狱决一岁内许自诉</text>
+    <text x="822" y="340" class="xy-s">死罪由亲属代乞</text>
+    <text x="822" y="358" class="xy-s">乞鞫不审，加罪一等</text>
+    <text x="822" y="374" class="xy-f">魏律除二岁刑以上家人乞鞫</text>
+
+    <rect x="617" y="280" width="172" height="100" rx="7" class="bx-key"/>
+    <text x="631" y="302" class="xy-t">⑦ 覆案 · 复审</text>
+    <text x="631" y="322" class="xy-s">二千石官令都吏覆之</text>
+    <text x="631" y="340" class="xy-s">移旁近郡覆治</text>
+    <text x="631" y="358" class="xy-f">张家山简116—117</text>
+
+    <rect x="426" y="280" width="172" height="100" rx="7" class="bx"/>
+    <text x="440" y="302" class="xy-t">⑧ 谳报</text>
+    <text x="440" y="322" class="xy-s">疑狱上谳廷尉</text>
+    <text x="440" y="340" class="xy-s">「皆处当以报」</text>
+    <text x="440" y="358" class="xy-f">县→郡→廷尉逐级</text>
+
+    <rect x="235" y="280" width="172" height="100" rx="7" class="bx"/>
+    <text x="249" y="302" class="xy-t">⑨ 行刑</text>
+    <text x="249" y="322" class="xy-s">秋冬行刑顺肃杀之气</text>
+    <text x="249" y="340" class="xy-s">85 年定：无以十一月、</text>
+    <text x="249" y="358" class="xy-s">十二月报囚</text>
+    <text x="249" y="374" class="xy-f">汉末州郡或盛夏断狱</text>
+
+    <path d="M808 330 H789" class="xy-flow"/>
+    <path d="M617 330 H598" class="xy-flow"/>
+    <path d="M426 330 H407" class="xy-flow"/>
+
+    <!-- 侧轨与纠偏 -->
+    <path d="M321 220 V248 H32 V460 H44" class="xy-side"/>
+    <rect x="44" y="420" width="440" height="80" rx="7" class="xy-warn"/>
+    <text x="58" y="444" class="xy-t">别轨 · 诏狱与黄门北寺狱</text>
+    <text x="58" y="466" class="xy-s">不走郡县常规：中常侍主导「杂考」，掠按日急，供辞自诬</text>
+    <text x="58" y="484" class="xy-s">李云、范滂、刘陶皆死北寺狱；少府若卢狱是第三个口子</text>
+
+    <path d="M703 380 V420" class="xy-side"/>
+    <rect x="520" y="420" width="464" height="80" rx="7" class="xy-gate"/>
+    <text x="534" y="444" class="xy-t">纠偏闸 · 录囚</text>
+    <text x="534" y="466" class="xy-s">天子／太后亲幸狱寺举冤狱：94 年和帝收洛阳令下狱</text>
+    <text x="534" y="484" class="xy-s">刺史行部录囚平反（通行）· 与行刑时令同为司法约束</text>
+
+    <text x="44" y="540" class="b-note">九步据 10.4 诉讼程序卡；⑥⑦为复审环节，⑧为疑狱上报，常规判决不经⑧直达⑨。示意。</text>
+    <text x="44" y="562" class="b-note">张家山《二年律令》是汉初律，用以补程序名目；汉末实况以《晋书·刑法志》追述与《后汉书》纪传为准。</text>
+    <text x="44" y="584" class="b-note">据张家山汉简《二年律令》；《汉书·张汤传》；《后汉书·百官志》《酷吏列传》《和帝纪》《章帝纪》；《晋书·刑法志》；卷十 10.3—10.4。</text>
+  </g>
+</svg>

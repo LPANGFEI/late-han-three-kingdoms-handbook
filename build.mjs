@@ -73,6 +73,12 @@ for (const v of outline.volumes) {
     if (s.kind === "prose" && s.svg && !fs.existsSync(path.join(ASSETS, s.svg))) {
       errors.push(`章节 ${s.id} 缺少图文件 ${s.svg}`);
     }
+    if (s.kind === "prose" && s.svg2 && !fs.existsSync(path.join(ASSETS, s.svg2))) {
+      errors.push(`章节 ${s.id} 缺少图文件 ${s.svg2}`);
+    }
+    if (s.after && !fs.existsSync(path.join(CONTENT, s.after))) {
+      errors.push(`章节 ${s.id} 缺少附表文件 ${s.after}`);
+    }
   }
 }
 
@@ -252,6 +258,11 @@ function renderSection(s) {
     if (s.file) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
     else out.push(`<div class="pending"><b>待填</b> ${inline(s.brief || "")}</div>`);
     if (fig && s.figPlace === "after") out.push(fig);
+    if (s.svg2) {
+      out.push('<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg2)) + "</div>" +
+        `<figcaption>${inline(s.caption2 || "")}${s.disclaim2 ? ` <span class="disclaim">${inline(s.disclaim2)}</span>` : ""}</figcaption></figure>`);
+    }
+    if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
   } else if (s.kind === "figure") {
     const svg = read(path.join(ASSETS, s.svg));
     out.push('<figure class="fig">');
@@ -267,6 +278,7 @@ function renderSection(s) {
     if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
     if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
     if (fig2 && s.svg2Place === "after") out.push(fig2);
+    if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
   } else if (s.kind === "figure-pending") {
     out.push('<figure class="fig"><div class="canvas pending-canvas"><span>图 · 待绘</span><p>' + inline(s.caption || "") + "</p></div></figure>");
     if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
