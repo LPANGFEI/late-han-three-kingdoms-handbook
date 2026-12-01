@@ -242,6 +242,19 @@ function renderRoster(r) {
     `</details>`;
 }
 
+function renderEntryList(list) {
+  const out = [];
+  let lastGroup = null;
+  for (const e of list) {
+    if (e.group && e.group !== lastGroup) {
+      out.push(`<h4 class="group-title">${esc(e.group)}</h4>`);
+      lastGroup = e.group;
+    }
+    out.push(renderEntry(e));
+  }
+  return out.join("\n");
+}
+
 function renderSection(s) {
   const list = entriesBySection.get(s.id) || [];
   const out = [];
@@ -263,6 +276,7 @@ function renderSection(s) {
         `<figcaption>${inline(s.caption2 || "")}${s.disclaim2 ? ` <span class="disclaim">${inline(s.disclaim2)}</span>` : ""}</figcaption></figure>`);
     }
     if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
+    if (list.length) out.push(renderEntryList(list));
   } else if (s.kind === "figure") {
     const svg = read(path.join(ASSETS, s.svg));
     out.push('<figure class="fig">');
@@ -289,14 +303,9 @@ function renderSection(s) {
       out.push(`<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
       out.push("</figure>");
     }
-    let lastGroup = null;
-    for (const e of list) {
-      if (e.group && e.group !== lastGroup) {
-        out.push(`<h4 class="group-title">${esc(e.group)}</h4>`);
-        lastGroup = e.group;
-      }
-      out.push(renderEntry(e));
-    }
+    if (s.brief && (list.length || s.file)) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
+    if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
+    out.push(renderEntryList(list));
     if (s.after) {
       const ap = path.join(CONTENT, s.after);
       if (fs.existsSync(ap)) out.push(mdToHtml(read(ap)));
@@ -376,6 +385,13 @@ for (const v of outline.volumes) {
   }
 }
 
+/* ================= 字数统计 ================= */
+const hanCount = (s) => (s.match(/[一-鿿]/g) || []).length;
+let wordCount = 0;
+for (const f of fs.readdirSync(CONTENT)) if (f.endsWith(".md")) wordCount += hanCount(read(path.join(CONTENT, f)));
+for (const e of entries) wordCount += hanCount([e.titleFull || e.title, e.lede || "", ...(e.points || []), e.yanyi || "", ...(e.caveats || []).map((c) => c.text), (e.quote && e.quote.text) || "", e.source || ""].join(""));
+const wordTag = `正文约 ${(wordCount / 10000).toFixed(1)} 万字`;
+
 /* ================= 组装 ================= */
 const css = read(path.join(ASSETS, "style.css"));
 const js = read(path.join(ASSETS, "app.js"));
@@ -424,7 +440,7 @@ ${renderSidebar()}
         <div class="meta">
           <span class="tag">${esc(outline.version)}</span>
           <span class="tag">12 板块 · 11 卷正编 + 附卷</span>
-          <span class="tag">正文约 15 万字</span>
+          <span class="tag">${wordTag}</span>
           <span class="tag">单文件 · 离线可用</span>
         </div>
         <p class="samples">样章：<a href="#o-cishi">刺史 → 州牧</a> · <a href="#p-xuchang">许昌</a> · <a href="#n-xunyu">荀彧</a></p>
