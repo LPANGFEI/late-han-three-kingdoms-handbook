@@ -547,5 +547,55 @@
    "n-lvmeng",
    "e-xiangfan"
   ]
+ },
+ {
+  "type": "person",
+  "volume": "v06",
+  "section": "s06-5",
+  "id": "m-daqiao",
+  "kind": "东吴 · 孙策妻",
+  "title": "大乔",
+  "titleFull": "大乔（生卒不详）",
+  "aliases": [
+   "大桥"
+  ],
+  "depth": "略",
+  "order": 115,
+  "lede": "桥公长女，孙策妻。史作「大桥」，大乔为后起写法；199 年孙策拔皖得桥公两女，策自纳大桥。",
+  "points": [
+   "《周瑜传》：从攻皖拔之，得桥公两女皆国色，策自纳大桥，瑜纳小桥。",
+   "「大乔」为后起写法，本字「大桥」。"
+  ],
+  "source": "《三国志·周瑜传》。",
+  "yanyi": "铜雀锁二乔是演义激将（详见 [11.3 人-06](#y-r06)）",
+  "related": [
+   "n-sunce",
+   "m-xiaoqiao"
+  ]
+ },
+ {
+  "type": "person",
+  "volume": "v06",
+  "section": "s06-5",
+  "id": "m-xiaoqiao",
+  "kind": "东吴 · 周瑜妻",
+  "title": "小乔",
+  "titleFull": "小乔（生卒不详）",
+  "aliases": [
+   "小桥"
+  ],
+  "depth": "略",
+  "order": 116,
+  "lede": "桥公少女，周瑜妻。史作「小桥」，小乔为后起写法。",
+  "points": [
+   "《周瑜传》：瑜纳小桥。",
+   "「小乔」为后起写法，本字「小桥」。"
+  ],
+  "source": "《三国志·周瑜传》。",
+  "yanyi": "铜雀锁二乔是演义激将（详见 [11.3 人-06](#y-r06)）",
+  "related": [
+   "n-zhouyu",
+   "m-daqiao"
+  ]
  }
 ]
