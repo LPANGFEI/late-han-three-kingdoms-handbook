@@ -82,6 +82,71 @@ for (const v of outline.volumes) {
   }
 }
 
+/* ---- 排序与引用校验 ---- */
+const orderSeen = new Map();
+for (const e of entries) {
+  if (typeof e.order !== "number") errors.push(`条目 ${e.id} 缺少数字 order`);
+  const k = e.section + "#" + e.order;
+  if (orderSeen.has(k)) errors.push(`同节 order 重复：${e.section} #${e.order}（${orderSeen.get(k)} 与 ${e.id}）`);
+  else orderSeen.set(k, e.id);
+}
+
+const secNums = new Set();
+const anchorIds = new Set();
+for (const v of outline.volumes) {
+  anchorIds.add(v.id);
+  for (const s of v.sections) { secNums.add(s.num); anchorIds.add(s.id); }
+}
+for (const e of entries) anchorIds.add(e.id);
+const chronoYears = new Set();
+for (const e of entries) {
+  if (!e.section || !e.section.startsWith("s12")) continue;
+  const m = /^(\d{3,4})年/.exec(e.title || "");
+  if (m) chronoYears.add(m[1]);
+}
+
+const contentFiles = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".md"));
+for (const f of contentFiles) {
+  const t = read(path.join(CONTENT, f));
+  for (const re of [/\{#([\w-]+)\}/g, /id="([\w-]+)"/g]) {
+    let m;
+    while ((m = re.exec(t))) anchorIds.add(m[1]);
+  }
+}
+
+const refRe = /见\s*(?:附卷\s*)?(\d+\.\d+|[A-D]\.\d+)(?:\s*[—\-–~]\s*(\d+\.\d+|[A-D]\.\d+))?/g;
+const yearRe = /年表\s*(\d{3,4})\s*年条/g;
+const hrefRe = /\]\(#([\w-]+)\)/g;
+const wikiRe = /\[\[([\w-]+)\|/g;
+function scanRefs(txt, where) {
+  let m;
+  refRe.lastIndex = 0;
+  while ((m = refRe.exec(txt))) {
+    for (const n of [m[1], m[2]].filter(Boolean)) {
+      if (!secNums.has(n)) errors.push(`${where} 引用不存在的节 ${n}`);
+    }
+  }
+  yearRe.lastIndex = 0;
+  while ((m = yearRe.exec(txt))) {
+    if (!chronoYears.has(m[1])) errors.push(`${where} 引用不存在的年表年份 ${m[1]}`);
+  }
+  wikiRe.lastIndex = 0;
+  while ((m = wikiRe.exec(txt))) {
+    if (!anchorIds.has(m[1])) errors.push(`${where} 内链 [[${m[1]}]] 不存在`);
+  }
+}
+for (const f of contentFiles) {
+  const t = read(path.join(CONTENT, f));
+  scanRefs(t, "content/" + f);
+  let m;
+  hrefRe.lastIndex = 0;
+  while ((m = hrefRe.exec(t))) {
+    if (!anchorIds.has(m[1])) errors.push(`content/${f} 锚点 #${m[1]} 不存在`);
+  }
+}
+scanRefs(read(path.join(DATA, "outline.json")), "data/outline.json");
+for (const f of entryFiles) scanRefs(read(path.join(DATA, f)), "data/" + f);
+
 /* ================= Markdown ================= */
 function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
