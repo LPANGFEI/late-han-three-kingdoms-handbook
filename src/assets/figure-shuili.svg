@@ -1,0 +1,69 @@
+<svg viewBox="0 0 1040 720" role="img" aria-label="三国水利节点示意：芍陂、戾陵堰、郑陂、广漕渠的溉田与通漕功能">
+  <defs>
+    <style>
+      .sl-node { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .sl-sub { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
+      .sl-val { font-family: var(--sans); font-size: 12px; font-weight: 600; fill: var(--ink); }
+      .sl-flow { stroke: #4f7f74; stroke-width: 2; fill: none; marker-end: url(#sl-arrow); }
+    </style>
+    <marker id="sl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4f7f74"/>
+    </marker>
+  </defs>
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="680" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">水利节点：溉田与通漕</text>
+    <text x="44" y="80" class="b-sub">示意框图，非地理比例 · 谁修得起水利，谁养得起持久战</text>
+    <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
+      <rect x="640" y="98" width="14" height="14" fill="#4f7f74" fill-opacity=".55"/>
+      <text x="660" y="109">陂塘蓄水溉稻</text>
+      <rect x="790" y="98" width="14" height="14" fill="#b58a4c" fill-opacity=".6"/>
+      <text x="810" y="109">渠堰引流通漕</text>
+    </g>
+
+    <g>
+      <rect x="60" y="140" width="430" height="120" rx="8" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+      <text x="80" y="170" class="sl-node">芍陂 · 茄陂 · 七门 · 吴塘诸堨</text>
+      <text x="80" y="192" class="sl-sub">淮南 · 刘馥（扬州刺史，?—208）</text>
+      <text x="80" y="214" class="sl-val">「广屯田，兴治芍陂…以溉稻田，官民有畜」</text>
+      <text x="80" y="236" class="sl-sub">合肥战守的物质基础 · 241 年全琮决芍陂即攻此</text>
+    </g>
+    <g>
+      <rect x="550" y="140" width="430" height="120" rx="8" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+      <text x="570" y="170" class="sl-node">戾陵渠大堨（戾陵堰 · 车箱渠）</text>
+      <text x="570" y="192" class="sl-sub">河北蓟南北 · 刘靖（刘馥子，镇北将军）</text>
+      <text x="570" y="214" class="sl-val">「水溉灌蓟南北，三更种稻，边民利之」</text>
+      <text x="570" y="236" class="sl-sub">引高梁水 · 详见《水经·鲍丘水注》</text>
+    </g>
+    <g>
+      <rect x="60" y="300" width="430" height="120" rx="8" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+      <text x="80" y="330" class="sl-node">郑陂</text>
+      <text x="80" y="352" class="sl-sub">沛郡萧、相二县界 · 郑浑（沛郡太守）</text>
+      <text x="80" y="374" class="sl-val">「兴陂遏，开稻田」一冬皆成，租入倍常</text>
+      <text x="80" y="396" class="sl-sub">民刻石颂之 · 郡界下湿，宜溉灌</text>
+    </g>
+    <g>
+      <rect x="550" y="300" width="430" height="120" rx="8" fill="#b58a4c" fill-opacity=".14" stroke="#b58a4c" stroke-opacity=".55"/>
+      <text x="570" y="330" class="sl-node">广漕渠 · 淮南屯田水利</text>
+      <text x="570" y="352" class="sl-sub">陈项以东至寿春 · 邓艾《济河论》（正始二年，241）</text>
+      <text x="570" y="374" class="sl-val">淮北屯二万、淮南三万，且田且守</text>
+      <text x="570" y="396" class="sl-sub">岁完五百万斛 · 六七年间积三千万斛于淮上</text>
+    </g>
+
+    <path class="sl-flow" d="M275,420 L275,480"/>
+    <path class="sl-flow" d="M765,420 L765,480"/>
+    <g>
+      <rect x="60" y="480" width="430" height="90" rx="8" fill="none" stroke="var(--line)"/>
+      <text x="80" y="510" class="sl-node">溉稻田 → 军粮民食</text>
+      <text x="80" y="534" class="sl-sub">陂塘蓄水，旱涝有备；官民有畜，战守有资</text>
+      <text x="80" y="554" class="sl-sub">与 7.2 屯田制度互为表里</text>
+    </g>
+    <g>
+      <rect x="550" y="480" width="430" height="90" rx="8" fill="none" stroke="var(--line)"/>
+      <text x="570" y="510" class="sl-node">通运漕 → 伐吴粮台</text>
+      <text x="570" y="534" class="sl-sub">「泛舟而下，达于江、淮，资食有储而无水害」</text>
+      <text x="570" y="554" class="sl-sub">军粮转运见 5.4，行军通道见 4.4</text>
+    </g>
+    <text x="44" y="640" class="sl-sub">出处：《三国志·魏书·刘馥传》（附刘靖）、《郑浑传》、《邓艾传》；《水经注》。节点位置为示意，不按地理比例。</text>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1040 720" role="img" aria-label="汉魏科技谱系：历算机械冶铸工艺医学四路人物与著作">
+  <defs>
+    <style>
+      .kj-cat { font-family: var(--display); font-size: 16px; fill: var(--ink); }
+      .kj-name { font-family: var(--sans); font-size: 13px; font-weight: 600; fill: var(--ink); }
+      .kj-sub { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-soft); }
+    </style>
+  </defs>
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="680" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">科技谱系：四路并进</text>
+    <text x="44" y="80" class="b-sub">人物条见 6.5 · 产业面见 7.7 · 生卒不确定处标通行</text>
+    <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
+      <rect x="640" y="98" width="14" height="14" fill="#4f7f74" fill-opacity=".55"/>
+      <text x="660" y="109">有传/注序可据</text>
+      <rect x="800" y="98" width="14" height="14" fill="#b58a4c" fill-opacity=".6"/>
+      <text x="820" y="109">通行/晚出标注</text>
+    </g>
+
+    <text x="80" y="150" class="kj-cat">历算 · 制图</text>
+    <rect x="60" y="166" width="290" height="66" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="76" y="190" class="kj-name">刘徽 · 九章算术注（263 前后）</text>
+    <text x="76" y="210" class="kj-sub">割圆术徽率 3.14 · 阳马鳖臑 · 海岛算经</text>
+    <rect x="60" y="244" width="290" height="66" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="76" y="268" class="kj-name">裴秀 · 制图六体</text>
+    <text x="76" y="288" class="kj-sub">分率准望道里高下方邪迂直 · 禹贡地域图</text>
+    <rect x="60" y="322" width="290" height="66" rx="6" fill="#b58a4c" fill-opacity=".12" stroke="#b58a4c" stroke-opacity=".5"/>
+    <text x="76" y="346" class="kj-name">刘洪乾象历 · 杨伟景初历（237）</text>
+    <text x="76" y="366" class="kj-sub">月行迟疾 · 改元颁历（通行）</text>
+
+    <text x="410" y="150" class="kj-cat">机械 · 冶铸</text>
+    <rect x="390" y="166" width="290" height="66" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="406" y="190" class="kj-name">马钧 · 翻车 绫机 指南车</text>
+    <text x="406" y="210" class="kj-sub">十二蹑 · 水转百戏 · 连弩议不用</text>
+    <rect x="390" y="244" width="290" height="66" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="406" y="268" class="kj-name">韩暨 · 水排</text>
+    <text x="406" y="288" class="kj-sub">水力鼓风利益三倍 · 司金都尉</text>
+    <rect x="390" y="322" width="290" height="66" rx="6" fill="#b58a4c" fill-opacity=".12" stroke="#b58a4c" stroke-opacity=".5"/>
+    <text x="406" y="346" class="kj-name">百炼钢 · 蒲元淬火</text>
+    <text x="406" y="366" class="kj-sub">三十炼至百炼铭文 · 蜀水淬刀（御览引）</text>
+
+    <text x="740" y="150" class="kj-cat">工艺 · 材质</text>
+    <rect x="720" y="166" width="260" height="66" rx="6" fill="#b58a4c" fill-opacity=".12" stroke="#b58a4c" stroke-opacity=".5"/>
+    <text x="736" y="190" class="kj-name">造纸 · 蔡伦（105）左伯</text>
+    <text x="736" y="210" class="kj-sub">蔡侯纸 · 左伯纸妍妙辉光（通行）</text>
+    <rect x="720" y="244" width="260" height="66" rx="6" fill="#b58a4c" fill-opacity=".12" stroke="#b58a4c" stroke-opacity=".5"/>
+    <text x="736" y="268" class="kj-name">青瓷 · 上虞越窑</text>
+    <text x="736" y="288" class="kj-sub">东汉成熟青瓷 · 吴墓魂瓶（考古）</text>
+    <rect x="720" y="322" width="260" height="66" rx="6" fill="none" stroke="var(--line)" stroke-dasharray="4 3"/>
+    <text x="736" y="346" class="kj-sub">书写材料变革支撑学术传播</text>
+    <text x="736" y="366" class="kj-sub">参 8.1 经学抄本与石经</text>
+
+    <text x="80" y="440" class="kj-cat">医学三路</text>
+    <rect x="60" y="456" width="290" height="80" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="76" y="480" class="kj-name">华佗 · 麻沸散 五禽戏</text>
+    <text x="76" y="500" class="kj-sub">刳割湔洗 · 虎鹿熊猿鸟</text>
+    <text x="76" y="518" class="kj-sub">方剂已佚，复原方均推测</text>
+    <rect x="390" y="456" width="290" height="80" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="406" y="480" class="kj-name">张仲景 · 伤寒杂病论</text>
+    <text x="406" y="500" class="kj-sub">辨证论治（人物见 6.5）</text>
+    <text x="406" y="518" class="kj-sub">王叔和撰次使流传</text>
+    <rect x="720" y="456" width="260" height="80" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".45"/>
+    <text x="736" y="480" class="kj-name">王叔和脉经 · 皇甫谧甲乙经</text>
+    <text x="736" y="500" class="kj-sub">二十四脉象 · 合素问针经明堂</text>
+    <text x="736" y="518" class="kj-sub">类书式整理是传承关键</text>
+
+    <text x="44" y="600" class="kj-sub">出处：《三国志·方技传》及裴注引傅玄《马先生传》、《韩暨传》；《九章算术注》序；《晋书·裴秀传》、《律历志》；《脉经》序、《甲乙经》序；《后汉书·蔡伦传》；《太平御览》引《诸葛亮集》。</text>
+    <text x="44" y="622" class="kj-sub">层级：绿框有传或注序可据；黄框通行说法或晚出类书；虚线框为关联提示。生卒不详者不录假精确。</text>
+  </g>
+</svg>

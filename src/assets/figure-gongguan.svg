@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1040 720" role="img" aria-label="三国工官链：魏司金监冶、蜀司盐司金锦官、吴盐铁的官署与产出">
+  <defs>
+    <style>
+      .gg-head { font-family: var(--display); font-size: 17px; fill: var(--ink); }
+      .gg-node { font-family: var(--sans); font-size: 13px; font-weight: 600; fill: var(--ink); }
+      .gg-sub { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
+      .gg-flow { stroke: #a13a2c; stroke-width: 1.8; fill: none; marker-end: url(#gg-arrow); }
+    </style>
+    <marker id="gg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a13a2c"/>
+    </marker>
+  </defs>
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="680" rx="10" class="frame"/>
+    <text x="44" y="56" class="b-title">工官链：盐铁锦的官营生产</text>
+    <text x="44" y="80" class="b-sub">官署 → 产品 → 军国财用 · 财政面见 7.1，技术面见 8.8</text>
+    <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
+      <rect x="700" y="98" width="14" height="14" fill="#a13a2c" fill-opacity=".5"/>
+      <text x="720" y="109">冶铸官</text>
+      <rect x="800" y="98" width="14" height="14" fill="#4f7f74" fill-opacity=".55"/>
+      <text x="820" y="109">盐锦官</text>
+    </g>
+
+    <text x="120" y="150" class="gg-head">曹魏</text>
+    <rect x="60" y="170" width="280" height="52" rx="6" fill="#a13a2c" fill-opacity=".12" stroke="#a13a2c" stroke-opacity=".5"/>
+    <text x="76" y="192" class="gg-node">司金中郎将（王修）</text>
+    <text x="76" y="210" class="gg-sub">「昔孤初立司金之官」· 盐铁之利赡军国</text>
+    <rect x="60" y="240" width="280" height="52" rx="6" fill="#a13a2c" fill-opacity=".12" stroke="#a13a2c" stroke-opacity=".5"/>
+    <text x="76" y="262" class="gg-node">司金都尉（韩暨）</text>
+    <text x="76" y="280" class="gg-sub">水排利益三倍 · 班亚九卿</text>
+    <rect x="60" y="310" width="280" height="52" rx="6" fill="#a13a2c" fill-opacity=".12" stroke="#a13a2c" stroke-opacity=".5"/>
+    <text x="76" y="332" class="gg-node">监冶谒者</text>
+    <text x="76" y="350" class="gg-sub">掌冶铸鼓风 · 司金都尉前身</text>
+    <path class="gg-flow" d="M200,362 L200,400"/>
+    <rect x="60" y="400" width="280" height="46" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="76" y="428" class="gg-node">兵器 · 农具（器用充实）</text>
+
+    <text x="450" y="150" class="gg-head">蜀汉</text>
+    <rect x="390" y="170" width="280" height="52" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+    <text x="406" y="192" class="gg-node">司盐校尉（王连）· 盐府</text>
+    <text x="406" y="210" class="gg-sub">「较盐铁之利，利入甚多」</text>
+    <rect x="390" y="240" width="280" height="52" rx="6" fill="#a13a2c" fill-opacity=".12" stroke="#a13a2c" stroke-opacity=".5"/>
+    <text x="406" y="262" class="gg-node">司金中郎将（张裔）</text>
+    <text x="406" y="280" class="gg-sub">「典作农战之器」</text>
+    <rect x="390" y="310" width="280" height="52" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+    <text x="406" y="332" class="gg-node">锦官 · 锦官城</text>
+    <text x="406" y="350" class="gg-sub">「决敌之资，唯仰锦耳」</text>
+    <path class="gg-flow" d="M530,362 L530,400"/>
+    <rect x="390" y="400" width="280" height="46" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="406" y="428" class="gg-node">盐利 · 农战之器 · 蜀锦</text>
+
+    <text x="780" y="150" class="gg-head">孙吴</text>
+    <rect x="720" y="170" width="260" height="52" rx="6" fill="#4f7f74" fill-opacity=".12" stroke="#4f7f74" stroke-opacity=".5"/>
+    <text x="736" y="192" class="gg-node">官营盐铁（通行）</text>
+    <text x="736" y="210" class="gg-sub">海盐煮盐 · 武昌冶铸</text>
+    <rect x="720" y="240" width="260" height="52" rx="6" fill="none" stroke="var(--line)" stroke-dasharray="4 3"/>
+    <text x="736" y="262" class="gg-sub">官署细节史载简略</text>
+    <text x="736" y="280" class="gg-sub">本节标通行，不录存疑数字</text>
+    <path class="gg-flow" d="M850,292 L850,400"/>
+    <rect x="720" y="400" width="260" height="46" rx="6" fill="none" stroke="var(--line)"/>
+    <text x="736" y="428" class="gg-node">盐 · 铁器</text>
+
+    <path class="gg-flow" d="M200,446 L200,500 L500,500 L500,530"/>
+    <path class="gg-flow" d="M530,446 L530,530"/>
+    <path class="gg-flow" d="M850,446 L850,500 L560,500 L560,530"/>
+    <rect x="330" y="530" width="400" height="70" rx="8" fill="#b58a4c" fill-opacity=".14" stroke="#b58a4c" stroke-opacity=".55"/>
+    <text x="350" y="560" class="gg-node">军国财用：军费 · 赏赐 · 敌国贸易</text>
+    <text x="350" y="582" class="gg-sub">蜀锦行销魏吴，是跨敌国的硬通货</text>
+    <text x="44" y="650" class="gg-sub">出处：《三国志·王修传》裴注引《魏略》、《韩暨传》、《王连传》、《张裔传》；《太平御览》引《诸葛亮集》。吴国官署标通行。</text>
+  </g>
+</svg>
