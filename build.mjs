@@ -521,6 +521,7 @@ ${body}
       <footer class="page">
         <p>${esc(outline.title)} · ${esc(outline.version)} · 生成于 ${stamp}</p>
         <p>源文件见本目录 src，运行 node build.mjs 重新生成。史实核查：关键处核原文，一般叙述标通行说法，存疑并列异说。</p>
+        <p><a href="https://github.com/LPANGFEI/late-han-three-kingdoms-handbook" target="_blank" rel="noopener">GitHub 仓库 · 源码与更新</a></p>
       </footer>
     </div>
   </main>
@@ -535,13 +536,229 @@ ${js}
 </html>
 `;
 
-fs.writeFileSync(path.join(DIST, "汉末三国手册.html"), html, "utf8");
+const htmlPath = path.join(DIST, "汉末三国手册.html");
+fs.writeFileSync(htmlPath, html, "utf8");
+fs.copyFileSync(htmlPath, path.join(DIST, "index.html"));
+
+/* ================= Markdown 导出 ================= */
+const EXPORT = path.join(ROOT, "export");
+fs.mkdirSync(EXPORT, { recursive: true });
+
+function mdPlain(s) {
+  return String(s == null ? "" : s)
+    .replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, "$2")
+    .replace(/\[([^\]]+)\]\(#[\w-]+\)/g, "$1")
+    .replace(/<b>([^<]*)<\/b>/g, "**$1**")
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<\/?(span|div|p)[^>]*>/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function contentToMd(md) {
+  const lines = md.replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  for (const raw of lines) {
+    const t = raw.trim();
+    if (!t) { out.push(""); continue; }
+
+    const h = t.match(/^(#{2,4})\s+(.*)$/);
+    if (h) {
+      const text = h[2].replace(/\s*\{#[\w-]+\}\s*$/, "");
+      out.push("#".repeat(h[1].length + 2) + " " + mdPlain(text));
+      continue;
+    }
+    if (/^<p class="scroll-hint"/.test(t)) continue;
+
+    const rh = t.match(/^<h4[^>]*>(.*?)<\/h4>$/);
+    if (rh) { out.push("#### " + mdPlain(rh[1])); continue; }
+
+    const tl = t.match(/^<div class="tl-node[^"]*"><span class="y">([^<]+)<\/span><span class="t">([^<]+)<\/span><\/div>$/);
+    if (tl) { out.push(`- ${tl[1]} ${tl[2]}`); continue; }
+
+    const det = t.match(/^<details[^>]*><summary>(.*?)<\/summary>$/);
+    if (det) { out.push("", `**${mdPlain(det[1])}**`, ""); continue; }
+
+    const cav = t.match(/^<div class="caveat yanyi"><b>([^<]*)<\/b>(.*?)<\/div>$/);
+    if (cav) { out.push(`**${cav[1]}**${mdPlain(cav[2])}`); continue; }
+
+    if (/^</.test(t)) {
+      const pieces = [];
+      const rest = t
+        .replace(/<blockquote>(.*?)<\/blockquote>/g, (m, x) => { pieces.push("> " + mdPlain(x)); return ""; })
+        .replace(/<cite>(.*?)<\/cite>/g, (m, x) => { pieces.push("> " + mdPlain(x)); return ""; })
+        .replace(/<\/?(details|div|p|span)[^>]*>/gi, "")
+        .trim();
+      if (pieces.length) {
+        out.push(...pieces);
+        if (rest) out.push(mdPlain(rest));
+      } else if (rest) {
+        out.push(mdPlain(rest));
+      }
+      continue;
+    }
+
+    out.push(mdPlain(t));
+  }
+  return out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+
+const contentFileToMd = (file) => {
+  const p = path.join(CONTENT, file);
+  return fs.existsSync(p) ? contentToMd(read(p)) : "";
+};
+
+const figToMd = (svg, caption, disclaim) => {
+  const cap = [caption, disclaim].filter(Boolean).map(mdPlain).filter(Boolean).join(" ");
+  return `![${cap || svg}](../src/assets/${svg})` + (cap ? `\n\n*${cap}*` : "");
+};
+
+let exportedSections = 0;
+let exportedEntries = 0;
+
+function entryToMd(e) {
+  const out = [`#### ${mdPlain(e.titleFull || e.title)}`];
+  const meta = [
+    typeLabel[e.type] || "条目",
+    e.kind || "",
+    e.aliases && e.aliases.length ? "别名：" + e.aliases.join("、") : ""
+  ].filter(Boolean).join(" · ");
+  out.push(`*${meta}*`);
+  if (e.lede) out.push(mdPlain(e.lede));
+  if (e.svg) out.push(figToMd(e.svg, e.caption || "", ""));
+  if (e.points && e.points.length) out.push(e.points.map((p) => "- " + mdPlain(p)).join("\n"));
+  if (e.yanyi) out.push(`**演**：${mdPlain(e.yanyi)}`);
+  if (e.caveats) for (const c of e.caveats) out.push(`**⚠ ${mdPlain(c.label || "注")}**：${mdPlain(c.text)}`);
+  if (e.quote && e.quote.text) {
+    const q = String(e.quote.text).split("\n").map((l) => "> " + mdPlain(l)).join("\n");
+    out.push("**原文**\n\n" + q + (e.quote.cite ? `\n>\n> ——${mdPlain(e.quote.cite)}` : ""));
+  }
+  if (e.source) out.push(`**出处**：${mdPlain(e.source)}`);
+  if (e.related && e.related.length) {
+    out.push(`**相关**：${e.related.map((r) => { const t = byId.get(r); return t ? mdPlain(t.title) : r; }).join("、")}`);
+  }
+  return out.filter(Boolean).join("\n\n");
+}
+
+function entryListToMd(list) {
+  const out = [];
+  let lastGroup = null;
+  for (const e of list) {
+    if (e.group && e.group !== lastGroup) { out.push(`**${mdPlain(e.group)}**`); lastGroup = e.group; }
+    out.push(entryToMd(e));
+    exportedEntries++;
+  }
+  return out.join("\n\n");
+}
+
+function rosterToMd(r) {
+  const total = r.groups.reduce((n, g) => n + g.people.length, 0);
+  const cell = (v) => String(v == null ? "" : v).replace(/\|/g, "\\|").trim();
+  const lines = [`#### 附：核心名单（${total} 人）`, "", "| 阵营 | 姓名 | 字 | 备注 |", "| --- | --- | --- | --- |"];
+  for (const g of r.groups) for (const p of g.people) {
+    lines.push(`| ${cell(g.camp)} | ${cell(p[0])} | ${cell(p[1] || "—")} | ${cell(p[2] || "")} |`);
+  }
+  return lines.join("\n");
+}
+
+function exportSection(s) {
+  exportedSections++;
+  const list = entriesBySection.get(s.id) || [];
+  const out = [`### ${s.num ? s.num + " " : ""}${s.title}`];
+
+  if (s.kind === "prose") {
+    if (s.svg && s.figPlace !== "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    out.push(s.file ? contentFileToMd(s.file) : `*待填：${mdPlain(s.brief || "")}*`);
+    if (s.svg && s.figPlace === "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    if (s.svg2) out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+    if (list.length) out.push(entryListToMd(list));
+  } else if (s.kind === "figure") {
+    out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    if (s.svg2 && s.svg2Place !== "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    if (s.brief) out.push(mdPlain(s.brief));
+    if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
+    if (s.svg2 && s.svg2Place === "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+  } else if (s.kind === "figure-pending") {
+    out.push(`*图（待绘）：${mdPlain(s.caption || "")}*`);
+    if (s.brief) out.push(mdPlain(s.brief));
+  } else if (s.kind === "entries") {
+    if (s.svg) out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    if (s.brief && (list.length || s.file)) out.push(mdPlain(s.brief));
+    if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
+    if (list.length) out.push(entryListToMd(list));
+    if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+    if (s.roster && roster) out.push(rosterToMd(roster));
+    if (s.planned) out.push(`> 扩容位：${mdPlain(s.planned)}${s.brief ? " " + mdPlain(s.brief) : ""}`);
+    else if (!list.length) out.push(`*待填：${mdPlain(s.brief || "")}*`);
+  }
+  return out.filter(Boolean).join("\n\n");
+}
+
+function exportVolume(v) {
+  const out = [`## ${v.label} ${v.title}`];
+  if (v.intro) out.push(mdPlain(v.intro));
+  let lastGroup = null;
+  for (const s of v.sections) {
+    if (s.group && s.group !== lastGroup) { out.push(`**${mdPlain(s.group)}**`); lastGroup = s.group; }
+    out.push(exportSection(s));
+  }
+  return out.join("\n\n");
+}
+
+const front = [
+  `# ${outline.title}`,
+  mdPlain(outline.subtitle),
+  `${outline.version} · ${outline.volumes.length} 卷 ${sections.size} 节 · ${entries.length} 条 · ${wordTag}`,
+  "在线阅读：https://lpangfei.github.io/late-han-three-kingdoms-handbook/\n仓库：https://github.com/LPANGFEI/late-han-three-kingdoms-handbook",
+  "许可：内容 CC BY-NC-SA 4.0；代码 MIT。古籍引文属公有领域。"
+];
+const volumeMds = outline.volumes.map(exportVolume);
+const exportMD = [...front, ...volumeMds].join("\n\n").replace(/\n{3,}/g, "\n\n") + "\n";
+const exportPath = path.join(EXPORT, "汉末三国手册.md");
+fs.writeFileSync(exportPath, exportMD, "utf8");
+
+const volumeFiles = [];
+outline.volumes.forEach((v, i) => {
+  const short = v.title.split(/[：:（(]/)[0].replace(/\s+/g, "").trim() || v.id;
+  const file = `${v.id}-${short}.md`;
+  const body = [
+    `# ${outline.title} · ${v.label} ${v.title}`,
+    "[← 返回分卷目录](README.md)",
+    "",
+    volumeMds[i]
+  ].join("\n") + "\n";
+  fs.writeFileSync(path.join(EXPORT, file), body, "utf8");
+  volumeFiles.push({ v, file, count: v.sections.length });
+});
+
+const volumeTable = [
+  "| 卷 | 标题 | 节数 |",
+  "| --- | --- | --- |",
+  ...volumeFiles.map(({ v, file, count }) => `| [${v.label}](${file}) | ${v.title} | ${count} |`)
+].join("\n");
+
+const exportIndex = [
+  `# ${outline.title} · 分卷阅读`,
+  mdPlain(outline.subtitle),
+  `${outline.version} · ${outline.volumes.length} 卷 ${sections.size} 节 · ${entries.length} 条 · ${wordTag}`,
+  "在线阅读（HTML）：https://lpangfei.github.io/late-han-three-kingdoms-handbook/",
+  `整本下载：[汉末三国手册.md](汉末三国手册.md)（约 ${(Buffer.byteLength(exportMD, "utf8") / 1024).toFixed(0)}KB；GitHub 单文件仅渲染前 512KB，在线阅读请用分卷）`,
+  "许可：内容 CC BY-NC-SA 4.0；代码 MIT。",
+  volumeTable
+].join("\n\n") + "\n";
+fs.writeFileSync(path.join(EXPORT, "README.md"), exportIndex, "utf8");
+
+if (exportedSections !== sections.size) errors.push(`Markdown 导出节数 ${exportedSections} ≠ ${sections.size}`);
+if (exportedEntries !== entries.length) errors.push(`Markdown 导出条目数 ${exportedEntries} ≠ ${entries.length}`);
 
 /* ================= 报告 ================= */
 console.log("载入条目：" + entries.length + " 条");
 console.log("章节：" + sections.size + " 节，" + outline.volumes.length + " 卷");
 console.log("搜索索引：" + index.length + " 项");
 console.log("输出大小：" + (Buffer.byteLength(html, "utf8") / 1024).toFixed(1) + " KB");
+console.log("Markdown 导出：" + (Buffer.byteLength(exportMD, "utf8") / 1024).toFixed(1) + " KB（另分卷 " + volumeFiles.length + " 个）");
 for (const w of warns) console.log("⚠ " + w);
 if (errors.length) {
   console.error("\\n校验失败：");
