@@ -152,12 +152,19 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
+function primaryBook(source) {
+  const m = String(source || "").match(/《([^》]+)》/);
+  return m ? m[1].split("·")[0].trim() : "";
+}
+const historyBooks = new Set(["三国志", "后汉书", "晋书"]);
+
 function inline(s) {
   let t = esc(s);
   t = t.replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, (m, id, label) => `<a class="xref" href="#${id}">${label}</a>`);
   t = t.replace(/\[([^\]]+)\]\(#([\w-]+)\)/g, (m, label, id) => `<a href="#${id}">${label}</a>`);
   t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
   t = t.replace(/`([^`]+)`/g, "<code>$1</code>");
+  t = t.replace(/\{\{(演|名虚)\}\}/g, (m, label) => `<span class="tag ${label === "演" ? "tag-yan" : "tag-ming"}">${label}</span>`);
   return t;
 }
 
@@ -209,9 +216,9 @@ function mdToHtml(md) {
       const cells = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
       const head = cells(rows[0]);
       const body = rows.slice(rows[1] && /^\|[\s:\-|]+\|$/.test(rows[1]) ? 2 : 1);
-      out.push("<table><thead><tr>" + head.map((c) => `<th>${inline(c)}</th>`).join("") + "</tr></thead><tbody>" +
+      out.push('<div class="table-wrap"><table><thead><tr>' + head.map((c) => `<th>${inline(c)}</th>`).join("") + "</tr></thead><tbody>" +
         body.map((r) => "<tr>" + cells(r).map((c) => `<td>${inline(c)}</td>`).join("") + "</tr>").join("") +
-        "</tbody></table>");
+        "</tbody></table></div>");
       continue;
     }
 
@@ -243,6 +250,7 @@ function stripMd(md) {
   return md
     .replace(/<[^>]+>/g, " ")
     .replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, "$2")
+    .replace(/\{\{(演|名虚)\}\}/g, "$1")
     .replace(/[#>*`|]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -264,6 +272,14 @@ function renderEntry(e) {
   parts.push('<header class="entry-head">');
   parts.push(`<h4>${esc(e.titleFull || e.title)}</h4>`);
   parts.push(`<span class="kind">${esc((typeLabel[e.type] || "条目") + (e.kind ? " · " + e.kind : ""))}</span>`);
+  if (e.type === "person") {
+    const book = primaryBook(e.source);
+    if (book) {
+      const isHistory = historyBooks.has(book);
+      const tip = isHistory ? "史源：条目首书，非唯一出处" : "史源：非正史文献，见出处";
+      parts.push(`<span class="srcbook${isHistory ? "" : " alt"}" title="${tip}">《${esc(book)}》</span>`);
+    }
+  }
   if (e.aliases && e.aliases.length) parts.push(`<span class="alias">别名：${esc(e.aliases.join("、"))}</span>`);
   parts.push("</header>");
   if (e.lede) parts.push(`<p class="lede">${inline(e.lede)}</p>`);
@@ -548,6 +564,7 @@ function mdPlain(s) {
   return String(s == null ? "" : s)
     .replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, "$2")
     .replace(/\[([^\]]+)\]\(#[\w-]+\)/g, "$1")
+    .replace(/\{\{(演|名虚)\}\}/g, "「$1」")
     .replace(/<b>([^<]*)<\/b>/g, "**$1**")
     .replace(/<br\s*\/?>/gi, " ")
     .replace(/<\/?(span|div|p)[^>]*>/gi, "")
@@ -621,6 +638,7 @@ function entryToMd(e) {
   const meta = [
     typeLabel[e.type] || "条目",
     e.kind || "",
+    e.type === "person" && primaryBook(e.source) ? "史源：《" + primaryBook(e.source) + "》" : "",
     e.aliases && e.aliases.length ? "别名：" + e.aliases.join("、") : ""
   ].filter(Boolean).join(" · ");
   out.push(`*${meta}*`);

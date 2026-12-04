@@ -225,6 +225,8 @@ html[data-theme="dark"] .sec h4 { color: var(--gold); }
   color: var(--ink-soft); font-size: 15px;
 }
 .sec table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 14px; }
+.table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+.table-wrap > table { margin: 0; }
 .sec th, .sec td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
 .sec th { background: rgba(181, 138, 76, 0.12); font-weight: 600; }
 .sec th:first-child, .sec td:first-child { white-space: nowrap; }
@@ -262,7 +264,24 @@ html[data-theme="dark"] .sec h4 { color: var(--gold); }
   font-family: var(--sans); font-size: 11.5px; color: var(--ink-faint);
   border: 1px solid var(--line); border-radius: 3px; padding: 1px 6px;
 }
+.entry-head .srcbook {
+  font-family: var(--sans); font-size: 11.5px; color: var(--gold);
+  border: 1px solid rgba(181, 138, 76, 0.42); border-radius: 3px; padding: 1px 6px;
+  background: rgba(181, 138, 76, 0.08);
+}
+.entry-head .srcbook.alt {
+  color: var(--ink-faint); border-color: var(--line); border-style: dashed;
+  background: transparent;
+}
 .entry-head .alias { font-size: 12.5px; color: var(--ink-faint); }
+.tag {
+  display: inline-block; font-family: var(--sans); font-size: 10.5px; line-height: 1.5;
+  padding: 0 5px; border-radius: 3px; border: 1px solid currentColor; white-space: nowrap;
+}
+.tag-yan { color: var(--cinnabar-dark); background: rgba(161, 58, 44, 0.08); }
+.tag-ming { color: var(--ink-faint); background: rgba(125, 117, 102, 0.08); }
+html[data-theme="dark"] .tag-yan { color: var(--cinnabar); background: rgba(196, 86, 63, 0.12); }
+html[data-theme="dark"] .tag-ming { color: var(--ink-faint); background: rgba(143, 135, 118, 0.10); }
 .lede { font-size: 15.5px; color: var(--ink); margin: 4px 0 10px; }
 .entry ul.points { margin: 0 0 10px; padding-left: 1.2em; font-size: 14.6px; }
 .entry ul.points li { margin-bottom: 4px; }
@@ -410,12 +429,22 @@ html[data-filter="略"] .nav-vol:not([data-depth="略"]) { display: none; }
 
 /* 6.6 人物名录表 */
 #s06-6 table { table-layout: fixed; width: 100%; font-size: 13px; }
-#s06-6 table th:nth-child(1) { width: 11%; }
+#s06-6 table th:nth-child(1) { width: 10%; }
 #s06-6 table th:nth-child(2), #s06-6 table td:nth-child(2),
 #s06-6 table th:nth-child(4), #s06-6 table td:nth-child(4) { width: 8%; white-space: nowrap; }
-#s06-6 table th:nth-child(3) { width: 10%; }
-#s06-6 table th:nth-child(5) { width: 63%; }
+#s06-6 table th:nth-child(3) { width: 9%; }
+#s06-6 table th:nth-child(5), #s06-6 table td:nth-child(5) { width: 15%; white-space: nowrap; }
+#s06-6 table th:nth-child(6) { width: 50%; }
 #s06-6 table td { vertical-align: top; }
+@media (max-width: 720px) {
+  #s06-6 table { min-width: 760px; }
+  #s06-6 .table-wrap::before {
+    content: "横滑查看全表 →";
+    display: block; font-family: var(--sans); font-size: 11.5px;
+    color: var(--ink-faint); margin: 0 0 4px;
+  }
+  #s11-3 table { min-width: 560px; }
+}
 
 /* ============ 打印 ============ */
 @media print {
