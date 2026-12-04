@@ -162,7 +162,7 @@ const coreNames = []; for (const g of core.groups) for (const p of g.people) cor
 const e64t = new Set(e64.map((e) => e.title));
 log(`C5 6.4=${e64.length} 条；名单=${coreNames.length}；名单缺条目：${coreNames.filter((n) => !e64t.has(n)).join("、") || "无"}；条目不在名单：${e64.filter((e) => !coreNames.includes(e.title)).map((e) => e.title).join("、") || "无"}`);
 
-/* 6.5 vs 名单md */
+/* 6.5 vs 历史名单（143 条规划稿）：只校验计划内人物是否仍在册，扩写新增不报错 */
 const md65 = readTxt(path.join(ROOT, "review/6.5名单.md"));
 const plan = {}; let curGroup = null;
 for (const line of md65.split(/\r?\n/)) {
@@ -174,7 +174,9 @@ for (const line of md65.split(/\r?\n/)) {
 }
 const planAll = Object.values(plan).flat();
 const e65t = e65.map((e) => e.title);
-log(`C6 6.5=${e65.length} 条；6.5名单=${planAll.length}；名单缺：${planAll.filter((n) => !e65t.includes(n)).join("、") || "无"}；条目不在名单：${e65t.filter((n) => !planAll.includes(n)).join("、") || "无"}`);
+const planMissing = planAll.filter((n) => !e65t.includes(n));
+const planAdded = e65t.filter((n) => !planAll.includes(n));
+log(`C6 6.5=${e65.length} 条；历史名单=${planAll.length}（规划稿）；名单缺：${planMissing.join("、") || "无"}；较历史名单新增：${planAdded.length}（常态，不报错）`);
 const dupName65 = []; const nm = new Set();
 for (const e of [...e64, ...e65]) { if (nm.has(e.title)) dupName65.push(e.title); nm.add(e.title); }
 log(`C7 6.4+6.5 重名：${dupName65.join("、") || "无"}`);
