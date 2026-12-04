@@ -23,6 +23,15 @@ node build.mjs
 
 Node 18+，无第三方依赖。产物为 `dist/汉末三国手册.html`（约 2.5 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。
 
+## 审查
+
+只查内部一致性（结构、互引、名录、年份、声明），不核史实；明细写入 `.cache/`（不入库）。
+
+```bash
+node scripts/audit-consistency.mjs
+node scripts/audit-refs.mjs
+```
+
 ## 目录结构
 
 ```
@@ -35,7 +44,7 @@ dist/              构建产物（不入库）
 export/            整本 Markdown（构建生成，入库）
 docs/              任务模型速查卡（HTML/PDF）
 review/            史实核查表与一致性检查报告
-scripts/           历次批次的数据生成 / 修复脚本
+scripts/           数据生成 / 修复与全量审查脚本
 test/              CDP 视觉校验与截图脚本（需本机 Chrome）
 .github/           GitHub Pages 部署工作流
 LICENSE            内容许可（CC BY-NC-SA 4.0）
