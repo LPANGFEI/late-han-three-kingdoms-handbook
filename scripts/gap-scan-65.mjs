@@ -1,6 +1,7 @@
-// 生成《三国志》65 卷人物覆盖缺口表（review/三国志65卷缺口表.md 的数据底稿）
-// 用法：node scripts/gap-scan-65.mjs > /tmp/gap-65.md
-// 说明：只读 src/data/people*.json 与 src/content/t66-roster.md，不改数据。
+// 生成/刷新《三国志》65 卷人物覆盖缺口表（review/三国志65卷缺口表.md）。
+// 用法：node scripts/gap-scan-65.mjs
+// 说明：读取 src/data/people*.json 与 src/content/t66-roster.md，并重写 review 文件；
+//       会覆盖文首手写的「进度」段与总览修正，重跑后需补回。
 
 import fs from "node:fs";
 
