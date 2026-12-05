@@ -2,7 +2,7 @@
 
 制度 · 地理 · 人物 · 大事（146—280）
 
-初稿 v0.67 · 12 卷 67 节 · 806 条 · 正文约 22.3 万字
+初稿 v0.68 · 12 卷 67 节 · 806 条 · 正文约 22.3 万字
 
 在线阅读（HTML）：https://lpangfei.github.io/late-han-three-kingdoms-handbook/
 
