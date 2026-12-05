@@ -6,7 +6,7 @@
 
 在线阅读（HTML）：https://lpangfei.github.io/late-han-three-kingdoms-handbook/
 
-整本下载：[汉末三国手册.md](汉末三国手册.md)（约 999KB；GitHub 单文件仅渲染前 512KB，在线阅读请用分卷）
+整本下载：[汉末三国手册.md](汉末三国手册.md)（约 1000KB；GitHub 单文件仅渲染前 512KB，在线阅读请用分卷）
 
 许可：内容 CC BY-NC-SA 4.0；代码 MIT。
 
