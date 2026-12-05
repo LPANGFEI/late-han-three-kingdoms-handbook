@@ -91,4 +91,6 @@ check("10.2↔7.8", byId.get("c-chengwei").related.includes("c-jieri") && byId.g
 check("6.1↔7.8", fs.readFileSync("src/content/v06-1.md", "utf8").includes("#s07-8"));
 
 console.log(results.join("\n"));
-console.log(results.every((r) => r.startsWith("PASS")) ? "ALL PASS" : "HAS FAIL");
+const allPass = results.every((r) => r.startsWith("PASS"));
+console.log(allPass ? "ALL PASS" : "HAS FAIL");
+if (!allPass) process.exitCode = 1;

@@ -318,6 +318,7 @@ fs.writeFileSync(path.join(ROOT, ".cache/c-death.txt"), deathUniq.join("\n"), "u
 
 /* 年表连续性 */
 const ch = readJSON(path.join(DATA, "chronology-v12.json"));
+const d4bad = [];
 const bySec = {};
 for (const e of ch) (bySec[e.section] = bySec[e.section] || []).push(e);
 for (const [sec, arr] of Object.entries(bySec)) {
@@ -328,6 +329,8 @@ for (const [sec, arr] of Object.entries(bySec)) {
   let missing = [];
   if (range) for (let y = range[0]; y <= range[1]; y++) if (!uniq.includes(y)) missing.push(y);
   log(`D4 ${sec}：${arr.length} 条，年 ${Math.min(...years)}—${Math.max(...years)}，有序=${sorted}，缺口：${missing.join(",") || "无"}`);
+  if (!sorted) d4bad.push(`${sec} 年份无序`);
+  if (missing.length) d4bad.push(`${sec} 缺口 ${missing.join(",")}`);
 }
 
 /* ============ E 字数 ============ */
@@ -341,4 +344,32 @@ let mdChars = 0;
 for (const f of mdFiles) if (f.endsWith(".md")) { const t = readTxt(path.join(CONTENT, f)); mdChars += (t.match(/[\u4e00-\u9fff]/g) || []).length; }
 log(`E1 条目汉字 ${(chars / 10000).toFixed(2)} 万；md 汉字 ${(mdChars / 10000).toFixed(2)} 万；合计 ${((chars + mdChars) / 10000).toFixed(2)} 万`);
 
+/* ============ F 硬性失败 ============ */
+// A7 闲置资产、D2 短式年份、D3 疑似冲突为扫描项，基线非零，不计硬失败
+const fails = [];
+const need0 = (name, arr) => { if (arr.length) fails.push(`${name}：${arr.join("；")}`); };
+need0("A1 重复id", dupIds);
+need0("A1 重复节id", dupSec);
+need0("A1 重复节号", dupNum);
+need0("A5 坏 section", badSec);
+need0("A5 坏 related", badRel);
+need0("A6 别名冲突", aliasConf);
+need0("B1 md 坏内链", badLinks);
+need0("B2 JSON 坏内链", badJsonLinks);
+need0("B3 “见X.X”失效", badSecRefs);
+need0("C3 名录坏锚", badAnchor);
+need0("C3 名录指向他人", anchorMismatch);
+need0("C4 名录重名", rowDup);
+need0("C5 名单缺条目", coreNames.filter((n) => !e64t.has(n)));
+need0("C5 条目不在名单", e64.filter((e) => !coreNames.includes(e.title)).map((e) => e.title));
+need0("C6 名单缺", planMissing);
+need0("C7 6.4+6.5 重名", dupName65);
+need0("C8 名录卒年≠titleFull", deathMis);
+need0("C9 卒年冲突", [...new Set(ledeMis)]);
+need0("D1 年号不符", eraIssue);
+need0("D4 年表", d4bad);
+log("\n## F 硬性失败");
+log(fails.length ? fails.join("\n") : "无");
+
 console.log(R.join("\n"));
+if (fails.length) process.exitCode = 1;
