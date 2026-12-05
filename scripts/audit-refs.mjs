@@ -52,6 +52,11 @@ for (const f of mdFiles) {
 log(`## 1 锚点`);
 log(`1.1 md 锚点定义 ${anchorDefs.size} 个；重复定义：${dupeAnchor.join("；") || "无"}`);
 const anchorOk = new Set([...byId.keys(), ...sections.keys(), ...outline.volumes.map((v) => v.id), ...anchorDefs.keys()]);
+for (const v of outline.volumes) for (const s of v.sections) {
+  if (s.figNo) anchorOk.add(`fig-${s.figNo}`);
+  if (s.figNo2) anchorOk.add(`fig-${s.figNo2}`);
+}
+for (const f of files) for (const e of byFile[f]) if (e.figNo) anchorOk.add(`fig-${e.figNo}`);
 
 /* 2. md 与 JSON 中所有 #锚 链接（] (#id) 形式） */
 const badMd = [];

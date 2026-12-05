@@ -98,6 +98,11 @@ for (const v of outline.volumes) {
   for (const s of v.sections) { secNums.add(s.num); anchorIds.add(s.id); }
 }
 for (const e of entries) anchorIds.add(e.id);
+for (const v of outline.volumes) for (const s of v.sections) {
+  if (s.figNo) anchorIds.add(`fig-${s.figNo}`);
+  if (s.figNo2) anchorIds.add(`fig-${s.figNo2}`);
+}
+for (const e of entries) if (e.figNo) anchorIds.add(`fig-${e.figNo}`);
 const chronoYears = new Set();
 for (const e of entries) {
   if (!e.section || !e.section.startsWith("s12")) continue;
@@ -168,6 +173,40 @@ function inline(s) {
   return t;
 }
 
+function withRosterIds(md) {
+  const lines = md.replace(/\r\n/g, "\n").split("\n");
+  let inB = false;
+  let n = 0;
+  return lines.map((line) => {
+    const t = line.trim();
+    if (/^### 6\.6b/.test(t)) { inB = true; return line; }
+    if (inB && /^### /.test(t)) { inB = false; return line; }
+    if (!inB || !/^\|/.test(t)) return line;
+    const first = t.replace(/^\||\|$/g, "").split("|")[0].trim();
+    if (first === "姓名" || /^[\s:—-]+$/.test(first)) return line;
+    n++;
+    return line.replace(/^(\|\s*[^|]+?)\s*\|/, `$1 {#r66b-${String(n).padStart(3, "0")}} |`);
+  }).join("\n");
+}
+
+function rosterB() {
+  const p = path.join(CONTENT, "t66-roster.md");
+  if (!fs.existsSync(p)) return [];
+  const lines = read(p).replace(/\r\n/g, "\n").split("\n");
+  let inB = false;
+  const rows = [];
+  for (const line of lines) {
+    const t = line.trim();
+    if (/^### 6\.6b/.test(t)) { inB = true; continue; }
+    if (inB && /^### /.test(t)) break;
+    if (!inB || !/^\|/.test(t)) continue;
+    const cs = t.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+    if (cs[0] === "姓名" || /^[\s:—-]+$/.test(cs[0])) continue;
+    rows.push(cs);
+  }
+  return rows;
+}
+
 function mdToHtml(md) {
   const lines = md.replace(/\r\n/g, "\n").split("\n");
   const out = [];
@@ -214,10 +253,20 @@ function mdToHtml(md) {
       const rows = [];
       while (i < lines.length && /^\|/.test(lines[i].trim())) { rows.push(lines[i].trim()); i++; }
       const cells = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const rowId = (cs) => {
+        const m = cs[0].match(/\s*\{#([\w-]+)\}\s*$/);
+        if (!m) return "";
+        cs[0] = cs[0].slice(0, m.index);
+        return m[1];
+      };
       const head = cells(rows[0]);
       const body = rows.slice(rows[1] && /^\|[\s:\-|]+\|$/.test(rows[1]) ? 2 : 1);
       out.push('<div class="table-wrap"><table><thead><tr>' + head.map((c) => `<th>${inline(c)}</th>`).join("") + "</tr></thead><tbody>" +
-        body.map((r) => "<tr>" + cells(r).map((c) => `<td>${inline(c)}</td>`).join("") + "</tr>").join("") +
+        body.map((r) => {
+          const cs = cells(r);
+          const rid = rowId(cs);
+          return `<tr${rid ? ` id="${rid}"` : ""}>` + cs.map((c) => `<td>${inline(c)}</td>`).join("") + "</tr>";
+        }).join("") +
         "</tbody></table></div>");
       continue;
     }
@@ -266,6 +315,13 @@ for (const arr of entriesBySection.values()) arr.sort((a, b) => (a.order || 0) -
 
 const typeLabel = { office: "官制", place: "地名", person: "人物", event: "事件", card: "速查" };
 
+function figAttr(no) { return no ? ` id="fig-${no}" data-fig="${no}"` : ""; }
+function figNoTag(no) { return no ? `<span class="fig-no">图 ${no}</span> ` : ""; }
+function renderFig(svg, no, caption, disclaim, cls) {
+  return `<figure class="fig${cls ? " " + cls : ""}"${figAttr(no)}><div class="canvas">${read(path.join(ASSETS, svg))}</div>` +
+    `<figcaption>${figNoTag(no)}${inline(caption || "")}${disclaim ? ` <span class="disclaim">${inline(disclaim)}</span>` : ""}</figcaption></figure>`;
+}
+
 function renderEntry(e) {
   const parts = [];
   parts.push(`<article class="entry" id="${e.id}" data-type="${e.type}" data-depth="${e.depth || "详"}">`);
@@ -283,10 +339,7 @@ function renderEntry(e) {
   if (e.aliases && e.aliases.length) parts.push(`<span class="alias">别名：${esc(e.aliases.join("、"))}</span>`);
   parts.push("</header>");
   if (e.lede) parts.push(`<p class="lede">${inline(e.lede)}</p>`);
-  if (e.svg) {
-    parts.push(`<figure class="fig entry-fig"><div class="canvas">${read(path.join(ASSETS, e.svg))}</div>` +
-      `<figcaption>${inline(e.caption || "")}</figcaption></figure>`);
-  }
+  if (e.svg) parts.push(renderFig(e.svg, e.figNo, e.caption, "", "entry-fig"));
   if (e.points && e.points.length) {
     parts.push('<ul class="points">' + e.points.map((p) => `<li>${inline(p)}</li>`).join("") + "</ul>");
   }
@@ -344,31 +397,25 @@ function renderSection(s) {
 
   if (s.kind === "prose") {
     let fig = "";
-    if (s.svg) {
-      fig = '<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg)) + "</div>" +
-        `<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption></figure>`;
-    }
+    if (s.svg) fig = renderFig(s.svg, s.figNo, s.caption, s.disclaim);
     if (fig && s.figPlace !== "after") out.push(fig);
-    if (s.file) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
-    else out.push(`<div class="pending"><b>待填</b> ${inline(s.brief || "")}</div>`);
+    if (s.file) {
+      let md = read(path.join(CONTENT, s.file));
+      if (s.id === "s06-6") md = withRosterIds(md);
+      out.push(mdToHtml(md));
+    } else out.push(`<div class="pending"><b>待填</b> ${inline(s.brief || "")}</div>`);
     if (fig && s.figPlace === "after") out.push(fig);
-    if (s.svg2) {
-      out.push('<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg2)) + "</div>" +
-        `<figcaption>${inline(s.caption2 || "")}${s.disclaim2 ? ` <span class="disclaim">${inline(s.disclaim2)}</span>` : ""}</figcaption></figure>`);
-    }
+    if (s.svg2) out.push(renderFig(s.svg2, s.figNo2, s.caption2, s.disclaim2));
     if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
     if (list.length) out.push(renderEntryList(list));
   } else if (s.kind === "figure") {
     const svg = read(path.join(ASSETS, s.svg));
-    out.push('<figure class="fig">');
+    out.push(`<figure class="fig"${figAttr(s.figNo)}>`);
     if (s.toggle) out.push(`<div class="fig-tools"><button class="fig-toggle" data-layer="${s.toggle}" aria-pressed="false">今省</button></div>`);
     out.push(`<div class="canvas">${svg}</div>`);
-    out.push(`<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
+    out.push(`<figcaption>${figNoTag(s.figNo)}${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
     out.push("</figure>");
-    const fig2 = s.svg2
-      ? '<figure class="fig"><div class="canvas">' + read(path.join(ASSETS, s.svg2)) + "</div>" +
-        `<figcaption>${inline(s.caption2 || "")}${s.disclaim2 ? ` <span class="disclaim">${inline(s.disclaim2)}</span>` : ""}</figcaption></figure>`
-      : "";
+    const fig2 = s.svg2 ? renderFig(s.svg2, s.figNo2, s.caption2, s.disclaim2) : "";
     if (fig2 && s.svg2Place !== "after") out.push(fig2);
     if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
     if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
@@ -378,12 +425,7 @@ function renderSection(s) {
     out.push('<figure class="fig"><div class="canvas pending-canvas"><span>图 · 待绘</span><p>' + inline(s.caption || "") + "</p></div></figure>");
     if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
   } else if (s.kind === "entries") {
-    if (s.svg) {
-      out.push('<figure class="fig">');
-      out.push(`<div class="canvas">${read(path.join(ASSETS, s.svg))}</div>`);
-      out.push(`<figcaption>${inline(s.caption || "")}${s.disclaim ? ` <span class="disclaim">${inline(s.disclaim)}</span>` : ""}</figcaption>`);
-      out.push("</figure>");
-    }
+    if (s.svg) out.push(renderFig(s.svg, s.figNo, s.caption, s.disclaim));
     if (s.brief && (list.length || s.file)) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
     if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
     out.push(renderEntryList(list));
@@ -469,6 +511,19 @@ for (const v of outline.volumes) {
     }
     if (s.planned) {
       index.push({ id: s.id + "-plan", t: `${s.num} ${s.title}（待填）`, a: "", v: `${v.label} ${v.title}`, s: "", k: "条目占位", d: stripMd(s.brief || "") });
+    }
+    if (s.id === "s06-6") {
+      rosterB().forEach((r, i) => {
+        index.push({
+          id: `r66b-${String(i + 1).padStart(3, "0")}`,
+          t: r[0],
+          a: r[1] === "—" ? "" : r[1],
+          v: r[2] || "",
+          s: `${s.num} ${s.title}`,
+          k: "名录",
+          d: [r[2], r[3], r[4], r[5]].filter((x) => x && x !== "—").join(" ")
+        });
+      });
     }
   }
 }

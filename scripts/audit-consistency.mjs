@@ -68,6 +68,11 @@ log(`A7 闲置md：${orphanMd.join(",") || "无"}；闲置asset：${orphanAsset.
 /* ============ B 互引 ============ */
 log("\n## B 互引");
 const anchorOk = new Set([...byId.keys(), ...sections.keys(), ...outline.volumes.map((v) => v.id)]);
+for (const v of outline.volumes) for (const s of v.sections) {
+  if (s.figNo) anchorOk.add(`fig-${s.figNo}`);
+  if (s.figNo2) anchorOk.add(`fig-${s.figNo2}`);
+}
+for (const f of files) for (const e of byFile[f]) if (e.figNo) anchorOk.add(`fig-${e.figNo}`);
 const htmlIds = new Set();
 for (const f of mdFiles) {
   if (!f.endsWith(".md")) continue;

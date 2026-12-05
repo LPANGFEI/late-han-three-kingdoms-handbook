@@ -331,6 +331,7 @@ figure.fig .canvas {
 }
 figure.fig svg { display: block; width: 100%; height: auto; min-width: 720px; }
 figure.fig figcaption { font-size: 13px; color: var(--ink-faint); margin-top: 8px; text-align: center; }
+.fig-no { font-family: var(--sans); font-size: 12px; color: var(--cinnabar); letter-spacing: 0.08em; margin-right: 4px; }
 figure.fig .disclaim { color: var(--cinnabar); }
 
 /* SVG 图内样式 */

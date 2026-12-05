@@ -95,6 +95,13 @@ await sleep(700);
 const entryTop = await ev("document.querySelector('#n-xunyu').getBoundingClientRect().top");
 check("条目落位不被顶栏遮", entryTop >= topbarH - 2, `top=${Math.round(entryTop)}`);
 
+check("图锚点 fig-22", await ev("!!document.getElementById('fig-22')"));
+await ev(`(() => { const q = document.getElementById('q'); q.value = '赵忠'; q.dispatchEvent(new Event('input', {bubbles:true})); })()`);
+await sleep(300);
+const zzHref = await ev("(document.querySelector('#results .rit')||{}).getAttribute && document.querySelector('#results .rit').getAttribute('href')");
+check("6.6b 搜索命中", zzHref === "#r66b-001", String(zzHref));
+check("6.6b 行锚点", await ev("!!document.getElementById('r66b-001')"));
+
 console.log(results.join("\n"));
 console.log(results.every((r) => r.startsWith("PASS")) ? "ALL PASS" : "HAS FAIL");
 ws.close();
