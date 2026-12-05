@@ -28,12 +28,13 @@ Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.h
 只查内部一致性（结构、互引、名录、年份、声明），不核史实；明细写入 `.cache/`（不入库）。
 
 ```bash
-node scripts/audit-consistency.mjs
+npm run verify                        # 一键：构建 → 一致性 → 引文映射 → 结构契约 → 移动端，任一步失败即停
+node scripts/audit-consistency.mjs    # 可单独运行
 node scripts/audit-refs.mjs
 node scripts/b4-verify.mjs
 ```
 
-audit-refs 在 src/data 分片与 README 映射表不一致时以退出码 1 结束。b4-verify 读取 dist 产物，需先构建。
+audit-consistency 在 F 硬性失败非空时、b4-verify 在任一检查 FAIL 时、audit-refs 在映射表不一致时，均以退出码 1 结束。b4-verify 与 mobile-check 读取 dist 产物，需先构建（verify 已含构建）；mobile-check 还需本机 Chrome。
 
 ### 引文核对
 
