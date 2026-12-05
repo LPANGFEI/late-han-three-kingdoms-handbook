@@ -682,8 +682,8 @@ const contentFileToMd = (file) => {
   return fs.existsSync(p) ? contentToMd(read(p)) : "";
 };
 
-const figToMd = (svg, caption, disclaim) => {
-  const cap = [caption, disclaim].filter(Boolean).map(mdPlain).filter(Boolean).join(" ");
+const figToMd = (svg, caption, disclaim, no) => {
+  const cap = [no ? `图 ${no}` : "", caption, disclaim].filter(Boolean).map(mdPlain).filter(Boolean).join(" · ");
   return `![${cap || svg}](../src/assets/${svg})` + (cap ? `\n\n*${cap}*` : "");
 };
 
@@ -700,7 +700,7 @@ function entryToMd(e) {
   ].filter(Boolean).join(" · ");
   out.push(`*${meta}*`);
   if (e.lede) out.push(mdPlain(e.lede));
-  if (e.svg) out.push(figToMd(e.svg, e.caption || "", ""));
+  if (e.svg) out.push(figToMd(e.svg, e.caption || "", "", e.figNo));
   if (e.points && e.points.length) out.push(e.points.map((p) => "- " + mdPlain(p)).join("\n"));
   if (e.yanyi) out.push(`**演**：${mdPlain(e.yanyi)}`);
   if (e.caveats) for (const c of e.caveats) out.push(`**⚠ ${mdPlain(c.label || "注")}**：${mdPlain(c.text)}`);
@@ -742,24 +742,24 @@ function exportSection(s) {
   const out = [`### ${s.num ? s.num + " " : ""}${s.title}`];
 
   if (s.kind === "prose") {
-    if (s.svg && s.figPlace !== "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    if (s.svg && s.figPlace !== "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
     out.push(s.file ? contentFileToMd(s.file) : `*待填：${mdPlain(s.brief || "")}*`);
-    if (s.svg && s.figPlace === "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
-    if (s.svg2) out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    if (s.svg && s.figPlace === "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
+    if (s.svg2) out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || "", s.figNo2));
     if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
     if (list.length) out.push(entryListToMd(list));
   } else if (s.kind === "figure") {
-    out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
-    if (s.svg2 && s.svg2Place !== "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
+    if (s.svg2 && s.svg2Place !== "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || "", s.figNo2));
     if (s.brief) out.push(mdPlain(s.brief));
     if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
-    if (s.svg2 && s.svg2Place === "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || ""));
+    if (s.svg2 && s.svg2Place === "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || "", s.figNo2));
     if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
   } else if (s.kind === "figure-pending") {
     out.push(`*图（待绘）：${mdPlain(s.caption || "")}*`);
     if (s.brief) out.push(mdPlain(s.brief));
   } else if (s.kind === "entries") {
-    if (s.svg) out.push(figToMd(s.svg, s.caption || "", s.disclaim || ""));
+    if (s.svg) out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
     if (s.brief && (list.length || s.file)) out.push(mdPlain(s.brief));
     if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
     if (list.length) out.push(entryListToMd(list));
