@@ -21,7 +21,7 @@
 node build.mjs
 ```
 
-Node 18+，无第三方依赖。产物为 `dist/汉末三国手册.html`（约 2.5 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。
+Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.html`（约 2.5 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。引文核对脚本需先 `npm install`（opencc-js），见「审查·引文核对」。
 
 ## 审查
 
@@ -35,6 +35,19 @@ node scripts/b4-verify.mjs
 
 audit-refs 在 src/data 分片与 README 映射表不一致时以退出码 1 结束。b4-verify 读取 dist 产物，需先构建。
 
+### 引文核对
+
+在本地底本 `refs/` 中检索手册引文，输出四态：命中 / 部分 / 未命中 / 未核（非本底本书目）。默认不因未命中失败，`--strict` 才置退出码 1。
+
+```bash
+npm install            # 首次，安装 opencc-js
+npm run refs:fetch     # 抓取/续抓底本，已有文件跳过
+npm run refs:check -- --dir src/content
+npm run refs:check -- --file review/卷三史实核查表.md
+```
+
+底本来自中文维基文库，来源、许可与已知残缺见 `refs/README.md`。**未命中不等于手册错**：底本可能有讹字或异文，未命中条目须人工复核，禁止按底本批量对齐。
+
 ## 目录结构
 
 ```
@@ -47,7 +60,8 @@ dist/              构建产物（不入库）
 export/            整本 Markdown（构建生成，入库）
 docs/              任务模型速查卡（HTML/PDF）
 review/            史实核查表与一致性检查报告
-scripts/           数据生成 / 修复与全量审查脚本
+refs/              本地底本（《三国志》《后汉书》《晋书》纯文本；随仓库入库，来源与许可见 refs/README.md）
+scripts/           数据生成 / 修复、全量审查与引文核对脚本
 test/              CDP 视觉校验与截图脚本（需本机 Chrome）
 .github/           GitHub Pages 部署工作流
 LICENSE            内容许可（CC BY-NC-SA 4.0）
@@ -65,6 +79,7 @@ LICENSE-CODE       代码许可（MIT）
 - 内容（`src/content/`、`src/data/`、`src/assets/*.svg`、`export/`、`review/`）：[CC BY-NC-SA 4.0](LICENSE)。
 - 代码（`build.mjs`、`src/assets/app.js`、`src/assets/style.css`、`scripts/`、`test/`）：[MIT](LICENSE-CODE)。
 - 史书原文属公有领域；本手册的选材、编排、注释与图表按 CC BY-NC-SA 4.0 授权。
+- `refs/` 转录文本抓自中文维基文库，按 CC BY-SA 4.0 署名使用，见 [refs/README.md](refs/README.md)。
 
 ## 版本
 

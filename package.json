@@ -1,0 +1,13 @@
+{
+  "name": "sanguo-handbook",
+  "private": true,
+  "description": "汉末三国手册：结构化数据 + 构建脚本 + 本地底本引文核对",
+  "scripts": {
+    "build": "node build.mjs",
+    "refs:fetch": "node scripts/fetch-refs.mjs",
+    "refs:check": "node scripts/quote-check.mjs"
+  },
+  "dependencies": {
+    "opencc-js": "^1.4.2"
+  }
+}

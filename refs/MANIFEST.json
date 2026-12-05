@@ -1,0 +1,44 @@
+{
+  "source": "https://zh.wikisource.org",
+  "books": {
+    "sanguozhi": {
+      "source": "https://zh.wikisource.org",
+      "variant": "zh-cn",
+      "fetchedAt": "2026-12-05T06:19:52.522Z",
+      "files": 65,
+      "totalChars": 850627,
+      "lastRun": {
+        "chapters": 65,
+        "fetched": 0,
+        "skipped": 65,
+        "failed": []
+      }
+    },
+    "houhanshu": {
+      "source": "https://zh.wikisource.org",
+      "variant": "zh-cn",
+      "fetchedAt": "2026-12-05T06:19:52.552Z",
+      "files": 130,
+      "totalChars": 1319623,
+      "lastRun": {
+        "chapters": 130,
+        "fetched": 0,
+        "skipped": 130,
+        "failed": []
+      }
+    },
+    "jinshu": {
+      "source": "https://zh.wikisource.org",
+      "variant": "zh-cn",
+      "fetchedAt": "2026-12-05T06:19:52.578Z",
+      "files": 130,
+      "totalChars": 1420330,
+      "lastRun": {
+        "chapters": 130,
+        "fetched": 0,
+        "skipped": 130,
+        "failed": []
+      }
+    }
+  }
+}
