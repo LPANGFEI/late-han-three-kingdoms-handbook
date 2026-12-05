@@ -13,13 +13,13 @@ const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name
 
 let secs = 0;
 for (const v of outline.volumes) secs += v.sections.length;
-check("节数67", secs === 67, String(secs));
+check("节数68", secs === 68, String(secs));
 check("条目806", entries.length === 806, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
 check("图29", figs === 29, String(figs));
-check("索引873", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 873);
+check("索引874", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 874);
 
 // 锚点全量
 const badAnchors = [];
