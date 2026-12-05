@@ -97,10 +97,4 @@ const battles = JSON.parse(fs.readFileSync(`${D}/battles.json`, "utf8"));
 for (const b of battles) b.group = (b.order || 0) <= 10 ? "战略战役" : "著名战事";
 fs.writeFileSync(`${D}/battles.json`, JSON.stringify(battles, null, 2) + "\n");
 
-/* 5. outline 3.2 file + 1.1 人物行 */
-const o = JSON.parse(fs.readFileSync(`${D}/outline.json`, "utf8"));
-for (const v of o.volumes) for (const s of v.sections) {
-  if (s.id === "s03-2") s.file = "v03-2.md";
-}
-fs.writeFileSync(`${D}/outline.json`, JSON.stringify(o, null, 2) + "\n");
 console.log("done");

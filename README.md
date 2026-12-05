@@ -30,7 +30,10 @@ Node 18+，无第三方依赖。产物为 `dist/汉末三国手册.html`（约 2
 ```bash
 node scripts/audit-consistency.mjs
 node scripts/audit-refs.mjs
+node scripts/b4-verify.mjs
 ```
+
+audit-refs 在 src/data 分片与 README 映射表不一致时以退出码 1 结束。b4-verify 读取 dist 产物，需先构建。
 
 ## 目录结构
 

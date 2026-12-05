@@ -14,19 +14,19 @@ const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name
 let secs = 0;
 for (const v of outline.volumes) secs += v.sections.length;
 check("节数67", secs === 67, String(secs));
-check("条目717", entries.length === 717, String(entries.length));
+check("条目806", entries.length === 806, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
 check("图29", figs === 29, String(figs));
-check("索引784", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 784);
+check("索引873", (html.match(/"k":"章节"/g) || []).length + (html.match(/"k":"条目"/g) || []).length === 873);
 
 // 锚点全量
 const badAnchors = [];
 for (const f of fs.readdirSync("src/content").filter((x) => x.endsWith(".md"))) {
   const t = fs.readFileSync(`src/content/${f}`, "utf8");
   for (const m of t.matchAll(/\]\(#([a-z0-9-]+)\)/g)) if (!ids.has(m[1])) badAnchors.push(`${f}→${m[1]}`);
-  for (const m of t.matchAll(/\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g)) if (!byId.has(m[1])) badAnchors.push(`${f}→[[${m[1]}]]`);
+  for (const m of t.matchAll(/\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g)) if (!ids.has(m[1])) badAnchors.push(`${f}→[[${m[1]}]]`);
 }
 check("锚点0悬空", badAnchors.length === 0, badAnchors.join(","));
 
@@ -49,13 +49,13 @@ check("别名0冲突", conflicts.length === 0, conflicts.join(","));
 const t = fs.readFileSync("src/content/t66-roster.md", "utf8");
 const rows = t.split("\n").filter((l) => /^\|/.test(l) && !/姓名|---/.test(l));
 const linked = rows.filter((l) => /\]\(#/.test(l));
-check("t66 345行", rows.length === 345, String(rows.length));
-check("t66 296链接", linked.length === 296, String(linked.length));
+check("t66 462行", rows.length === 462, String(rows.length));
+check("t66 385链接", linked.length === 385, String(linked.length));
 check("t66 两表", t.includes("### 6.6a") && t.includes("### 6.6b"));
 
 // 6.5
 const p65 = entries.filter((e) => e.section === "s06-5");
-check("6.5 205条", p65.length === 205, String(p65.length));
+check("6.5 294条", p65.length === 294, String(p65.length));
 const sorted = p65.slice().sort((a, b) => a.order - b.order);
 let groupRepeat = 0, last = null;
 const seen = new Set();

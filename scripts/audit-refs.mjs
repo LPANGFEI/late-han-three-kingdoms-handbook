@@ -1,4 +1,5 @@
-// 全量一致性审查（引用与声明）：锚点、11.3 组引用、嵌表行数、数字声明扫描。
+// 全量一致性审查（引用与声明）：数据分片映射、锚点、11.3 组引用、嵌表行数、数字声明扫描。
+// 0.1/0.2 不一致时以退出码 1 结束。
 // 用法：node scripts/audit-refs.mjs
 // 输出：stdout。
 import fs from "node:fs";
@@ -24,6 +25,16 @@ for (const v of outline.volumes) for (const s of v.sections) { sections.set(s.id
 const mdFiles = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".md"));
 const md = {}; for (const f of mdFiles) md[f] = readTxt(path.join(CONTENT, f));
 const R = []; const log = (s = "") => R.push(s);
+
+/* 0. 数据分片与 README 映射表双向一致（映射表是批次名语义的唯一出处） */
+const dataReadme = readTxt(path.join(DATA, "README.md"));
+const mapped = new Set([...dataReadme.matchAll(/^\|\s*([\w.-]+\.json)\s*\|/gm)].map((m) => m[1]));
+const unmapped = files.filter((f) => !mapped.has(f));
+const ghost = [...mapped].filter((f) => !fs.existsSync(path.join(DATA, f)));
+log(`## 0 数据分片映射`);
+log(`0.1 未入 README 映射表：${unmapped.join("、") || "无"}`);
+log(`0.2 映射表指向不存在文件：${ghost.join("、") || "无"}`);
+if (unmapped.length || ghost.length) process.exitCode = 1;
 
 /* 1. 所有锚点：{#id} 标题锚 + id="..." */
 const anchorDefs = new Map();
