@@ -268,7 +268,11 @@ log(`D1 年号括注核验 ${eraChecked.length} 处；不符：${eraIssue.join("
 /* 短式年份（缺“公元”） */
 const shortYear = [];
 for (const { src, t } of claimSources) {
-  for (const m of t.matchAll(/[（(]\s*([0-9]{3})\s*年?\s*[）)]/g)) shortYear.push(`${src}: （${m[1]}） «${t.slice(Math.max(0, m.index - 22), m.index + m[0].length + 4).replace(/\n/g, " ")}»`);
+  for (const m of t.matchAll(/[（(]\s*([0-9]{3})\s*年?\s*[）)]/g)) {
+    const y = Number(m[1]);
+    if (y < 146 || y > 280) continue;
+    shortYear.push(`${src}: （${m[1]}） «${t.slice(Math.max(0, m.index - 22), m.index + m[0].length + 4).replace(/\n/g, " ")}»`);
+  }
 }
 log(`D2 短式（无公元）年份括注 ${shortYear.length} 处（详见 c-shorty.txt）`);
 fs.writeFileSync(path.join(ROOT, ".cache/c-shorty.txt"), shortYear.join("\n"), "utf8");
@@ -282,22 +286,30 @@ for (const e of entries) {
   if (m) nameDeath.set(e.title, m[1]);
 }
 const deathCtx = [];
+const objVerb = /(?:破|斩|杀|败|降|诛|围|攻|讨|击|禽|获|废|黜)(?:于)?\s*$/;
 for (const [name, dy] of nameDeath) {
   for (const { src, t } of allTexts) {
-    if (src === "outline") continue;
+    if (src === "outline" || src === "t66-roster.md") continue;
     const pats = [
       new RegExp(name + "[^。；\\n0-9]{0,6}([0-9]{3})\\s*年[^。；\\n]{0,8}?" + deathKW, "g"),
       new RegExp("([0-9]{3})\\s*年[^。；\\n0-9]{0,8}?" + name + "[^。；\\n]{0,6}?" + deathKW, "g"),
     ];
     for (const p of pats) {
       for (const m of t.matchAll(p)) {
-        if (m[1] !== dy) deathCtx.push(`${name}(卒${dy}) ${src}: «${t.slice(Math.max(0, m.index - 12), m.index + 52).replace(/\n/g, " ")}»`);
+        if (m[1] === dy) continue;
+        const nameIdx = m[0].indexOf(name);
+        const pre = nameIdx >= 0
+          ? m[0].slice(Math.max(0, nameIdx - 4), nameIdx)
+          : t.slice(Math.max(0, m.index - 4), m.index);
+        if (objVerb.test(pre)) continue;
+        deathCtx.push(`${name}(卒${dy}) ${src}: «${t.slice(Math.max(0, m.index - 12), m.index + 52).replace(/\n/g, " ")}»`);
       }
     }
   }
 }
-log(`D3 死亡年疑似冲突 ${deathCtx.length} 处（详见 c-death.txt）`);
-fs.writeFileSync(path.join(ROOT, ".cache/c-death.txt"), [...new Set(deathCtx)].join("\n"), "utf8");
+const deathUniq = [...new Set(deathCtx)];
+log(`D3 死亡年疑似冲突 ${deathUniq.length} 处（详见 c-death.txt）`);
+fs.writeFileSync(path.join(ROOT, ".cache/c-death.txt"), deathUniq.join("\n"), "utf8");
 
 /* 年表连续性 */
 const ch = readJSON(path.join(DATA, "chronology-v12.json"));

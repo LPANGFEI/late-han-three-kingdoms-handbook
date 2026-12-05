@@ -30,8 +30,8 @@ await send("Page.navigate",{url:URL}); await sleep(1600);
 if (PRINT) await send("Emulation.setEmulatedMedia",{media:"print"});
 if (DARK) await ev("document.documentElement.setAttribute('data-theme','dark'); document.querySelector('#btn-theme').setAttribute('aria-pressed',true)");
 if (process.argv.includes("--on")) { await ev("document.querySelectorAll('.fig-toggle').forEach(function(b){b.click();})"); }
-for (const anchor of process.argv.slice(2)) {
-  await ev(`(() => { document.documentElement.style.scrollBehavior='auto'; const t=document.getElementById('${anchor.slice(1)}'); const y=t.getBoundingClientRect().top + window.pageYOffset - 78 + ${OFFSET}; window.scrollTo(0, y); })()`);
+for (const anchor of process.argv.slice(2).filter((a) => a.startsWith("#"))) {
+  await ev(`(() => { document.documentElement.style.scrollBehavior='auto'; const t=document.getElementById('${anchor.slice(1)}'); const off=document.querySelector('.topbar').offsetHeight + 12; const y=t.getBoundingClientRect().top + window.pageYOffset - off + ${OFFSET}; window.scrollTo(0, y); })()`);
   await ev("document.querySelectorAll('details.roster').forEach(function(d){d.open=true;})");
   await sleep(400);
   const shot = await send("Page.captureScreenshot", { format: "png" });
