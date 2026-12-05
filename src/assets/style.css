@@ -153,11 +153,16 @@ html[data-theme="dark"] .chip.on { color: #12100c; }
 .nav-vol { position: relative; margin-bottom: 4px; }
 .nav-toggle {
   position: absolute; right: 4px; top: 4px; z-index: 1;
-  border: 0; background: transparent; color: var(--ink-faint);
-  font-family: var(--sans); font-size: 11px; line-height: 1;
-  padding: 4px 6px; cursor: pointer;
+  width: 18px; height: 18px; border: 0; background: transparent;
+  font-size: 0; line-height: 1; padding: 0; cursor: pointer;
 }
-.nav-toggle:hover { color: var(--cinnabar); }
+.nav-toggle::before {
+  content: ""; display: block; width: 0; height: 0; margin: 4px auto 0;
+  border-left: 4px solid transparent; border-right: 4px solid transparent;
+  border-top: 5px solid var(--ink-faint);
+}
+.nav-toggle:hover::before { border-top-color: var(--cinnabar); }
+.nav-vol.collapsed .nav-toggle::before { transform: rotate(-90deg); }
 .nav-vol.collapsed .nav-sec { display: none; }
 .nav-vol > a { padding-right: 26px; }
 .nav-vol > a {
