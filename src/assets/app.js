@@ -54,6 +54,16 @@
   if (sidebar) sidebar.addEventListener("click", function (e) {
     if (e.target.closest("a") && window.innerWidth < 820) setNav(false);
   });
+  Array.prototype.forEach.call(document.querySelectorAll(".nav-toggle"), function (btn) {
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var vol = btn.closest(".nav-vol");
+      var collapsed = vol.classList.toggle("collapsed");
+      btn.setAttribute("aria-expanded", String(!collapsed));
+      btn.textContent = collapsed ? "▸" : "▾";
+    });
+  });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setNav(false); });
   window.addEventListener("resize", function () {
     if (window.innerWidth >= 820 && sidebar && sidebar.classList.contains("open")) setNav(false);
@@ -218,7 +228,15 @@
         if (!en.isIntersecting) return;
         var id = en.target.id;
         for (var k in secLinks) secLinks[k].classList.remove("active");
-        if (secLinks[id]) secLinks[id].classList.add("active");
+        if (secLinks[id]) {
+          secLinks[id].classList.add("active");
+          var vol = secLinks[id].closest(".nav-vol");
+          if (vol && vol.classList.contains("collapsed")) {
+            vol.classList.remove("collapsed");
+            var tb = vol.querySelector(".nav-toggle");
+            if (tb) { tb.setAttribute("aria-expanded", "true"); tb.textContent = "▾"; }
+          }
+        }
       });
     }, { rootMargin: "-15% 0px -70% 0px" });
     Array.prototype.forEach.call(document.querySelectorAll(".sec[id]"), function (s) { io.observe(s); });
@@ -257,6 +275,46 @@
     opened.forEach(function (d) { d.open = false; });
     opened = [];
   });
+
+  /* ---- 图放大 ---- */
+  var zoomFig = null;
+  function closeZoom() {
+    if (!zoomFig) return;
+    zoomFig.classList.remove("zoomed");
+    zoomFig.removeAttribute("role");
+    zoomFig.removeAttribute("aria-modal");
+    document.body.classList.remove("fig-open");
+    var b = zoomFig.querySelector(".fig-close");
+    if (b) b.remove();
+    zoomFig.focus();
+    zoomFig.removeAttribute("tabindex");
+    zoomFig = null;
+  }
+  document.addEventListener("click", function (e) {
+    var fig = e.target.closest("figure.fig");
+    if (!fig) return;
+    if (fig.classList.contains("zoomed")) {
+      if (e.target.closest(".fig-close") || !e.target.closest(".canvas")) closeZoom();
+      return;
+    }
+    if (e.target.closest(".canvas")) {
+      e.preventDefault();
+      zoomFig = fig;
+      fig.classList.add("zoomed");
+      fig.setAttribute("role", "dialog");
+      fig.setAttribute("aria-modal", "true");
+      fig.setAttribute("tabindex", "-1");
+      document.body.classList.add("fig-open");
+      var close = document.createElement("button");
+      close.className = "fig-close";
+      close.type = "button";
+      close.setAttribute("aria-label", "关闭放大图");
+      close.textContent = "×";
+      fig.appendChild(close);
+      close.focus();
+    }
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeZoom(); });
 
   /* ---- 锚点定位 ---- */
   function jumpToHash(smooth) {

@@ -101,6 +101,19 @@ await sleep(300);
 const zzHref = await ev("(document.querySelector('#results .rit')||{}).getAttribute && document.querySelector('#results .rit').getAttribute('href')");
 check("6.6b 搜索命中", zzHref === "#r66b-001", String(zzHref));
 check("6.6b 行锚点", await ev("!!document.getElementById('r66b-001')"));
+check("6.6 吸顶表头", (await ev("getComputedStyle(document.querySelector('#s06-6 thead th')).position")) === "sticky");
+check("6.6 表内滚动", (await ev("getComputedStyle(document.querySelector('#s06-6 .table-wrap')).maxHeight")) !== "none");
+
+await ev("document.querySelector('#s02-1 .fig .canvas').dispatchEvent(new MouseEvent('click',{bubbles:true})); 1");
+await sleep(200);
+check("图放大开启", await ev("document.querySelector('#s02-1 .fig').classList.contains('zoomed') && !!document.querySelector('#s02-1 .fig-close')"));
+await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'})); 1");
+await sleep(200);
+check("图放大 ESC 关闭", !(await ev("document.querySelector('#s02-1 .fig').classList.contains('zoomed')")));
+
+await ev("document.querySelector('.nav-toggle').click(); 1");
+check("侧栏折叠", await ev("document.querySelector('.nav-vol').classList.contains('collapsed')"));
+await ev("document.querySelector('.nav-toggle').click(); 1");
 
 console.log(results.join("\n"));
 console.log(results.every((r) => r.startsWith("PASS")) ? "ALL PASS" : "HAS FAIL");

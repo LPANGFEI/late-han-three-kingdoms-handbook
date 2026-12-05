@@ -470,6 +470,7 @@ function renderSidebar() {
   out.push('<div class="side-title">全书目录</div>');
   for (const v of outline.volumes) {
     out.push(`<div class="nav-vol" data-depth="${v.depth}">`);
+    out.push(`<button class="nav-toggle" type="button" aria-expanded="true" aria-label="折叠${esc(v.label)}">▾</button>`);
     out.push(`<a href="#${v.id}"><span class="num">${esc(v.label)}</span>${esc(v.title)}</a>`);
     out.push('<div class="nav-sec">');
     for (const s of v.sections) {
