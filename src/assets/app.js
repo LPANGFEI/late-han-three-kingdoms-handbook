@@ -7,6 +7,14 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
 
+  var topbar = document.querySelector(".topbar");
+  function syncTopbar() {
+    if (topbar) root.style.setProperty("--topbar-h", topbar.offsetHeight + "px");
+  }
+  syncTopbar();
+  window.addEventListener("resize", syncTopbar);
+  if (window.ResizeObserver && topbar) new ResizeObserver(syncTopbar).observe(topbar);
+
   /* ---- 主题 / 密度 ---- */
   var theme = store.get("sg.theme") || "light";
   var density = store.get("sg.density") || "cozy";
@@ -33,20 +41,61 @@
   /* ---- 目录抽屉 ---- */
   var sidebar = document.querySelector(".sidebar");
   var menuBtn = document.getElementById("btn-menu");
-  if (menuBtn) menuBtn.addEventListener("click", function () { sidebar.classList.toggle("open"); });
+  var scrim = document.getElementById("scrim");
+  function setNav(open) {
+    if (!sidebar) return;
+    sidebar.classList.toggle("open", open);
+    document.body.classList.toggle("nav-open", open);
+    if (scrim) scrim.classList.toggle("on", open);
+    if (menuBtn) menuBtn.setAttribute("aria-expanded", String(open));
+  }
+  if (menuBtn) menuBtn.addEventListener("click", function () { setNav(!sidebar.classList.contains("open")); });
+  if (scrim) scrim.addEventListener("click", function () { setNav(false); });
   if (sidebar) sidebar.addEventListener("click", function (e) {
-    if (e.target.closest("a") && window.innerWidth < 820) sidebar.classList.remove("open");
+    if (e.target.closest("a") && window.innerWidth < 820) setNav(false);
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setNav(false); });
+  window.addEventListener("resize", function () {
+    if (window.innerWidth >= 820 && sidebar && sidebar.classList.contains("open")) setNav(false);
   });
 
   /* ---- 深度筛选 ---- */
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-depth]"));
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      chips.forEach(function (c) { c.classList.remove("on"); });
-      chip.classList.add("on");
-      root.setAttribute("data-filter", chip.getAttribute("data-depth"));
+  function setFilter(f) {
+    root.setAttribute("data-filter", f);
+    chips.forEach(function (c) {
+      var on = c.getAttribute("data-depth") === f;
+      c.classList.toggle("on", on);
+      c.setAttribute("aria-pressed", String(on));
     });
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () { setFilter(chip.getAttribute("data-depth")); });
   });
+  setFilter(root.getAttribute("data-filter") || "全部");
+
+  function revealTarget(id) {
+    var t = document.getElementById(id);
+    if (!t) return null;
+    var vol = t.closest(".vol");
+    var f = root.getAttribute("data-filter");
+    if (vol && f && f !== "全部" && vol.getAttribute("data-depth") !== f) setFilter("全部");
+    var wrap = t.closest(".table-wrap");
+    if (wrap && wrap.scrollHeight > wrap.clientHeight + 2) {
+      var wr = wrap.getBoundingClientRect();
+      var tr = t.getBoundingClientRect();
+      var delta = tr.top - wr.top;
+      if (delta < 40 || delta > wrap.clientHeight - 80) wrap.scrollTop += delta - 40;
+    }
+    return t;
+  }
+
+  function scrollToTarget(t, smooth) {
+    if (!t) return;
+    var off = (topbar ? topbar.offsetHeight : 61) + 12;
+    var y = t.getBoundingClientRect().top + window.pageYOffset - off;
+    window.scrollTo({ top: Math.max(0, y), behavior: smooth ? "smooth" : "instant" });
+  }
 
   /* ---- 搜索 ---- */
   var dataEl = document.getElementById("search-data");
@@ -129,13 +178,27 @@
       else if (e.key === "Enter") {
         e.preventDefault();
         var pick = nodes[cur] || nodes[0];
-        if (pick) { window.location.hash = pick.getAttribute("href"); pop.classList.remove("on"); q.blur(); }
+        if (pick) {
+          var href = pick.getAttribute("href");
+          if (location.hash === href) { var tt = revealTarget(href.slice(1)); if (tt) scrollToTarget(tt, true); }
+          else window.location.hash = href;
+          pop.classList.remove("on"); q.blur();
+        }
       }
     });
   }
   if (pop) pop.addEventListener("mousedown", function (e) {
     var a = e.target.closest("a.rit");
     if (a) { pop.classList.remove("on"); }
+  });
+  if (pop) pop.addEventListener("click", function (e) {
+    var a = e.target.closest("a.rit");
+    if (!a) return;
+    e.preventDefault();
+    var href = a.getAttribute("href");
+    pop.classList.remove("on");
+    if (location.hash === href) { var t = revealTarget(href.slice(1)); if (t) scrollToTarget(t, true); }
+    else location.hash = href;
   });
   document.addEventListener("mousedown", function (e) {
     if (pop && q && !e.target.closest(".search-wrap")) pop.classList.remove("on");
@@ -195,19 +258,14 @@
     opened = [];
   });
 
-  /* ---- 锚点定位闪烁 ---- */
-  function jumpToHash() {
+  /* ---- 锚点定位 ---- */
+  function jumpToHash(smooth) {
     if (!location.hash) return;
-    var t = document.getElementById(location.hash.slice(1));
+    var t = revealTarget(location.hash.slice(1));
     if (!t) return;
-    var y = t.getBoundingClientRect().top + window.pageYOffset - 78;
-    window.scrollTo(0, Math.max(0, y));
+    if (Math.abs(t.getBoundingClientRect().top) > 2000) smooth = false;
+    scrollToTarget(t, smooth);
   }
-  window.addEventListener("hashchange", function () {
-    var t = document.getElementById(location.hash.slice(1));
-    if (!t) return;
-    var y = t.getBoundingClientRect().top + window.pageYOffset - 78;
-    window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-  });
-  window.addEventListener("load", function () { setTimeout(jumpToHash, 50); });
+  window.addEventListener("hashchange", function () { setTimeout(function () { jumpToHash(true); }, 0); });
+  window.addEventListener("load", function () { syncTopbar(); setTimeout(function () { jumpToHash(false); }, 50); });
 })();

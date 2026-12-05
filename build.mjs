@@ -422,7 +422,7 @@ function renderVolume(v) {
 function renderSidebar() {
   const out = ['<div class="filters">'];
   for (const f of ["全部", "详", "中", "略"]) {
-    out.push(`<button class="chip${f === "全部" ? " on" : ""}" data-depth="${f}">${f}</button>`);
+    out.push(`<button class="chip${f === "全部" ? " on" : ""}" data-depth="${f}" aria-pressed="${f === "全部" ? "true" : "false"}">${f}</button>`);
   }
   out.push("</div>");
   out.push('<div class="side-title">全书目录</div>');
@@ -502,11 +502,11 @@ ${css}
 </head>
 <body>
 <header class="topbar">
-  <button class="tbtn menu-btn" id="btn-menu" aria-label="目录">目</button>
+  <button class="tbtn menu-btn" id="btn-menu" aria-label="目录" aria-expanded="false">目</button>
   <div class="brand"><span class="brand-seal">三</span><b>${esc(outline.title)}</b><span>${esc(outline.version)}</span></div>
   <div class="spacer"></div>
   <div class="search-wrap">
-    <input id="q" type="search" placeholder="搜官职、地名、人物、表字　按 / 聚焦" autocomplete="off" spellcheck="false">
+    <input id="q" type="search" aria-label="全书搜索" placeholder="搜官职、地名、人物、表字　按 / 聚焦" autocomplete="off" spellcheck="false">
     <div class="search-pop" id="results"></div>
   </div>
   <div class="tools">
@@ -514,6 +514,7 @@ ${css}
     <button class="tbtn" id="btn-theme" aria-pressed="false" title="切换明暗">夜</button>
   </div>
 </header>
+<div id="scrim"></div>
 
 <div class="layout">
   <nav class="sidebar" aria-label="全书目录">
