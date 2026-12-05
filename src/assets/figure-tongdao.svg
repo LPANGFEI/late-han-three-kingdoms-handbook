@@ -35,6 +35,8 @@
       .bmap .lg-line { fill: none; stroke-width: 3; }
       .bmap .lg-text { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); }
       .bmap .note { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-faint); }
+      .bmap .ridge { fill: none; stroke: var(--ink-faint); stroke-width: 2; opacity: .55; stroke-linecap: round; stroke-linejoin: round; }
+      .bmap .rname { font-family: var(--serif); font-size: 11.5px; fill: var(--ink-soft); letter-spacing: .18em; opacity: .85; paint-order: stroke; stroke: var(--paper); stroke-width: 2.6; stroke-linejoin: round; }
     </style>
   </defs>
 
@@ -66,6 +68,24 @@
     <text x="316" y="545" class="zname">荆州</text>
     <rect x="570" y="440" width="230" height="150" rx="6" class="zblock" fill="#b6d0d2" fill-opacity="0.32" stroke="#647f81"/>
     <text x="588" y="580" class="zname">扬州</text>
+
+    <!-- 山脊：只表走向，解释通道为何卡在这些线上 -->
+    <g>
+      <path class="ridge" d="M420 150 L426 162 L418 172 L428 184 L418 196 L428 208 L416 220 L424 232 L410 244 L402 256"/>
+      <text x="434" y="152" class="rname">太行</text>
+
+      <path class="ridge" d="M212 338 L220 330 L228 338 L236 330 L244 339 L252 331 L260 340 L268 332 L276 340 L284 332 L292 340 L300 332 L310 339"/>
+      <text x="250" y="322" class="rname" text-anchor="middle">秦岭</text>
+
+      <path class="ridge" d="M210 292 L202 302 L210 312 L200 322 L208 332 L200 342 L206 352"/>
+      <text x="190" y="334" class="rname" text-anchor="end">陇山</text>
+
+      <path class="ridge" d="M212 424 L220 416 L230 424 L238 416 L248 425 L256 417 L266 425"/>
+      <text x="206" y="430" class="rname" text-anchor="end">大巴山</text>
+
+      <path class="ridge" d="M224 516 L232 526 L226 536 L236 546 L228 556 L238 566"/>
+      <text x="248" y="544" class="rname">巫山</text>
+    </g>
 
     <!-- 水道 -->
     <path d="M80 190 C180 170 250 205 330 220 C420 240 480 185 560 200 C650 215 710 190 790 215" class="river"/>
@@ -207,9 +227,13 @@
       <text x="96" y="761" class="lg-text">⑤ 河北与塞外：邺 · 黎阳 · 白马 · 延津 · 官渡；蓟 · 涿 · 邺；虚线为井陉、卢龙道</text>
 
       <circle cx="890" cy="645" r="4.6" fill="var(--cinnabar)"/><text x="902" y="649" class="lg-text">决战／枢纽要地</text>
+
+      <path d="M890 674 L896 668 L902 674 L908 668 L914 674 L920 668 L926 674" class="ridge"/>
+      <text x="936" y="678" class="lg-text">山脊示意</text>
     </g>
 
-    <text x="40" y="792" class="note">要县关隘共 72 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
-    <text x="40" y="814" class="note">线是路，不是边界；点只表位置，不表规模。秦岭五道、太行八陉的逐条说明见 4.4 正文。示意，不按比例。</text>
+    <text x="40" y="786" class="note">要县关隘共 72 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
+    <text x="40" y="808" class="note">秦岭五道、太行八陉的逐条说明见本节正文；山不是背景，是通道成形的理由。</text>
+    <text x="40" y="830" class="note">线是路，不是边界；点只表位置，不表规模；山脊只表走向，不是等高线，也不代替州界。示意，不按比例。</text>
   </g>
 </svg>

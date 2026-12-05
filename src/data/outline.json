@@ -1,7 +1,7 @@
 {
   "title": "汉末三国手册",
   "subtitle": "制度 · 地理 · 人物 · 大事（146—280）",
-  "version": "初稿 v0.68",
+  "version": "初稿 v0.69",
   "volumes": [
     {
       "id": "v01",
@@ -97,12 +97,14 @@
         {
           "id": "s03-1",
           "num": "3.1",
-          "title": "中央官制总图",
+          "title": "官制总图与制度主线",
           "kind": "figure",
           "svg": "figure-central.svg",
           "caption": "汉末中央、加官监察、地方、军职四层结构。",
           "brief": "一图看全官制层级；细目见 3.2—3.6。",
+          "file": "v03-1.md",
           "svg2": "figure-fenglu.svg",
+          "svg2Place": "after",
           "caption2": "秩禄阶梯：万石到百石的月俸斛数。",
           "after": "t72-fenglu.md"
         },
@@ -112,8 +114,7 @@
           "title": "三公九卿与尚书台",
           "kind": "entries",
           "brief": "太尉、司徒、司空、九卿、尚书令仆射、六曹尚书、秘书令等，逐官写品秩、属官、演变。",
-          "after": "t32-officials-table.md",
-          "file": "v03-2.md"
+          "after": "t32-officials-table.md"
         },
         {
           "id": "s03-3",
@@ -199,7 +200,7 @@
           "file": "v04-4.md",
           "svg": "figure-tongdao.svg",
           "caption": "五条通道与干线节点：关隘不是散点，是卡在路脖子上的钉子。",
-          "disclaim": "示意，不按比例；节点取干线要地，72 处要县关隘全名录见 4.3。"
+          "disclaim": "示意，不按比例；节点取干线要地，山脊只表走向；72 处要县关隘全名录见 4.3。"
         }
       ]
     },
