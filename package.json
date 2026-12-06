@@ -10,5 +10,8 @@
   },
   "dependencies": {
     "opencc-js": "^1.4.2"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
