@@ -238,14 +238,15 @@ const eras = {
   "宝鼎": 266, "建衡": 269, "凤凰": 272, "天册": 275, "天玺": 276, "天纪": 277,
   "元兴(汉)": 105,
   // 晋
-  "泰始": 265, "咸宁": 275, "太康": 280, "太熙": 290, "永熙": 290, "永平(晋)": 291,
+  // 本书以 266 为泰始元年；泰始 N 年＝265＋N，较《晋书》传统纪年（265 为元年）晚一年；引文保留原书纪年时加注
+  "泰始": 266, "咸宁": 275, "太康": 280, "太熙": 290, "永熙": 290, "永平(晋)": 291,
   "元康": 291, "永康(晋)": 300, "永宁": 301, "太安": 302, "永安(晋)": 304, "建武(晋)": 304,
   "光熙": 306, "永嘉": 307, "建兴(晋)": 313,
 };
 const eraNames = {};
 for (const [k, v] of Object.entries(eras)) {
   const base = k.replace(/\(.+\)$/, "");
-  (eraNames[base] = eraNames[base] || []).push(v);
+  (eraNames[base] = eraNames[base] || []).push(...[].concat(v));
 }
 const cn = { "元": 1, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9 };
 function cnNum(s) {
@@ -262,7 +263,7 @@ for (const { src, t } of claimSources) {
   for (const m of t.matchAll(/([\u4e00-\u9fa5]{2})(元|[一二三四五六七八九十]{1,3})年（\s*(公元|公元前)?\s*([0-9]{2,4})\s*年/g)) {
     const era = m[1], yn = cnNum(m[2]), bc = m[3] === "公元前", gy = parseInt(m[4], 10);
     if (!eraNames[era]) continue;
-    const cands = eraNames[era].map((s) => (bc ? 1 - (s + yn - 1) : s + yn - 1));
+    const cands = [].concat(...eraNames[era].map((s) => (bc ? 1 - (s + yn - 1) : s + yn - 1)));
     // 公元前换算：年号本身在公元后，忽略 BC 情形
     eraChecked.push(`${src}:${era}${m[2]}年→${gy}`);
     if (!cands.includes(gy)) eraIssue.push(`${src}: ${era}${m[2]}年（公元 ${gy} 年）应为 ${cands.join("/")}`);

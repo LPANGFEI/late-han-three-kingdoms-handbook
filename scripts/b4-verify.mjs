@@ -14,7 +14,7 @@ const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name
 let secs = 0;
 for (const v of outline.volumes) secs += v.sections.length;
 check("节数68", secs === 68, String(secs));
-check("条目806", entries.length === 806, String(entries.length));
+check("条目826", entries.length === 826, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
@@ -28,7 +28,7 @@ const v13 = fs.readFileSync("src/content/v01-3.md", "utf8");
 check("1.3图链接29", (v13.match(/\]\(#fig-\d+\)/g) || []).length === 29, String((v13.match(/\]\(#fig-\d+\)/g) || []).length));
 const idxM = html.match(/<script id="search-data" type="application\/json">([\s\S]*?)<\/script>/);
 const searchIdx = idxM ? JSON.parse(idxM[1]) : [];
-check("索引951", searchIdx.length === 951, String(searchIdx.length));
+check("索引971", searchIdx.length === 971, String(searchIdx.length));
 check("6.6b 77索引", searchIdx.filter((x) => x.k === "名录").length === 77, String(searchIdx.filter((x) => x.k === "名录").length));
 check("6.6b 77锚点", (html.match(/id="r66b-\d{3}"/g) || []).length === 77, String((html.match(/id="r66b-\d{3}"/g) || []).length));
 
@@ -60,13 +60,13 @@ check("别名0冲突", conflicts.length === 0, conflicts.join(","));
 const t = fs.readFileSync("src/content/t66-roster.md", "utf8");
 const rows = t.split("\n").filter((l) => /^\|/.test(l) && !/姓名|---/.test(l));
 const linked = rows.filter((l) => /\]\(#/.test(l));
-check("t66 462行", rows.length === 462, String(rows.length));
-check("t66 385链接", linked.length === 385, String(linked.length));
+check("t66 476行", rows.length === 476, String(rows.length));
+check("t66 399链接", linked.length === 399, String(linked.length));
 check("t66 两表", t.includes("### 6.6a") && t.includes("### 6.6b"));
 
 // 6.5
 const p65 = entries.filter((e) => e.section === "s06-5");
-check("6.5 294条", p65.length === 294, String(p65.length));
+check("6.5 308条", p65.length === 308, String(p65.length));
 const sorted = p65.slice().sort((a, b) => a.order - b.order);
 let groupRepeat = 0, last = null;
 const seen = new Set();

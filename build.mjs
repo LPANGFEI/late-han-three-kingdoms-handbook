@@ -22,6 +22,17 @@ const roster = fs.existsSync(rosterPath) ? readJSON(rosterPath) : null;
 let entries = [];
 for (const f of entryFiles) entries = entries.concat(readJSON(path.join(DATA, f)));
 
+/* README 版本注入（幂等：无占位后按当前版本行替换） */
+const readmePath = path.join(ROOT, "README.md");
+if (fs.existsSync(readmePath)) {
+  const versionLine = `当前版本：${outline.version}（以 outline.json 为准）`;
+  const before = read(readmePath);
+  const after = before.includes("<!--VERSION-->")
+    ? before.replace("<!--VERSION-->", `${outline.version}（以 outline.json 为准）`)
+    : before.replace(/^当前版本：.*$/m, versionLine);
+  if (after !== before) fs.writeFileSync(readmePath, after, "utf8");
+}
+
 /* ================= 校验 ================= */
 const errors = [];
 const warns = [];

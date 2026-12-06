@@ -157,7 +157,8 @@
     ],
     "caveats": [],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志四》；《三国志·魏书·刘表传》《吴书·吕蒙传》"
+    "source": "《后汉书·郡国志四》；《三国志·魏书·刘表传》《吴书·吕蒙传》",
+    "related": ["k-gongan", "k-changsha"]
   },
   {
     "id": "g-yangzhou",
@@ -184,7 +185,8 @@
       }
     ],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志四》；《三国志·吴书·孙策传》《吴主传》"
+    "source": "《后汉书·郡国志四》；《三国志·吴书·孙策传》《吴主传》",
+    "related": ["k-wuchang"]
   },
   {
     "id": "g-yizhou",
@@ -206,7 +208,8 @@
     ],
     "caveats": [],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志五》；《三国志·蜀书·刘焉传》《先主传》《魏书·张鲁传》"
+    "source": "《后汉书·郡国志五》；《三国志·蜀书·刘焉传》《先主传》《魏书·张鲁传》",
+    "related": ["k-fucheng", "k-luocheng", "k-langzhong"]
   },
   {
     "id": "g-liangzhou",
