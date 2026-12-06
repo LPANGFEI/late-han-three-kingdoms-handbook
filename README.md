@@ -38,6 +38,8 @@ node scripts/b4-verify.mjs
 
 audit-consistency 在 F 硬性失败非空时、b4-verify 在任一检查 FAIL 时、audit-refs 在映射表不一致时，均以退出码 1 结束。b4-verify 与 mobile-check 读取 dist 产物，需先构建（verify 已含构建）；mobile-check 还需本机 Chrome。
 
+`main` 推送与 PR 由 `.github/workflows/verify.yml` 在 Node 18 与 24 两个版本上跑 `npm ci` → 构建 → 一致性 → 引文映射 → 结构契约 → 引文核对（不含需本机 Chrome 的 mobile-check）；`.npmrc` 的 `engine-strict=true` 让 `package.json` 的 `engines.node >= 18` 在安装时硬生效而非仅告警。
+
 ### 引文核对
 
 在本地底本 `refs/` 中检索手册引文，输出四态：命中 / 部分 / 未命中 / 未核（非本底本书目）。默认不因未命中失败，`--strict` 才置退出码 1。
@@ -66,7 +68,7 @@ review/            史实核查表与一致性检查报告
 refs/              本地底本（《三国志》《后汉书》《晋书》纯文本；随仓库入库，来源与许可见 refs/README.md）
 scripts/           数据生成 / 修复、全量审查与引文核对脚本
 test/              CDP 视觉校验与截图脚本（需本机 Chrome）
-.github/           GitHub Pages 部署工作流
+.github/           GitHub Pages 部署与 CI 检查工作流
 LICENSE            内容许可（CC BY-NC-SA 4.0）
 LICENSE-CODE       代码许可（MIT）
 ```
