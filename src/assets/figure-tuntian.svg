@@ -1,0 +1,98 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="屯田组织：典农系统不属郡县，民屯与军屯的分成与流向">
+  <defs>
+    <marker id="ar37" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="24" class="rowlab">民屯组织 · 典农系统</text>
+
+  <!-- 左侧：典农系统 -->
+  <rect x="20" y="38" width="330" height="420" rx="6" class="bx"/>
+  <text x="185" y="66" class="lbl" text-anchor="middle">典农系统</text>
+  <text x="185" y="88" class="sm" text-anchor="middle">中央：大司农 / 度支</text>
+
+  <rect x="65" y="104" width="240" height="44" rx="6" class="bx bx-key"/>
+  <text x="185" y="131" class="sml" text-anchor="middle">大司农 · 度支</text>
+  <path d="M185 150 V166" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="65" y="168" width="240" height="44" rx="6" class="bx"/>
+  <text x="185" y="195" class="sml" text-anchor="middle">典农中郎将</text>
+  <path d="M185 214 V230" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="65" y="232" width="240" height="44" rx="6" class="bx"/>
+  <text x="185" y="259" class="sml" text-anchor="middle">典农校尉</text>
+  <path d="M185 278 V294" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="65" y="296" width="240" height="44" rx="6" class="bx"/>
+  <text x="185" y="323" class="sml" text-anchor="middle">典农都尉</text>
+  <path d="M185 342 V358" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="65" y="360" width="240" height="44" rx="6" class="bx bx-dash"/>
+  <text x="185" y="387" class="sml" text-anchor="middle">屯司马 · 屯（五十人）</text>
+
+  <text x="35" y="430" class="note">典农系统不属郡县，与郡县行政平行；屯田民另立户籍。</text>
+
+  <!-- 右侧：郡县 vs 屯田 -->
+  <text x="390" y="24" class="rowlab">两套系统 · 两条线</text>
+
+  <rect x="370" y="38" width="650" height="300" rx="6" class="bx"/>
+  <text x="500" y="66" class="lbl" text-anchor="middle">郡县系统</text>
+  <text x="890" y="66" class="lbl" text-anchor="middle">屯田系统</text>
+
+  <line x1="670" y1="82" x2="670" y2="300" class="ln" stroke-dasharray="5 5"/>
+
+  <rect x="400" y="88" width="200" height="44" rx="6" class="bx"/>
+  <text x="500" y="115" class="sml" text-anchor="middle">郡守</text>
+  <path d="M500 134 V150" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="400" y="152" width="200" height="44" rx="6" class="bx"/>
+  <text x="500" y="179" class="sml" text-anchor="middle">县令</text>
+  <path d="M500 198 V214" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="400" y="216" width="200" height="44" rx="6" class="bx"/>
+  <text x="500" y="243" class="sml" text-anchor="middle">编户</text>
+
+  <rect x="790" y="88" width="200" height="44" rx="6" class="bx bx-key"/>
+  <text x="890" y="115" class="sml" text-anchor="middle">典农</text>
+  <path d="M890 134 V150" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="790" y="152" width="200" height="44" rx="6" class="bx"/>
+  <text x="890" y="179" class="sml" text-anchor="middle">屯司马</text>
+  <path d="M890 198 V214" class="ln" marker-end="url(#ar37)"/>
+
+  <rect x="790" y="216" width="200" height="44" rx="6" class="bx bx-dash"/>
+  <text x="890" y="243" class="sml" text-anchor="middle">屯田客</text>
+
+  <text x="400" y="290" class="sm">田赋 · 徭役 · 编户齐民</text>
+  <text x="790" y="290" class="sm">地租 · 分成 · 另立户籍</text>
+  <text x="390" y="322" class="note">两条线平行：屯田民不属郡县，郡县不得统辖典农部民。</text>
+
+  <!-- 民屯 / 军屯 区分 -->
+  <rect x="370" y="350" width="315" height="108" rx="6" class="bx"/>
+  <text x="390" y="378" class="sml">民屯</text>
+  <text x="390" y="402" class="sm">募流民、无地者，五十人为屯</text>
+  <text x="390" y="424" class="sm">另立户籍，身份低于普通编户</text>
+  <text x="390" y="446" class="note">典农中郎将—校尉—都尉统管</text>
+
+  <rect x="705" y="350" width="315" height="108" rx="6" class="bx"/>
+  <text x="725" y="378" class="sml">军屯</text>
+  <text x="725" y="402" class="sm">现役士兵且耕且守</text>
+  <text x="725" y="424" class="sm">不另立民户，收获充军粮</text>
+  <text x="725" y="446" class="note">邓艾淮南淮北屯田为代表</text>
+
+  <!-- 底部分成 -->
+  <text x="20" y="490" class="rowlab">分成与流向</text>
+  <rect x="20" y="502" width="1000" height="100" rx="6" class="bx"/>
+  <text x="45" y="530" class="sml">官牛</text>
+  <text x="45" y="556" class="lbl">官六 · 民四</text>
+  <text x="45" y="580" class="note">用官牛者，官府得六成</text>
+
+  <text x="355" y="530" class="sml">私牛</text>
+  <text x="355" y="556" class="lbl">官五 · 民五</text>
+  <text x="355" y="580" class="note">自备牛者，与官中分</text>
+
+  <text x="665" y="530" class="sml">后加码</text>
+  <text x="665" y="556" class="lbl">官八士二 · 官七士三</text>
+  <text x="665" y="580" class="note">《晋书·傅玄传》追述，有异说；粮入官仓、军屯充军粮</text>
+</svg>

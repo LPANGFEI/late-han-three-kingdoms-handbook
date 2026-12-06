@@ -5,12 +5,12 @@ import { pathToFileURL } from "node:url";
 import fs from "node:fs";
 
 const CHROME = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe";
-const PORT = 9350;
+const PORT = 9300 + Math.floor(Math.random() * 300);
 const OUT = path.resolve(".cache/视觉方案-2026-12-06/svg-check");
 fs.mkdirSync(OUT, { recursive: true });
 const URL = pathToFileURL(path.resolve("dist/汉末三国手册.html")).href;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const proc = spawn(CHROME, ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--remote-debugging-port=" + PORT, "--user-data-dir=" + process.cwd() + "/.chrome-fig3", "--window-size=1440,1400", "about:blank"], { stdio: "ignore" });
+const proc = spawn(CHROME, ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--remote-debugging-port=" + PORT, "--user-data-dir=" + path.resolve(".cache", ".chrome-figshots-" + process.pid), "--window-size=1440,1400", "about:blank"], { stdio: "ignore" });
 let target;
 for (let i = 0; i < 40; i++) { try { const r = await fetch(`http://127.0.0.1:${PORT}/json/list`); const l = await r.json(); target = l.find((t) => t.type === "page"); if (target) break; } catch (e) {} await sleep(250); }
 const ws = new WebSocket(target.webSocketDebuggerUrl);
@@ -29,10 +29,25 @@ fs.writeFileSync(path.join(OUT, "figs.json"), JSON.stringify(figs, null, 2));
 console.log("figures:", figs.length);
 
 const capture = async (theme) => {
-  await ev(`document.documentElement.setAttribute('data-theme','${theme}'); window.scrollTo(0,0);`);
-  await sleep(300);
+  await ev(`(() => {
+    document.querySelectorAll('*').forEach(function(el){ if (el.style) el.style.transition = 'none'; });
+    document.documentElement.setAttribute('data-theme','${theme}');
+    document.body.setAttribute('data-theme','${theme}');
+    window.scrollTo(0,0);
+    return document.documentElement.getAttribute('data-theme');
+  })()`);
+  await sleep(600);
   for (const f of figs) {
-    const clip = await ev(`(() => { var f=document.querySelectorAll("figure.fig")[${f.i}]; f.scrollIntoView({block:"center"}); var b=f.getBoundingClientRect(); return {x:Math.round(b.left + window.scrollX), y:Math.round(b.top + window.scrollY), width:Math.round(b.width), height:Math.round(b.height)}; })()`);
+    // 每张图前重设主题，防止滚动/重绘过程中主题被重置或过渡未完成
+    await ev(`(() => {
+      document.documentElement.setAttribute('data-theme','${theme}');
+      document.body.setAttribute('data-theme','${theme}');
+      var f=document.querySelectorAll("figure.fig")[${f.i}];
+      f.scrollIntoView({block:"center"});
+      return getComputedStyle(document.documentElement).getPropertyValue('--paper');
+    })()`);
+    await sleep(300);
+    const clip = await ev(`(() => { var f=document.querySelectorAll("figure.fig")[${f.i}]; var b=f.getBoundingClientRect(); return {x:Math.round(b.left + window.scrollX), y:Math.round(b.top + window.scrollY), width:Math.round(b.width), height:Math.round(b.height)}; })()`);
     await sleep(250);
     const s = await send("Page.captureScreenshot", { format: "png", clip: { x: clip.x, y: clip.y, width: clip.width, height: clip.height, scale: 1 }, captureBeyondViewport: true });
     const n = `fig-${String(f.no).padStart(2, "0")}-${theme}.png`;

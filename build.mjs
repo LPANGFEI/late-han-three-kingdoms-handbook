@@ -90,6 +90,9 @@ for (const v of outline.volumes) {
     if (s.after && !fs.existsSync(path.join(CONTENT, s.after))) {
       errors.push(`章节 ${s.id} 缺少附表文件 ${s.after}`);
     }
+    if (s.after2 && !fs.existsSync(path.join(CONTENT, s.after2))) {
+      errors.push(`章节 ${s.id} 缺少附表文件 ${s.after2}`);
+    }
   }
 }
 
@@ -418,6 +421,7 @@ function renderSection(s) {
     if (fig && s.figPlace === "after") out.push(fig);
     if (s.svg2) out.push(renderFig(s.svg2, s.figNo2, s.caption2, s.disclaim2));
     if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
+    if (s.after2) { const ap = path.join(CONTENT, s.after2); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
     if (list.length) out.push(renderEntryList(list));
   } else if (s.kind === "figure") {
     const svg = read(path.join(ASSETS, s.svg));
@@ -432,6 +436,7 @@ function renderSection(s) {
     if (s.file && fs.existsSync(path.join(CONTENT, s.file))) out.push(mdToHtml(read(path.join(CONTENT, s.file))));
     if (fig2 && s.svg2Place === "after") out.push(fig2);
     if (s.after) { const ap = path.join(CONTENT, s.after); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
+    if (s.after2) { const ap = path.join(CONTENT, s.after2); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
   } else if (s.kind === "figure-pending") {
     out.push('<figure class="fig"><div class="canvas pending-canvas"><span>图 · 待绘</span><p>' + inline(s.caption || "") + "</p></div></figure>");
     if (s.brief) out.push(`<p class="vol-intro">${inline(s.brief)}</p>`);
@@ -442,6 +447,10 @@ function renderSection(s) {
     out.push(renderEntryList(list));
     if (s.after) {
       const ap = path.join(CONTENT, s.after);
+      if (fs.existsSync(ap)) out.push(mdToHtml(read(ap)));
+    }
+    if (s.after2) {
+      const ap = path.join(CONTENT, s.after2);
       if (fs.existsSync(ap)) out.push(mdToHtml(read(ap)));
     }
     if (s.roster && roster) out.push(renderRoster(roster));
@@ -501,6 +510,7 @@ for (const v of outline.volumes) {
     if (s.file && fs.existsSync(path.join(CONTENT, s.file))) text = stripMd(read(path.join(CONTENT, s.file))).slice(0, 12000);
     else text = stripMd(s.brief || "");
     if (s.after && fs.existsSync(path.join(CONTENT, s.after))) text += " " + stripMd(read(path.join(CONTENT, s.after))).slice(0, 12000);
+    if (s.after2 && fs.existsSync(path.join(CONTENT, s.after2))) text += " " + stripMd(read(path.join(CONTENT, s.after2))).slice(0, 12000);
     index.push({
       id: s.id,
       t: `${s.num} ${s.title}`,
@@ -758,6 +768,7 @@ function exportSection(s) {
     if (s.svg && s.figPlace === "after") out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
     if (s.svg2) out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || "", s.figNo2));
     if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+    if (s.after2) { const t = contentFileToMd(s.after2); if (t) out.push(t); }
     if (list.length) out.push(entryListToMd(list));
   } else if (s.kind === "figure") {
     out.push(figToMd(s.svg, s.caption || "", s.disclaim || "", s.figNo));
@@ -766,6 +777,7 @@ function exportSection(s) {
     if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
     if (s.svg2 && s.svg2Place === "after") out.push(figToMd(s.svg2, s.caption2 || "", s.disclaim2 || "", s.figNo2));
     if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+    if (s.after2) { const t = contentFileToMd(s.after2); if (t) out.push(t); }
   } else if (s.kind === "figure-pending") {
     out.push(`*图（待绘）：${mdPlain(s.caption || "")}*`);
     if (s.brief) out.push(mdPlain(s.brief));
@@ -775,6 +787,7 @@ function exportSection(s) {
     if (s.file) { const t = contentFileToMd(s.file); if (t) out.push(t); }
     if (list.length) out.push(entryListToMd(list));
     if (s.after) { const t = contentFileToMd(s.after); if (t) out.push(t); }
+    if (s.after2) { const t = contentFileToMd(s.after2); if (t) out.push(t); }
     if (s.roster && roster) out.push(rosterToMd(roster));
     if (s.planned) out.push(`> 扩容位：${mdPlain(s.planned)}${s.brief ? " " + mdPlain(s.brief) : ""}`);
     else if (!list.length) out.push(`*待填：${mdPlain(s.brief || "")}*`);

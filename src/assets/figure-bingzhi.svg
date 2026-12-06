@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1040 520" role="img" aria-label="兵制演变：征兵、募兵、部曲私兵、世兵与兵户">
+  <defs>
+    <marker id="ar30" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- 兵源三支柱 -->
+  <text x="20" y="24" class="rowlab">兵源三支柱</text>
+
+  <rect x="30" y="38" width="300" height="64" rx="6" class="bx"/>
+  <text x="180" y="64" class="sml" text-anchor="middle">编户征兵</text>
+  <text x="180" y="86" class="sm" text-anchor="middle">按户籍征发 · 国家集中训练</text>
+
+  <rect x="350" y="38" width="300" height="64" rx="6" class="bx"/>
+  <text x="500" y="64" class="sml" text-anchor="middle">募兵</text>
+  <text x="500" y="86" class="sm" text-anchor="middle">钱粮募人 · 兵随将转</text>
+
+  <rect x="670" y="38" width="300" height="64" rx="6" class="bx"/>
+  <text x="820" y="64" class="sml" text-anchor="middle">降附与部曲</text>
+  <text x="820" y="86" class="sm" text-anchor="middle">降卒、宾客、私兵</text>
+
+  <text x="20" y="144" class="rowlab">主链 · 时段重叠</text>
+
+  <!-- 阶段 1 征兵 -->
+  <rect x="30" y="166" width="210" height="182" rx="6" class="bx"/>
+  <text x="135" y="196" class="lbl" text-anchor="middle">征　兵</text>
+  <text x="135" y="222" class="sml" text-anchor="middle">编户义务</text>
+  <text x="135" y="250" class="sm" text-anchor="middle">一年受训、一年戍守</text>
+  <text x="135" y="270" class="sm" text-anchor="middle">另有更卒之役</text>
+  <text x="135" y="300" class="sm" text-anchor="middle">东汉罢都试后渐坏</text>
+  <text x="135" y="320" class="sm" text-anchor="middle">户籍与训练脱钩</text>
+
+  <path d="M242 258 H278" class="ln" marker-end="url(#ar30)"/>
+
+  <!-- 阶段 2 募兵 -->
+  <rect x="280" y="166" width="210" height="182" rx="6" class="bx"/>
+  <text x="385" y="196" class="lbl" text-anchor="middle">募　兵</text>
+  <text x="385" y="222" class="sml" text-anchor="middle">职业化 · 成本</text>
+  <text x="385" y="250" class="sm" text-anchor="middle">谁发饷，兵听谁</text>
+  <text x="385" y="270" class="sm" text-anchor="middle">州郡自行募兵</text>
+  <text x="385" y="300" class="sm" text-anchor="middle">兵权下移</text>
+  <text x="385" y="320" class="sm" text-anchor="middle">加征又逼编户逃亡</text>
+
+  <path d="M492 258 H528" class="ln" marker-end="url(#ar30)"/>
+
+  <!-- 阶段 3 部曲 -->
+  <rect x="530" y="166" width="210" height="182" rx="6" class="bx bx-dash"/>
+  <text x="635" y="196" class="lbl" text-anchor="middle">部曲私兵</text>
+  <text x="635" y="222" class="sml" text-anchor="middle">将领私属</text>
+  <text x="635" y="250" class="sm" text-anchor="middle">部曲父子相承</text>
+  <text x="635" y="270" class="sm" text-anchor="middle">宾客、佃客编入</text>
+  <text x="635" y="300" class="sm" text-anchor="middle">平时耕田，战时为兵</text>
+  <text x="635" y="320" class="sm" text-anchor="middle">兵与将人身依附</text>
+
+  <path d="M742 258 H778" class="ln" marker-end="url(#ar30)"/>
+
+  <!-- 阶段 4 世兵 -->
+  <rect x="780" y="166" width="210" height="182" rx="6" class="bx bx-key"/>
+  <text x="885" y="196" class="lbl" text-anchor="middle">世兵 · 兵户</text>
+  <text x="885" y="222" class="sml" text-anchor="middle">曹魏士家 · 蜀吴兵户</text>
+  <text x="885" y="250" class="sm" text-anchor="middle">士家子弟世代为兵</text>
+  <text x="885" y="270" class="sm" text-anchor="middle">家属为质，逃亡连坐</text>
+  <text x="885" y="300" class="sm" text-anchor="middle">兵户另立</text>
+  <text x="885" y="320" class="sm" text-anchor="middle">婚配多在兵户内部</text>
+
+  <!-- 底部说明 -->
+  <text x="20" y="430" class="note">世兵制下兵户另立、婚配受限、世代为兵。</text>
+  <text x="20" y="454" class="note">制度时段有重叠：募兵、部曲、世兵长期并存；箭头只表演变方向，不表后者取代前者。</text>
+  <text x="20" y="478" class="note">征兵制的骨架在东汉瓦解，但更赋与征发并未一夜消失；三国兵源是三支柱的组合。</text>
+</svg>

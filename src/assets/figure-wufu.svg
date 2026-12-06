@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1040 520" role="img" aria-label="五服丧期示意图：斩衰、齐衰、大功、小功、缌麻">
+  <defs>
+    <marker id="wf-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <text x="24" y="34" class="rowlab">五　服</text>
+  <text x="24" y="58" class="sml">斩衰 → 缌麻：服期由重到轻，布之精粗、绖之苴牡、杖之削苴随之而变</text>
+  <path d="M30 76 H990" class="ln" marker-end="url(#wf-ar)"/>
+
+  <!-- 斩衰 -->
+  <rect x="30" y="100" width="188" height="330" rx="6" class="bx bx-king"/>
+  <text x="124" y="132" class="lbl" text-anchor="middle">斩　衰</text>
+  <text x="124" y="158" class="sml" text-anchor="middle">三年</text>
+  <text x="124" y="190" class="sm" text-anchor="middle">子为父 · 诸侯为天子</text>
+  <text x="124" y="210" class="sm" text-anchor="middle">臣为君 · 妻为夫</text>
+  <text x="124" y="230" class="sm" text-anchor="middle">父为长子 · 为人后者</text>
+  <text x="124" y="264" class="sm" text-anchor="middle">斩衰裳，不缉边</text>
+  <text x="124" y="284" class="sm" text-anchor="middle">苴绖、杖、绞带</text>
+  <text x="124" y="304" class="sm" text-anchor="middle">冠绳缨、菅屦</text>
+  <text x="124" y="338" class="sm" text-anchor="middle">三升</text>
+  <text x="124" y="358" class="sm" text-anchor="middle">最重之服</text>
+
+  <!-- 齐衰 -->
+  <rect x="228" y="100" width="188" height="330" rx="6" class="bx"/>
+  <text x="322" y="132" class="lbl" text-anchor="middle">齐　衰</text>
+  <text x="322" y="158" class="sml" text-anchor="middle">三年／杖期／不杖期／三月</text>
+  <text x="322" y="190" class="sm" text-anchor="middle">父卒为母 · 继母慈母</text>
+  <text x="322" y="210" class="sm" text-anchor="middle">父在为母 · 出妻之子</text>
+  <text x="322" y="230" class="sm" text-anchor="middle">祖父母 · 世叔父母</text>
+  <text x="322" y="250" class="sm" text-anchor="middle">旧君 · 宗子 · 寄公</text>
+  <text x="322" y="284" class="sm" text-anchor="middle">疏衰裳齐，牡麻绖</text>
+  <text x="322" y="304" class="sm" text-anchor="middle">削杖、布带、疏屦</text>
+  <text x="322" y="324" class="sm" text-anchor="middle">杖期／不杖期有别</text>
+  <text x="322" y="358" class="sm" text-anchor="middle">四至六升</text>
+
+  <!-- 大功 -->
+  <rect x="426" y="100" width="188" height="330" rx="6" class="bx"/>
+  <text x="520" y="132" class="lbl" text-anchor="middle">大　功</text>
+  <text x="520" y="158" class="sml" text-anchor="middle">九月</text>
+  <text x="520" y="190" class="sm" text-anchor="middle">姑、姊妹、女子子适人</text>
+  <text x="520" y="210" class="sm" text-anchor="middle">从父昆弟</text>
+  <text x="520" y="230" class="sm" text-anchor="middle">长殇九月，中殇七月</text>
+  <text x="520" y="264" class="sm" text-anchor="middle">大功布衰裳</text>
+  <text x="520" y="284" class="sm" text-anchor="middle">牡麻绖、缨、布带</text>
+  <text x="520" y="304" class="sm" text-anchor="middle">三月受以小功衰</text>
+  <text x="520" y="338" class="sm" text-anchor="middle">七至九升</text>
+
+  <!-- 小功 -->
+  <rect x="624" y="100" width="188" height="330" rx="6" class="bx"/>
+  <text x="718" y="132" class="lbl" text-anchor="middle">小　功</text>
+  <text x="718" y="158" class="sml" text-anchor="middle">五月</text>
+  <text x="718" y="190" class="sm" text-anchor="middle">从祖祖父母</text>
+  <text x="718" y="210" class="sm" text-anchor="middle">从祖父母、从祖昆弟</text>
+  <text x="718" y="230" class="sm" text-anchor="middle">外祖父母</text>
+  <text x="718" y="264" class="sm" text-anchor="middle">小功布衰裳</text>
+  <text x="718" y="284" class="sm" text-anchor="middle">澡麻带绖</text>
+  <text x="718" y="304" class="sm" text-anchor="middle">五月</text>
+  <text x="718" y="338" class="sm" text-anchor="middle">十至十二升</text>
+
+  <!-- 缌麻 -->
+  <rect x="822" y="100" width="188" height="330" rx="6" class="bx bx-key"/>
+  <text x="916" y="132" class="lbl" text-anchor="middle">缌　麻</text>
+  <text x="916" y="158" class="sml" text-anchor="middle">三月</text>
+  <text x="916" y="190" class="sm" text-anchor="middle">族曾祖父母、族祖父母</text>
+  <text x="916" y="210" class="sm" text-anchor="middle">族父母、族昆弟</text>
+  <text x="916" y="230" class="sm" text-anchor="middle">庶孙之妇、庶孙中殇</text>
+  <text x="916" y="264" class="sm" text-anchor="middle">缌麻澡麻带绖</text>
+  <text x="916" y="284" class="sm" text-anchor="middle">三月</text>
+  <text x="916" y="318" class="sm" text-anchor="middle">十五升去其半</text>
+
+  <!-- 底部注 -->
+  <text x="24" y="466" class="note">准五服制罪：亲疏越近，服越重；服制以《仪礼·丧服》为准，后世有变。</text>
+  <text x="24" y="490" class="note">齐衰「三月」一档，经文以「无受者」标出；升数为通行说法，细目从略。</text>
+</svg>

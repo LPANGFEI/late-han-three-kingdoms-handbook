@@ -39,7 +39,8 @@
     <!-- 曹魏救兵 -->
     <path d="M432 82 L462 185" class="route-red" marker-end="url(#xf-red)"/>
     <text x="438" y="120" class="army-label txt-red">徐晃救樊</text>
-    <text x="515" y="235" class="b-sub txt-red">曹仁守樊城</text>
+    <text x="480" y="180" class="b-sub txt-red">曹仁守樊城</text>
+    <text x="511" y="234" class="b-sub txt-red">吕常守襄阳</text>
 
     <!-- 吕蒙 -->
     <path d="M620 522 C570 518 520 512 486 505 C458 498 438 485 428 470" class="route-blue route-dash" marker-end="url(#xf-blue)"/>
@@ -50,7 +51,7 @@
     <circle cx="432" cy="72" r="4.2" class="city"/><text x="443" y="77" class="city-label">宛</text>
     <circle cx="452" cy="132" r="4.2" class="city"/><text x="463" y="137" class="city-label">新野</text>
     <circle cx="500" cy="210" r="5" class="city-key"/><text x="511" y="215" class="city-label key">襄阳</text>
-    <circle cx="468" cy="192" r="4.8" class="city-key"/><text x="479" y="188" class="city-label key">樊城</text>
+    <circle cx="468" cy="192" r="4.8" class="city-key"/>
     <circle cx="432" cy="350" r="4.2" class="city"/><text x="443" y="355" class="city-label">麦城</text>
     <circle cx="425" cy="468" r="5" class="city-key"/><text x="436" y="473" class="city-label key">江陵</text>
     <circle cx="486" cy="508" r="4.2" class="city"/><text x="497" y="513" class="city-label">公安</text>

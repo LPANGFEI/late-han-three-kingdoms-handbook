@@ -1,0 +1,85 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="佛教初传三中心：洛阳译经、彭城—下邳祠寺、交州义理，附 65/约193/247 时间点">
+  <defs>
+    <marker id="ar38" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="24" class="rowlab">佛教初传 · 三中心</text>
+  <text x="700" y="24" class="note">早期佛教与方术混同</text>
+
+  <!-- 洛阳 -->
+  <rect x="20" y="40" width="320" height="340" rx="6" class="bx"/>
+  <text x="180" y="68" class="lbl" text-anchor="middle">洛阳 · 译经</text>
+  <text x="180" y="90" class="sm" text-anchor="middle">东汉译经中心</text>
+
+  <rect x="45" y="108" width="270" height="62" rx="6" class="bx bx-key"/>
+  <text x="60" y="132" class="sml">安世高 · 桓帝时</text>
+  <text x="60" y="154" class="sm">洛阳译经，偏禅数</text>
+
+  <rect x="45" y="182" width="270" height="62" rx="6" class="bx"/>
+  <text x="60" y="206" class="sml">支娄迦谶 · 灵帝时</text>
+  <text x="60" y="228" class="sm">译《道行般若经》</text>
+
+  <rect x="45" y="256" width="270" height="62" rx="6" class="bx"/>
+  <text x="60" y="280" class="sml">白马寺 · 《四十二章经》</text>
+  <text x="60" y="302" class="sm">传说，细节后出，不作信史</text>
+
+  <text x="35" y="348" class="note">译经是佛教立足的根。</text>
+
+  <!-- 彭城—下邳 -->
+  <rect x="360" y="40" width="320" height="340" rx="6" class="bx"/>
+  <text x="520" y="68" class="lbl" text-anchor="middle">彭城—下邳 · 祠寺</text>
+  <text x="520" y="90" class="sm" text-anchor="middle">楚王英、笮融</text>
+
+  <rect x="385" y="108" width="270" height="62" rx="6" class="bx"/>
+  <text x="400" y="132" class="sml">楚王英 · 65</text>
+  <text x="400" y="154" class="sm">黄老浮屠并祀，斋戒祭祀</text>
+
+  <rect x="385" y="182" width="270" height="62" rx="6" class="bx bx-key"/>
+  <text x="400" y="206" class="sml">笮融 · 约 193</text>
+  <text x="400" y="228" class="sm">浮屠寺、铜佛金身、重楼</text>
+
+  <rect x="385" y="256" width="270" height="62" rx="6" class="bx"/>
+  <text x="400" y="280" class="sml">浴佛会</text>
+  <text x="400" y="302" class="sm">布席数十里，万人就食；免役招信徒</text>
+
+  <text x="375" y="348" class="note">祠寺兼聚人敛财，信仰与劫掠集于一身。</text>
+
+  <!-- 交州 -->
+  <rect x="700" y="40" width="320" height="340" rx="6" class="bx"/>
+  <text x="860" y="68" class="lbl" text-anchor="middle">交州 · 义理</text>
+  <text x="860" y="90" class="sm" text-anchor="middle">牟子《理惑论》与南方义理</text>
+
+  <rect x="725" y="108" width="270" height="62" rx="6" class="bx bx-dash"/>
+  <text x="740" y="132" class="sml">牟子《理惑论》</text>
+  <text x="740" y="154" class="sm">以经史子集辩护佛教</text>
+
+  <rect x="725" y="182" width="270" height="62" rx="6" class="bx"/>
+  <text x="740" y="206" class="sml">佛与黄老、方术混同</text>
+  <text x="740" y="228" class="sm">现存最早中国佛教护教文献</text>
+
+  <rect x="725" y="256" width="270" height="62" rx="6" class="bx"/>
+  <text x="740" y="280" class="sml">后续：康僧会 · 247</text>
+  <text x="740" y="302" class="sm">至建业，建初寺（吴）</text>
+
+  <text x="715" y="348" class="note">成书年代有东晋、刘宋异说 ⚠。</text>
+
+  <!-- 时间点 -->
+  <text x="20" y="408" class="rowlab">时间点</text>
+  <line x1="40" y1="448" x2="1000" y2="448" class="ln"/>
+  <circle cx="140" cy="448" r="5" class="bx-key"/>
+  <circle cx="500" cy="448" r="5" class="bx-key"/>
+  <circle cx="860" cy="448" r="5" class="bx-key"/>
+  <text x="140" y="474" class="sml" text-anchor="middle">65 · 楚王英</text>
+  <text x="140" y="496" class="sm" text-anchor="middle">黄老浮屠并祀</text>
+  <text x="500" y="474" class="sml" text-anchor="middle">约 193 · 笮融</text>
+  <text x="500" y="496" class="sm" text-anchor="middle">浮屠寺 · 浴佛</text>
+  <text x="860" y="474" class="sml" text-anchor="middle">247 · 康僧会</text>
+  <text x="860" y="496" class="sm" text-anchor="middle">建业建初寺</text>
+
+  <!-- 底部说明 -->
+  <text x="20" y="538" class="note">早期佛教与方术混同：佛与黄老同祠，祠寺兼聚人敛财。</text>
+  <text x="20" y="562" class="note">三中心一北一东一南；路线与丝路、海道相接（通行研究）。</text>
+  <text x="20" y="586" class="note">示意图，不按地理比例；楚王英、笮融异说见 8.6 正文。</text>
+</svg>

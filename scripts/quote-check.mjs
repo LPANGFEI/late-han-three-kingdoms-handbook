@@ -131,6 +131,20 @@ function locate(books, quote) {
   return { results, status: found === results.length ? "OK" : found ? "PARTIAL" : "MISS" };
 }
 
+// 已人工核实的叙述/表格短语：不是引文，命中文件+文本时归 SKIP，不计 MISS。
+const QUOTE_ALLOWLIST = [
+  { file: "src/content/t33-local-staff.md", text: "名号先到、地盘未必在手" },
+  { file: "src/content/t72-fenglu.md", text: "月入百二十斛" },
+  { file: "src/content/v05-7.md", text: "粮在乌巢、袁军来不及救" },
+  { file: "src/content/v05-7.md", text: "几天到、到哪里、带几天粮" },
+  { file: "src/content/v05-7.md", text: "敌人有多少、往哪走、粮道在哪、前队与后队隔多远" },
+];
+const originFile = (origin) => String(origin || "").replace(/\\/g, "/").replace(/:\d+$/, "");
+function isAllowlisted(it) {
+  const file = originFile(it.origin);
+  return QUOTE_ALLOWLIST.some((a) => a.file === file && it.quote === a.text);
+}
+
 // 来源判定：取引号前 100 字内最近的《书名》，没有则取引号后 60 字内第一处；
 // 非本底本书目（如《资治通鉴》）标 SKIP 不计失败；无书名指示的引号内容计 NOSRC。
 const TITLE_RE = /《([^》]{1,30})》/g;
@@ -206,6 +220,7 @@ if (!items.length) {
 const loadedKeys = new Set(books.map((b) => b.key));
 const report = items.map((it) => {
   const keys = it.cites || [];
+  if (isAllowlisted(it)) return { ...it, status: "SKIP", reason: "允许清单：叙述短语" };
   const loaded = keys.filter((k) => loadedKeys.has(k));
   if (it.prose && it.origin !== "argv") return { ...it, status: "NOSRC" };
   if (!keys.length && it.foreign) return { ...it, status: "SKIP", reason: `无《${it.foreign}》底本` };

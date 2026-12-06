@@ -1,0 +1,109 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="西域三道与倭路线双联示意图">
+  <defs>
+    <marker id="xw-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--gold, #A87A45)"/>
+    </marker>
+    <marker id="xw-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <marker id="xw-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade, #4F7C6A)"/>
+    </marker>
+    <marker id="xw-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <style>
+      .panel-title { font-family: var(--display); font-size: 18px; fill: var(--ink); letter-spacing: .08em; }
+      .p-label { font-family: var(--serif); font-size: 13px; fill: var(--ink); }
+      .p-label.key { fill: var(--cinnabar-text); font-weight: 600; }
+      .p-small { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
+      .isle { fill: var(--paper-deep); stroke: var(--line-strong); stroke-width: 1.1; }
+      .divider { stroke: var(--line-strong); stroke-width: 1; opacity: .55; }
+      .sea-label { font-family: var(--display); font-size: 13px; fill: var(--fig-water, #42708C); letter-spacing: .3em; opacity: .8; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">西域三道与倭路线</text>
+    <text x="44" y="80" class="b-sub">玉门关西出三道；带方渡海至邪马台</text>
+    <line x1="520" y1="100" x2="520" y2="536" class="divider"/>
+
+    <!-- 左：西域三道 -->
+    <text x="40" y="116" class="panel-title">西域三道</text>
+    <text x="40" y="136" class="p-small">据《魏略·西戎传》：南道、中道、新道</text>
+
+    <!-- 南道 -->
+    <path d="M430 438 C400 448 380 456 360 460 C330 468 300 470 270 466 C240 462 210 452 180 444 C150 436 120 424 90 410" class="route-gold" marker-end="url(#xw-gold)"/>
+    <text x="360" y="480" class="p-label">鄯善</text>
+    <text x="250" y="486" class="p-label">于阗</text>
+    <text x="180" y="464" class="p-label">莎车</text>
+    <text x="120" y="444" class="p-label">疏勒</text>
+    <text x="30" y="398" class="p-label key">大月氏 · 安息</text>
+
+    <!-- 中道 -->
+    <path d="M430 424 C400 408 380 396 360 384 C330 366 300 350 270 338 C240 326 210 314 180 304 C150 294 120 282 90 270" class="route-blue" marker-end="url(#xw-blue)"/>
+    <text x="360" y="404" class="p-label">楼兰</text>
+    <text x="310" y="380" class="p-label">焉耆</text>
+    <text x="260" y="356" class="p-label">龟兹</text>
+    <text x="210" y="330" class="p-label">姑墨 · 温宿</text>
+    <text x="30" y="246" class="p-label key">乌孙 · 康居</text>
+
+    <!-- 新道 -->
+    <path d="M430 414 C405 392 382 372 364 352 C346 334 320 330 290 334" class="route-green route-dash" marker-end="url(#xw-green)"/>
+    <text x="374" y="344" class="p-label">高昌</text>
+    <text x="374" y="360" class="p-small">戊己校尉屯</text>
+    <text x="300" y="314" class="p-label">车师</text>
+
+    <!-- 玉门关、敦煌 -->
+    <circle cx="430" cy="430" r="6" class="city-key"/>
+    <text x="444" y="424" class="p-label key">玉门关</text>
+    <text x="444" y="440" class="p-small">西出起点</text>
+    <circle cx="462" cy="456" r="4" class="city"/>
+    <text x="474" y="461" class="p-label">敦煌</text>
+
+    <text x="40" y="520" class="p-small">三道自玉门关西出：南道越葱岭入大月氏，中道经楼兰诣龟兹，新道经高昌。</text>
+
+    <!-- 右：倭路线 -->
+    <text x="540" y="116" class="panel-title">倭路线</text>
+    <text x="540" y="136" class="p-small">据《倭人传》：带方至邪马壹，万二千余里</text>
+
+    <text x="596" y="300" class="sea-label">海　路</text>
+    <ellipse cx="610" cy="275" rx="10" ry="6" class="isle"/>
+    <ellipse cx="640" cy="315" rx="12" ry="6" class="isle"/>
+    <ellipse cx="705" cy="380" rx="16" ry="8" class="isle"/>
+
+    <path d="M560 180 L580 230 L610 275 L640 315 L670 350 L705 380 L735 405 L765 430 L825 460 L890 490" class="route-red" marker-end="url(#xw-red)"/>
+
+    <circle cx="560" cy="180" r="4.2" class="city"/><text x="572" y="176" class="p-label">带方</text>
+    <circle cx="580" cy="230" r="4" class="city"/><text x="592" y="226" class="p-label">狗邪韩</text>
+    <circle cx="610" cy="275" r="4" class="city"/><text x="598" y="271" text-anchor="end" class="p-label">对马</text>
+    <text x="598" y="286" text-anchor="end" class="p-small">千余户</text>
+    <circle cx="640" cy="315" r="4" class="city"/><text x="652" y="311" class="p-label">一大国</text>
+    <circle cx="670" cy="350" r="4" class="city"/><text x="658" y="346" text-anchor="end" class="p-label">末卢</text>
+    <circle cx="705" cy="380" r="4" class="city"/><text x="717" y="376" class="p-label">伊都</text>
+    <text x="717" y="391" class="p-small">大率所治</text>
+    <circle cx="735" cy="405" r="4" class="city"/><text x="723" y="401" text-anchor="end" class="p-label">奴</text>
+    <circle cx="765" cy="430" r="4" class="city"/><text x="777" y="426" class="p-label">不弥</text>
+    <circle cx="825" cy="460" r="4" class="city"/><text x="813" y="456" text-anchor="end" class="p-label">投马</text>
+    <circle cx="890" cy="490" r="6" class="city-key"/>
+    <text x="876" y="510" text-anchor="end" class="p-label key">邪马壹（邪马台）</text>
+    <text x="876" y="525" text-anchor="end" class="p-small">女王都 · 七万余户</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-gold" marker-end="url(#xw-gold)"/>
+      <text x="46" y="22" class="b-legend">南道</text>
+      <line x1="120" y1="18" x2="156" y2="18" class="route-blue" marker-end="url(#xw-blue)"/>
+      <text x="166" y="22" class="b-legend">中道</text>
+      <line x1="240" y1="18" x2="276" y2="18" class="route-green route-dash" marker-end="url(#xw-green)"/>
+      <text x="286" y="22" class="b-legend">新道</text>
+      <line x1="370" y1="18" x2="406" y2="18" class="route-red" marker-end="url(#xw-red)"/>
+      <text x="416" y="22" class="b-legend">倭路线</text>
+      <circle cx="520" cy="18" r="5" class="city-key"/>
+      <text x="532" y="22" class="b-legend">要地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；路线据《魏略·西戎传》《倭人传》，今地对照从略</text>
+  </g>
+</svg>

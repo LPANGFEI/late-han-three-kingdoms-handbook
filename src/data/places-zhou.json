@@ -19,7 +19,8 @@
     ],
     "caveats": [],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志一》；《三国志·魏书·武帝纪》《董卓传》"
+    "source": "《后汉书·郡国志一》；《三国志·魏书·武帝纪》《董卓传》",
+    "related": ["k-puban"]
   },
   {
     "id": "g-yuzhou",
@@ -186,7 +187,7 @@
     ],
     "quote": { "text": "", "cite": "" },
     "source": "《后汉书·郡国志四》；《三国志·吴书·孙策传》《吴主传》",
-    "related": ["k-wuchang"]
+    "related": ["k-wuchang", "k-jingkou"]
   },
   {
     "id": "g-yizhou",
@@ -236,7 +237,8 @@
       }
     ],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志五》；《三国志·魏书·武帝纪》《夏侯渊传》《马超传》"
+    "source": "《后汉书·郡国志五》；《三国志·魏书·武帝纪》《夏侯渊传》《马超传》",
+    "related": ["k-jicheng"]
   },
   {
     "id": "g-bingzhou",
@@ -285,7 +287,8 @@
     ],
     "caveats": [],
     "quote": { "text": "", "cite": "" },
-    "source": "《后汉书·郡国志五》；《三国志·魏书·公孙瓒传》《武帝纪》《乌丸传》"
+    "source": "《后汉书·郡国志五》；《三国志·魏书·公孙瓒传》《武帝纪》《乌丸传》",
+    "related": ["k-yijing"]
   },
   {
     "id": "g-jiaozhou",

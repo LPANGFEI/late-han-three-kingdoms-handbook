@@ -54,10 +54,10 @@
     <text x="252" y="402" class="hk-hu">户 52.3 万</text>
 
     <!-- 三国合计括线 -->
-    <path d="M436 230 H428 V404 H436" fill="none" class="hk-sum"/>
-    <text x="446" y="310" class="hk-val" fill="var(--cinnabar)">三国编户合计</text>
-    <text x="446" y="330" class="hk-hu">约 147 万户 · 767 万口</text>
-    <text x="446" y="348" class="hk-hu">不足东汉峰值的七分之一</text>
+    <path d="M320 230 H312 V404 H320" fill="none" class="hk-sum"/>
+    <text x="330" y="310" class="hk-val" fill="var(--cinnabar)">三国编户合计</text>
+    <text x="330" y="330" class="hk-hu">约 147 万户 · 767 万口</text>
+    <text x="330" y="348" class="hk-hu">不足东汉峰值的七分之一</text>
 
     <!-- 轴 -->
     <line x1="210" y1="440" x2="970" y2="440" stroke="var(--line-strong)" stroke-width="1.2"/>

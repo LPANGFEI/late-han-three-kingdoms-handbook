@@ -58,7 +58,7 @@ log(`A6 别名冲突：${aliasConf.join("；") || "无"}`);
 
 /* 文件引用 */
 const referenced = new Set();
-for (const v of outline.volumes) for (const s of v.sections) for (const k of ["file", "after", "svg", "svg2"]) if (s[k]) referenced.add(s[k]);
+for (const v of outline.volumes) for (const s of v.sections) for (const k of ["file", "after", "after2", "svg", "svg2"]) if (s[k]) referenced.add(s[k]);
 const mdFiles = fs.readdirSync(CONTENT);
 const orphanMd = mdFiles.filter((f) => !referenced.has(f));
 const assetFiles = fs.readdirSync(ASSETS);

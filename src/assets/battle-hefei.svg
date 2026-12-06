@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="合肥与逍遥津之战示意图：张辽八百突击，孙权退渡逍遥津">
+  <defs>
+    <marker id="hf-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="hf-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">合肥 / 逍遥津之战</text>
+    <text x="44" y="80" class="b-sub">公元 215 年 · 张辽八百突击，孙权围城不下、退渡逍遥津</text>
+
+    <!-- 淝水 -->
+    <path d="M60 468 C220 448 360 468 500 455 C640 442 780 462 980 446" class="water"/>
+    <text x="82" y="452" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">淝　水</text>
+
+    <!-- 合肥城 -->
+    <circle cx="500" cy="248" r="6.5" class="city-key"/>
+    <text x="514" y="242" class="city-label key">合肥城</text>
+    <text x="514" y="258" class="city-small">张辽、李典、乐进守</text>
+
+    <!-- 逍遥津与桥 -->
+    <text x="500" y="414" class="city-label key">逍遥津</text>
+    <text x="500" y="430" class="city-small">淝水渡口</text>
+    <line x1="600" y1="438" x2="600" y2="452" stroke="var(--line-strong)" stroke-width="4"/>
+    <line x1="600" y1="460" x2="600" y2="474" stroke="var(--line-strong)" stroke-width="4"/>
+    <text x="612" y="456" class="city-small">桥板断</text>
+
+    <!-- 吴军围城 -->
+    <path d="M350 300 C420 388 650 390 720 300" class="route-blue route-dash" marker-end="url(#hf-blue)"/>
+    <text x="382" y="380" class="army-label txt-blue">吴军围城十余日</text>
+    <text x="382" y="398" class="b-sub txt-blue">疫病流行，撤军</text>
+
+    <!-- 张辽突击 -->
+    <path d="M522 270 C560 296 610 316 688 330" class="route-red" marker-end="url(#hf-red)"/>
+    <text x="548" y="300" class="army-label txt-red">张辽八百突击</text>
+
+    <!-- 孙权高冢 -->
+    <path d="M706 344 L722 320 L738 344" class="mtn"/>
+    <path d="M712 344 L722 330 L732 344" class="mtn" opacity=".5"/>
+    <text x="752" y="326" class="city-label">孙权登高冢</text>
+    <text x="752" y="342" class="city-small">自守待援</text>
+
+    <!-- 张辽追击 -->
+    <path d="M530 278 C550 340 572 392 594 432" class="route-red route-dash" marker-end="url(#hf-red)"/>
+    <text x="430" y="350" class="army-label txt-red">张辽追击</text>
+
+    <!-- 孙权退渡 -->
+    <path d="M650 372 C632 400 616 424 604 446 C620 478 640 502 660 522" class="route-blue" marker-end="url(#hf-blue)"/>
+    <text x="666" y="438" class="army-label txt-blue">孙权退渡</text>
+    <text x="666" y="454" class="b-sub txt-blue">骏马越桥得脱</text>
+    <text x="672" y="514" class="city-label">退往濡须</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red" marker-end="url(#hf-red)"/>
+      <text x="46" y="22" class="b-legend">曹军行动</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="route-blue" marker-end="url(#hf-blue)"/>
+      <text x="196" y="22" class="b-legend">吴军行动</text>
+      <line x1="300" y1="18" x2="336" y2="18" class="route-blue route-dash"/>
+      <text x="346" y="22" class="b-legend">围城／撤退</text>
+      <circle cx="470" cy="18" r="5" class="city-key"/>
+      <text x="482" y="22" class="b-legend">战场要地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；八百、十万从本传，数字有夸大</text>
+  </g>
+</svg>

@@ -14,21 +14,21 @@ const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name
 let secs = 0;
 for (const v of outline.volumes) secs += v.sections.length;
 check("节数68", secs === 68, String(secs));
-check("条目826", entries.length === 826, String(entries.length));
+check("条目903", entries.length === 903, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
-check("图29", figs === 29, String(figs));
+check("图38", figs === 38, String(figs));
 const figNos = [];
 for (const v of outline.volumes) for (const s of v.sections) { if (s.figNo) figNos.push(s.figNo); if (s.figNo2) figNos.push(s.figNo2); }
 for (const e of entries) if (e.figNo) figNos.push(e.figNo);
-check("图号1—29唯一", figNos.length === 29 && new Set(figNos).size === 29 && Math.min(...figNos) === 1 && Math.max(...figNos) === 29, figNos.sort((a, b) => a - b).join(","));
-check("图锚点29", (html.match(/id="fig-\d+"/g) || []).length === 29, String((html.match(/id="fig-\d+"/g) || []).length));
+check("图号1—38唯一", figNos.length === 38 && new Set(figNos).size === 38 && Math.min(...figNos) === 1 && Math.max(...figNos) === 38, figNos.sort((a, b) => a - b).join(","));
+check("图锚点38", (html.match(/id="fig-\d+"/g) || []).length === 38, String((html.match(/id="fig-\d+"/g) || []).length));
 const v13 = fs.readFileSync("src/content/v01-3.md", "utf8");
-check("1.3图链接29", (v13.match(/\]\(#fig-\d+\)/g) || []).length === 29, String((v13.match(/\]\(#fig-\d+\)/g) || []).length));
+check("1.3图链接38", (v13.match(/\]\(#fig-\d+\)/g) || []).length === 38, String((v13.match(/\]\(#fig-\d+\)/g) || []).length));
 const idxM = html.match(/<script id="search-data" type="application\/json">([\s\S]*?)<\/script>/);
 const searchIdx = idxM ? JSON.parse(idxM[1]) : [];
-check("索引971", searchIdx.length === 971, String(searchIdx.length));
+check("索引1048", searchIdx.length === 1048, String(searchIdx.length));
 check("6.6b 77索引", searchIdx.filter((x) => x.k === "名录").length === 77, String(searchIdx.filter((x) => x.k === "名录").length));
 check("6.6b 77锚点", (html.match(/id="r66b-\d{3}"/g) || []).length === 77, String((html.match(/id="r66b-\d{3}"/g) || []).length));
 
@@ -60,13 +60,13 @@ check("别名0冲突", conflicts.length === 0, conflicts.join(","));
 const t = fs.readFileSync("src/content/t66-roster.md", "utf8");
 const rows = t.split("\n").filter((l) => /^\|/.test(l) && !/姓名|---/.test(l));
 const linked = rows.filter((l) => /\]\(#/.test(l));
-check("t66 476行", rows.length === 476, String(rows.length));
-check("t66 399链接", linked.length === 399, String(linked.length));
+check("t66 524行", rows.length === 524, String(rows.length));
+check("t66 447链接", linked.length === 447, String(linked.length));
 check("t66 两表", t.includes("### 6.6a") && t.includes("### 6.6b"));
 
 // 6.5
 const p65 = entries.filter((e) => e.section === "s06-5");
-check("6.5 308条", p65.length === 308, String(p65.length));
+check("6.5 356条", p65.length === 356, String(p65.length));
 const sorted = p65.slice().sort((a, b) => a.order - b.order);
 let groupRepeat = 0, last = null;
 const seen = new Set();
@@ -78,7 +78,8 @@ check("6.5全员有group", p65.every((e) => e.group));
 
 // 官制数
 const offices = entries.filter((e) => e.type === "office").length;
-check("官制78", offices === 78, String(offices));
+check("5.6 21条", entries.filter((e) => e.section === "s05-6").length === 21, String(entries.filter((e) => e.section === "s05-6").length));
+check("官制82", offices === 82, String(offices));
 
 // hero
 const heroM = html.match(/正文约 ([0-9.]+) 万字/);

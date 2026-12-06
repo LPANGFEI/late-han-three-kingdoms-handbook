@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="潼关之战示意图：曹操正面对峙，徐晃渡蒲阪津，离间马韩">
+  <defs>
+    <marker id="tg-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="tg-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">潼关之战</text>
+    <text x="44" y="80" class="b-sub">公元 211 年 · 曹操西征关中，徐晃渡蒲阪津，离间马超、韩遂</text>
+
+    <!-- 黄河与渭水 -->
+    <line x1="480" y1="28" x2="468" y2="280" class="water"/>
+    <line x1="468" y1="280" x2="500" y2="322" class="water"/>
+    <line x1="500" y1="322" x2="740" y2="330" class="water"/>
+    <text x="492" y="120" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">黄　河</text>
+    <line x1="70" y1="438" x2="462" y2="340" class="water2"/>
+    <text x="88" y="424" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">渭　水</text>
+
+    <!-- 山河 -->
+    <path d="M120 300 L160 270 L200 305 L240 275 L280 310" class="mtn"/>
+    <text x="150" y="250" class="b-sub">关　中</text>
+    <path d="M760 220 L800 195 L840 230 L880 205" class="mtn" opacity=".45"/>
+    <text x="790" y="180" class="b-sub">崤山</text>
+
+    <!-- 城邑 -->
+    <circle cx="250" cy="446" r="4.5" class="city"/><text x="262" y="451" class="city-label">长安</text>
+    <circle cx="590" cy="358" r="6" class="city-key"/><text x="604" y="352" class="city-label key">潼关</text>
+    <text x="604" y="384" class="city-small">马超、韩遂据关</text>
+    <circle cx="458" cy="232" r="4.8" class="city"/><text x="350" y="206" text-anchor="end" class="city-label">蒲阪津</text>
+    <text x="350" y="222" text-anchor="end" class="city-small">黄河渡口</text>
+    <circle cx="860" cy="400" r="4.2" class="city"/><text x="872" y="405" class="city-label">洛阳</text>
+    <circle cx="754" cy="372" r="4.2" class="city"/><text x="766" y="377" class="city-label">陕县</text>
+
+    <!-- 曹军正面 -->
+    <path d="M850 396 C800 386 760 378 700 370 C670 366 646 362 618 360" class="route-red" marker-end="url(#tg-red)"/>
+    <text x="690" y="342" class="army-label txt-red">曹操自陕县西进</text>
+
+    <!-- 徐晃渡蒲阪津 -->
+    <path d="M530 218 C500 224 478 230 462 236 C442 270 430 320 438 376" class="route-red" marker-end="url(#tg-red)"/>
+    <text x="300" y="252" class="army-label txt-red">徐晃渡蒲阪津</text>
+    <text x="300" y="272" class="b-sub txt-red">据河西，抄潼关后路</text>
+
+    <!-- 曹操渡渭 -->
+    <path d="M676 420 C630 430 580 438 520 442" class="route-red route-dash" marker-end="url(#tg-red)"/>
+    <text x="560" y="466" class="army-label txt-red">曹操渡渭</text>
+
+    <!-- 马超、韩遂 -->
+    <circle cx="512" cy="302" r="4.8" class="dot-blue"/><text x="482" y="296" text-anchor="end" class="city-label">马超营</text>
+    <circle cx="570" cy="288" r="4.8" class="dot-blue"/><text x="582" y="283" class="city-label">韩遂营</text>
+    <path d="M516 300 H566" class="route-blue route-dash"/>
+    <text x="520" y="250" text-anchor="middle" class="army-label txt-blue">离间马韩</text>
+    <text x="520" y="266" text-anchor="middle" class="b-sub txt-blue">涂改书信，更相猜疑</text>
+
+    <!-- 潼关防线与败走 -->
+    <path d="M500 320 C540 330 570 342 590 354" class="route-blue"/>
+    <text x="420" y="336" class="b-sub txt-blue">据关而守</text>
+    <path d="M500 330 C460 350 420 372 380 392" class="route-blue route-dash" marker-end="url(#tg-blue)"/>
+    <text x="330" y="372" class="b-sub txt-blue">关中诸将败走</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red" marker-end="url(#tg-red)"/>
+      <text x="46" y="22" class="b-legend">曹军行动</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="route-blue" marker-end="url(#tg-blue)"/>
+      <text x="196" y="22" class="b-legend">马超／韩遂军</text>
+      <line x1="330" y1="18" x2="366" y2="18" class="route-red route-dash"/>
+      <text x="376" y="22" class="b-legend">迂回／败退</text>
+      <circle cx="500" cy="18" r="5" class="city-key"/>
+      <text x="512" y="22" class="b-legend">战场要地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例；兵力与渡口位置取大势</text>
+  </g>
+</svg>
