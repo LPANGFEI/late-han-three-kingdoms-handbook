@@ -3,10 +3,10 @@
     <style>
       .bmap .band { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); letter-spacing: .06em; }
       .bmap .band-sub { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
-      .bmap .phase { fill: rgba(181,138,76,0.06); stroke: var(--line-strong); stroke-width: .9; }
+      .bmap .phase { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: .9; }
       .bmap .bar { stroke-width: 1; }
-      .bmap .rname { font-family: var(--display); font-size: 18px; fill: var(--ink); }
-      .bmap .rspan { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .04em; }
+      .bmap .rname { font-family: var(--display); font-size: 18px; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
+      .bmap .rspan { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .04em; paint-order: stroke; stroke: var(--paper); stroke-width: 2.4px; stroke-linejoin: round; }
       .bmap .ev { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
       .bmap .ev b { font-weight: 600; fill: var(--ink); }
       .bmap .yr { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
@@ -33,29 +33,29 @@
     <text x="789" y="129" class="band-sub" text-anchor="middle">220—280</text>
 
     <!-- 汉 -->
-    <rect x="130" y="150" width="469" height="32" rx="4" class="bar" fill="#cbb68f" fill-opacity=".62" stroke="#8a6a44"/>
+    <rect x="130" y="150" width="469" height="32" rx="4" class="bar" fill="var(--map-han, #CBB68F)" fill-opacity=".62" stroke="var(--map-han-line, #8A6A44)"/>
     <text x="144" y="164" class="rname">汉</text>
     <text x="144" y="178" class="rspan">146—220 · 禅魏</text>
 
     <!-- 魏 -->
-    <rect x="599" y="196" width="292" height="32" rx="4" class="bar" fill="#a13a2c" fill-opacity=".55" stroke="#76271f"/>
+    <rect x="599" y="196" width="292" height="32" rx="4" class="bar" fill="var(--cinnabar, #B4453A)" fill-opacity=".55" stroke="var(--cinnabar-dark, #8E332B)"/>
     <text x="611" y="210" class="rname">魏</text>
     <text x="611" y="224" class="rspan">220—266 · 禅晋</text>
 
     <!-- 蜀 -->
-    <rect x="606" y="242" width="266" height="32" rx="4" class="bar" fill="#c07a3e" fill-opacity=".55" stroke="#8a5528"/>
+    <rect x="606" y="242" width="266" height="32" rx="4" class="bar" fill="var(--map-shu, #B4643C)" fill-opacity=".55" stroke="var(--map-shu-line, #8A4A28)"/>
     <text x="618" y="256" class="rname">蜀</text>
     <text x="618" y="270" class="rspan">221—263 · 亡于魏</text>
 
     <!-- 吴 -->
-    <rect x="612" y="288" width="368" height="32" rx="4" class="bar" fill="#4f7f74" fill-opacity=".55" stroke="#35594d"/>
-    <rect x="612" y="288" width="44" height="32" rx="4" fill="#4f7f74" fill-opacity=".24"/>
-    <line x1="656" y1="288" x2="656" y2="320" stroke="#35594d" stroke-width="1" stroke-dasharray="3 2"/>
+    <rect x="612" y="288" width="368" height="32" rx="4" class="bar" fill="var(--map-wu, #40607E)" fill-opacity=".55" stroke="var(--jade-strong, #33526B)"/>
+    <rect x="612" y="288" width="44" height="32" rx="4" fill="var(--map-wu, #40607E)" fill-opacity=".24"/>
+    <line x1="656" y1="288" x2="656" y2="320" stroke="var(--jade-strong, #33526B)" stroke-width="1" stroke-dasharray="3 2"/>
     <text x="624" y="302" class="rname">吴</text>
     <text x="624" y="316" class="rspan">221 吴王 · 222 改元 · 229 称帝 · 280 亡</text>
 
     <!-- 晋 -->
-    <rect x="891" y="334" width="89" height="32" rx="4" class="bar" fill="#a67c3d" fill-opacity=".55" stroke="#7a5a2c"/>
+    <rect x="891" y="334" width="89" height="32" rx="4" class="bar" fill="var(--map-jin, #A67C3D)" fill-opacity=".55" stroke="var(--map-han-line, #8A6A44)"/>
     <text x="936" y="348" class="rname" text-anchor="middle">晋</text>
     <text x="936" y="361" class="rspan" text-anchor="middle">266—280</text>
 

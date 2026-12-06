@@ -1,21 +1,21 @@
 <svg viewBox="0 0 1040 640" role="img" aria-label="街亭之战示意图：228 年马谡舍水上山，张郃断汲道">
   <defs>
     <marker id="jt-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="jt-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
     </marker>
     <marker id="jt-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7d7566"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink-faint, #6A706B)"/>
     </marker>
     <style>
       .bmap .route-red { marker-end: url(#jt-red); }
       .bmap .route-blue { marker-end: url(#jt-blue); }
-      .bmap .route-gray { fill: none; stroke: #7d7566; stroke-width: 2.2; stroke-dasharray: 7 5; marker-end: url(#jt-gray); }
+      .bmap .route-gray { fill: none; stroke: var(--ink-faint, #6A706B); stroke-width: 2.2; stroke-dasharray: 7 5; marker-end: url(#jt-gray); }
       .bmap .resp { fill: none; stroke: var(--cinnabar); stroke-width: 1.5; }
-      .bmap .mtnfill { fill: #8a7a5a; opacity: .12; }
-      .bmap .spring { fill: #5b8ba5; }
+      .bmap .mtnfill { fill: var(--fig-mtn, #7A7264); opacity: .12; }
+      .bmap .spring { fill: var(--fig-water, #42708C); }
       .bmap .sm2 { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
     </style>
   </defs>
@@ -37,9 +37,9 @@
 
     <!-- 水道 -->
     <path d="M320 300 C380 316 430 332 500 320 C600 304 700 292 790 285 C830 282 870 275 900 270" class="water"/>
-    <text x="560" y="306" class="b-sub" fill="#4a7a94">渭　水</text>
+    <text x="560" y="306" class="b-sub" fill="var(--fig-water, #42708C)">渭　水</text>
     <path d="M330 548 C420 542 500 526 580 506" class="water2"/>
-    <text x="400" y="562" class="b-sub" fill="#4a7a94">汉　水</text>
+    <text x="400" y="562" class="b-sub" fill="var(--fig-water, #42708C)">汉　水</text>
 
     <!-- 街亭山堡 -->
     <path d="M470 226 L490 202 L510 226 Z" class="mtn"/>
@@ -61,7 +61,7 @@
     <text x="586" y="464" class="b-sub txt-red">赵云 · 邓芝疑兵</text>
 
     <path d="M315 370 C350 420 400 480 428 518" class="route-gray"/>
-    <text x="300" y="404" class="b-sub" text-anchor="end" fill="#6f6759">退汉中</text>
+    <text x="300" y="404" class="b-sub" text-anchor="end" fill="var(--ink-faint, #6A706B)">退汉中</text>
 
     <!-- 魏军 -->
     <path d="M900 270 L790 285 L705 255 L520 245" class="route-blue"/>
@@ -93,7 +93,7 @@
     <circle cx="520" cy="150" r="10" class="resp"/>
     <circle cx="340" cy="285" r="10" class="resp"/>
     <circle cx="395" cy="308" r="10" class="resp"/>
-    <text x="560" y="176" class="sm2" fill="#76271f">南安、天水、安定三郡响应</text>
+    <text x="560" y="176" class="sm2" fill="var(--cinnabar-dark, #8E332B)">南安、天水、安定三郡响应</text>
 
     <!-- 图例 -->
     <g transform="translate(44,586)">

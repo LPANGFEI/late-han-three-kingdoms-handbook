@@ -12,7 +12,7 @@
       .boxtxt { font-family: var(--display); font-size: 16px; fill: var(--ink); }
       .boxsub { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
       .flow { font-family: var(--sans); font-size: 13px; fill: var(--ink-soft); }
-      .bx-dash2 { fill: rgba(53,89,77,0.05); stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 6 4; }
+      .bx-dash2 { fill: color-mix(in srgb, var(--jade, #40607E) 7%, transparent); stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 6 4; }
       .arw-s { fill: none; stroke: var(--line-strong); stroke-width: 1.3; color: var(--line-strong); marker-end: url(#zm-ar); }
       .arw-d { fill: none; stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 5 4; color: var(--jade); marker-end: url(#zm-ar); }
       .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }

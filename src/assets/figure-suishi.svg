@@ -11,11 +11,11 @@
     <text x="44" y="56" class="b-title">岁时年轮：汉家节令</text>
     <text x="44" y="80" class="b-sub">农历月份 · 国家仪节下沉民间 · 俱出《后汉书·礼仪志》</text>
     <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
-      <rect x="660" y="98" width="14" height="14" fill="#a13a2c" fill-opacity=".5"/>
+      <rect x="660" y="98" width="14" height="14" fill="var(--cinnabar, #B4453A)" fill-opacity=".5"/>
       <text x="680" y="109">朝会祠祭</text>
-      <rect x="780" y="98" width="14" height="14" fill="#4f7f74" fill-opacity=".55"/>
+      <rect x="780" y="98" width="14" height="14" fill="var(--jade, #40607E)" fill-opacity=".55"/>
       <text x="800" y="109">祓禊逐疫</text>
-      <rect x="900" y="98" width="14" height="14" fill="#b58a4c" fill-opacity=".6"/>
+      <rect x="900" y="98" width="14" height="14" fill="var(--gold, #A87A45)" fill-opacity=".6"/>
       <text x="920" y="109">农政养老</text>
     </g>
 
@@ -25,76 +25,76 @@
     </g>
 
     <g>
-      <circle cx="120" cy="360" r="7" fill="#a13a2c" fill-opacity=".7"/>
-      <rect x="60" y="150" width="150" height="120" rx="6" fill="#a13a2c" fill-opacity=".1" stroke="#a13a2c" stroke-opacity=".4"/>
+      <circle cx="120" cy="360" r="7" fill="var(--cinnabar, #B4453A)" fill-opacity=".7"/>
+      <rect x="60" y="150" width="150" height="120" rx="6" fill="var(--cinnabar, #B4453A)" fill-opacity=".1" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
       <text x="72" y="174" class="ss-fest">正旦 · 立春</text>
       <text x="72" y="196" class="ss-sub">正旦大朝会</text>
       <text x="72" y="214" class="ss-sub">立春百官衣青</text>
       <text x="72" y="232" class="ss-sub">青幡土牛耕人</text>
       <text x="72" y="250" class="ss-sub">下宽大书须麦秋</text>
-      <line x1="120" y1="270" x2="120" y2="353" stroke="#a13a2c" stroke-opacity=".4"/>
+      <line x1="120" y1="270" x2="120" y2="353" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="230" cy="360" r="7" fill="#4f7f74" fill-opacity=".7"/>
-      <rect x="180" y="430" width="150" height="100" rx="6" fill="#4f7f74" fill-opacity=".1" stroke="#4f7f74" stroke-opacity=".4"/>
+      <circle cx="230" cy="360" r="7" fill="var(--jade, #40607E)" fill-opacity=".7"/>
+      <rect x="180" y="430" width="150" height="100" rx="6" fill="var(--jade, #40607E)" fill-opacity=".1" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
       <text x="192" y="454" class="ss-fest">上巳</text>
       <text x="192" y="476" class="ss-sub">临水祓禊去不祥</text>
       <text x="192" y="494" class="ss-sub">「洗濯祓除、</text>
       <text x="192" y="512" class="ss-sub">去宿垢」</text>
-      <line x1="230" y1="367" x2="230" y2="430" stroke="#4f7f74" stroke-opacity=".4"/>
+      <line x1="230" y1="367" x2="230" y2="430" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="340" cy="360" r="7" fill="#4f7f74" fill-opacity=".7"/>
-      <rect x="290" y="150" width="150" height="100" rx="6" fill="#4f7f74" fill-opacity=".1" stroke="#4f7f74" stroke-opacity=".4"/>
+      <circle cx="340" cy="360" r="7" fill="var(--jade, #40607E)" fill-opacity=".7"/>
+      <rect x="290" y="150" width="150" height="100" rx="6" fill="var(--jade, #40607E)" fill-opacity=".1" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
       <text x="302" y="174" class="ss-fest">五月五日</text>
       <text x="302" y="196" class="ss-sub">朱索五色印饰门户</text>
       <text x="302" y="214" class="ss-sub">「以难止恶气」</text>
       <text x="302" y="232" class="ss-sub">端午前身</text>
-      <line x1="340" y1="250" x2="340" y2="353" stroke="#4f7f74" stroke-opacity=".4"/>
+      <line x1="340" y1="250" x2="340" y2="353" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="450" cy="360" r="7" fill="#a13a2c" fill-opacity=".7"/>
-      <rect x="400" y="430" width="150" height="86" rx="6" fill="#a13a2c" fill-opacity=".1" stroke="#a13a2c" stroke-opacity=".4"/>
+      <circle cx="450" cy="360" r="7" fill="var(--cinnabar, #B4453A)" fill-opacity=".7"/>
+      <rect x="400" y="430" width="150" height="86" rx="6" fill="var(--cinnabar, #B4453A)" fill-opacity=".1" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
       <text x="412" y="454" class="ss-fest">伏日</text>
       <text x="412" y="476" class="ss-sub">赐肉</text>
       <text x="412" y="494" class="ss-sub">夏至禁举大火</text>
-      <line x1="450" y1="367" x2="450" y2="430" stroke="#a13a2c" stroke-opacity=".4"/>
+      <line x1="450" y1="367" x2="450" y2="430" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="560" cy="360" r="7" fill="#a13a2c" fill-opacity=".7"/>
-      <rect x="510" y="150" width="150" height="100" rx="6" fill="#a13a2c" fill-opacity=".1" stroke="#a13a2c" stroke-opacity=".4"/>
+      <circle cx="560" cy="360" r="7" fill="var(--cinnabar, #B4453A)" fill-opacity=".7"/>
+      <rect x="510" y="150" width="150" height="100" rx="6" fill="var(--cinnabar, #B4453A)" fill-opacity=".1" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
       <text x="522" y="174" class="ss-fest">立秋貙刘</text>
       <text x="522" y="196" class="ss-sub">天子躬执弩射牲</text>
       <text x="522" y="214" class="ss-sub">荐陵庙</text>
       <text x="522" y="232" class="ss-sub">武官肄六十四阵</text>
-      <line x1="560" y1="250" x2="560" y2="353" stroke="#a13a2c" stroke-opacity=".4"/>
+      <line x1="560" y1="250" x2="560" y2="353" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="670" cy="360" r="7" fill="#b58a4c" fill-opacity=".8"/>
-      <rect x="620" y="430" width="150" height="100" rx="6" fill="#b58a4c" fill-opacity=".12" stroke="#b58a4c" stroke-opacity=".5"/>
+      <circle cx="670" cy="360" r="7" fill="var(--gold, #A87A45)" fill-opacity=".8"/>
+      <rect x="620" y="430" width="150" height="100" rx="6" fill="var(--gold, #A87A45)" fill-opacity=".12" stroke="var(--gold, #A87A45)" stroke-opacity=".5"/>
       <text x="632" y="454" class="ss-fest">仲秋案户</text>
       <text x="632" y="476" class="ss-sub">案户比民</text>
       <text x="632" y="494" class="ss-sub">七十授王杖鸠杖</text>
       <text x="632" y="512" class="ss-sub">餔糜粥 · 祀老人星</text>
-      <line x1="670" y1="367" x2="670" y2="430" stroke="#b58a4c" stroke-opacity=".5"/>
+      <line x1="670" y1="367" x2="670" y2="430" stroke="var(--gold, #A87A45)" stroke-opacity=".5"/>
     </g>
     <g>
-      <circle cx="780" cy="360" r="7" fill="#a13a2c" fill-opacity=".7"/>
-      <rect x="730" y="150" width="150" height="86" rx="6" fill="#a13a2c" fill-opacity=".1" stroke="#a13a2c" stroke-opacity=".4"/>
+      <circle cx="780" cy="360" r="7" fill="var(--cinnabar, #B4453A)" fill-opacity=".7"/>
+      <rect x="730" y="150" width="150" height="86" rx="6" fill="var(--cinnabar, #B4453A)" fill-opacity=".1" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
       <text x="742" y="174" class="ss-fest">冬至</text>
       <text x="742" y="196" class="ss-sub">君子安身静体</text>
       <text x="742" y="214" class="ss-sub">百官绝事不听政</text>
-      <line x1="780" y1="236" x2="780" y2="353" stroke="#a13a2c" stroke-opacity=".4"/>
+      <line x1="780" y1="236" x2="780" y2="353" stroke="var(--cinnabar, #B4453A)" stroke-opacity=".4"/>
     </g>
     <g>
-      <circle cx="890" cy="360" r="7" fill="#4f7f74" fill-opacity=".7"/>
-      <rect x="830" y="430" width="150" height="118" rx="6" fill="#4f7f74" fill-opacity=".1" stroke="#4f7f74" stroke-opacity=".4"/>
+      <circle cx="890" cy="360" r="7" fill="var(--jade, #40607E)" fill-opacity=".7"/>
+      <rect x="830" y="430" width="150" height="118" rx="6" fill="var(--jade, #40607E)" fill-opacity=".1" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
       <text x="842" y="454" class="ss-fest">腊 · 先腊大傩</text>
       <text x="842" y="476" class="ss-sub">腊日祭先祖百神</text>
       <text x="842" y="494" class="ss-sub">先腊一日大傩</text>
       <text x="842" y="512" class="ss-sub">侲子百二十人</text>
       <text x="842" y="530" class="ss-sub">方相氏送疫出端门</text>
-      <line x1="890" y1="367" x2="890" y2="430" stroke="#4f7f74" stroke-opacity=".4"/>
+      <line x1="890" y1="367" x2="890" y2="430" stroke="var(--jade, #40607E)" stroke-opacity=".4"/>
     </g>
     <text x="44" y="640" class="ss-sub">出处：《后汉书·礼仪志上/中》。太原寒食旧俗（介子推）不在国家祀典，见 7.8 节日与傩仪卡。月份为农历，节令日期以志文为准。</text>
   </g>

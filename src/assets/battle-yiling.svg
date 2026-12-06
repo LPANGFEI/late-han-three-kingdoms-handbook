@@ -1,16 +1,16 @@
 <svg viewBox="0 0 1040 620" role="img" aria-label="夷陵之战示意图：刘备连营东进，陆逊火攻猇亭">
   <defs>
     <marker id="yl-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="yl-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
     </marker>
     <marker id="yl-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade-strong, #33526B)"/>
     </marker>
     <marker id="yl-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#b58a4c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--gold, #A87A45)"/>
     </marker>
   </defs>
 
@@ -21,7 +21,7 @@
 
     <!-- 山川 -->
     <path d="M90 360 C210 342 300 378 400 360 C500 342 600 380 700 360 C800 344 880 368 970 350" class="water"/>
-    <text x="98" y="346" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">长　江</text>
+    <text x="98" y="346" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">长　江</text>
     <path d="M230 150 L270 120 L310 155 L350 125 L390 160" class="mtn"/>
     <path d="M430 140 L470 105 L510 145 L550 110 L590 150" class="mtn" opacity=".55"/>
     <path d="M650 120 L690 90 L730 125 L770 95" class="mtn" opacity=".45"/>

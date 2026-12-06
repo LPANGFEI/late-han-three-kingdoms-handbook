@@ -10,10 +10,10 @@
       .bz-tick { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
       .bz-stem { stroke: var(--line-strong); stroke-width: 1.1; }
       .bz-chain { fill: none; stroke: var(--jade); stroke-width: 1.3; stroke-dasharray: 5 4; color: var(--jade); marker-end: url(#bz-ar); }
-      .bz-han { fill: rgba(203,182,143,0.28); stroke: #8a6a44; stroke-width: 1.2; }
-      .bz-wu { fill: rgba(79,127,116,0.14); stroke: var(--jade); stroke-width: 1.2; }
-      .bz-shu { fill: rgba(192,122,62,0.16); stroke: #8a5528; stroke-width: 1.2; }
-      .bz-wei { fill: rgba(161,58,44,0.10); stroke: var(--cinnabar); stroke-width: 1.2; }
+      .bz-han { fill: color-mix(in srgb, var(--map-han, #CBB68F) 30%, transparent); stroke: var(--map-han-line, #8A6A44); stroke-width: 1.2; }
+      .bz-wu { fill: color-mix(in srgb, var(--jade, #40607E) 16%, transparent); stroke: var(--jade); stroke-width: 1.2; }
+      .bz-shu { fill: color-mix(in srgb, var(--map-shu, #B4643C) 18%, transparent); stroke: var(--map-shu-line, #8A4A28); stroke-width: 1.2; }
+      .bz-wei { fill: color-mix(in srgb, var(--cinnabar, #B4453A) 12%, transparent); stroke: var(--cinnabar); stroke-width: 1.2; }
       .bz-neutral { fill: var(--paper); stroke: var(--line-strong); stroke-width: 1.2; }
     </style>
   </defs>
@@ -27,13 +27,13 @@
     <rect x="44" y="100" width="252" height="32" rx="6" class="bz-neutral"/>
     <text x="58" y="121" class="bz-t">基准：东汉中五铢钱 ＝ 1</text>
     <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
-      <rect x="640" y="106" width="14" height="14" fill="#cbb68f" fill-opacity=".6" stroke="#8a6a44"/>
+      <rect x="640" y="106" width="14" height="14" fill="var(--map-han, #CBB68F)" fill-opacity=".6" stroke="var(--map-han-line, #8A6A44)"/>
       <text x="660" y="117">汉廷</text>
-      <rect x="712" y="106" width="14" height="14" fill="#a13a2c" fill-opacity=".45" stroke="#76271f"/>
+      <rect x="712" y="106" width="14" height="14" fill="var(--cinnabar, #B4453A)" fill-opacity=".45" stroke="var(--cinnabar-dark, #8E332B)"/>
       <text x="732" y="117">魏</text>
-      <rect x="768" y="106" width="14" height="14" fill="#c07a3e" fill-opacity=".5" stroke="#8a5528"/>
+      <rect x="768" y="106" width="14" height="14" fill="var(--map-shu, #B4643C)" fill-opacity=".5" stroke="var(--map-shu-line, #8A4A28)"/>
       <text x="788" y="117">蜀</text>
-      <rect x="824" y="106" width="14" height="14" fill="#4f7f74" fill-opacity=".45" stroke="#35594d"/>
+      <rect x="824" y="106" width="14" height="14" fill="var(--jade, #40607E)" fill-opacity=".45" stroke="var(--jade-strong, #33526B)"/>
       <text x="844" y="117">吴</text>
       <line x1="884" y1="113" x2="918" y2="113" class="bz-chain"/>
       <text x="926" y="117">年份未明</text>
@@ -121,7 +121,7 @@
     <line x1="344" y1="340" x2="344" y2="380" class="bz-stem"/>
     <rect x="270" y="380" width="160" height="84" rx="7" class="bz-shu"/>
     <text x="284" y="404" class="bz-t">214 · 蜀直百五铢</text>
-    <text x="284" y="432" class="bz-v" fill="#8a5528">×100</text>
+    <text x="284" y="432" class="bz-v" fill="var(--map-shu-line, #8A4A28)">×100</text>
     <text x="284" y="454" class="bz-s">刘巴议 · 数月府库充实</text>
 
     <!-- 轴下卡：227 复五铢 -->

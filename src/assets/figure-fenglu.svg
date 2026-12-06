@@ -16,11 +16,11 @@
 
     <!-- 图例 -->
     <g font-family="var(--sans)" font-size="11.5" fill="var(--ink-soft)">
-      <rect x="560" y="98" width="14" height="14" fill="#a13a2c" fill-opacity=".6"/>
+      <rect x="560" y="98" width="14" height="14" fill="var(--cinnabar, #B4453A)" fill-opacity=".6"/>
       <text x="580" y="109">公卿（万石·中二千石）</text>
-      <rect x="742" y="98" width="14" height="14" fill="#b58a4c" fill-opacity=".6"/>
+      <rect x="742" y="98" width="14" height="14" fill="var(--gold, #A87A45)" fill-opacity=".6"/>
       <text x="762" y="109">守相令（二千石·千石）</text>
-      <rect x="922" y="98" width="14" height="14" fill="#4f7f74" fill-opacity=".55"/>
+      <rect x="922" y="98" width="14" height="14" fill="var(--jade, #40607E)" fill-opacity=".55"/>
       <text x="942" y="109">六百石以下</text>
     </g>
 
@@ -37,64 +37,64 @@
 
     <!-- 十五级 -->
     <text x="44" y="135" class="fl-rank">万石</text>
-    <rect x="170" y="118" width="700" height="24" rx="3" fill="#a13a2c" fill-opacity=".7"/>
+    <rect x="170" y="118" width="700" height="24" rx="3" fill="var(--cinnabar, #B4453A)" fill-opacity=".7"/>
     <text x="878" y="135" class="fl-val">350</text>
 
     <text x="44" y="170" class="fl-rank">中二千石</text>
-    <rect x="170" y="153" width="360" height="24" rx="3" fill="#a13a2c" fill-opacity=".5"/>
+    <rect x="170" y="153" width="360" height="24" rx="3" fill="var(--cinnabar, #B4453A)" fill-opacity=".5"/>
     <text x="538" y="170" class="fl-val">180</text>
 
     <text x="44" y="205" class="fl-rank">二千石</text>
-    <rect x="170" y="188" width="240" height="24" rx="3" fill="#b58a4c" fill-opacity=".65"/>
+    <rect x="170" y="188" width="240" height="24" rx="3" fill="var(--gold, #A87A45)" fill-opacity=".65"/>
     <text x="418" y="205" class="fl-val">120</text>
 
     <text x="44" y="240" class="fl-rank">比二千石</text>
-    <rect x="170" y="223" width="200" height="24" rx="3" fill="#b58a4c" fill-opacity=".55"/>
+    <rect x="170" y="223" width="200" height="24" rx="3" fill="var(--gold, #A87A45)" fill-opacity=".55"/>
     <text x="378" y="240" class="fl-val">100</text>
 
     <text x="44" y="275" class="fl-rank">千石</text>
-    <rect x="170" y="258" width="180" height="24" rx="3" fill="#b58a4c" fill-opacity=".45"/>
+    <rect x="170" y="258" width="180" height="24" rx="3" fill="var(--gold, #A87A45)" fill-opacity=".45"/>
     <text x="358" y="275" class="fl-val">90</text>
     <text x="384" y="275" class="fl-alt">一说 80，存异说</text>
 
     <text x="44" y="310" class="fl-rank">比千石</text>
-    <rect x="170" y="293" width="160" height="24" rx="3" fill="#b58a4c" fill-opacity=".38"/>
+    <rect x="170" y="293" width="160" height="24" rx="3" fill="var(--gold, #A87A45)" fill-opacity=".38"/>
     <text x="338" y="310" class="fl-val">80</text>
 
     <text x="44" y="345" class="fl-rank">六百石</text>
-    <rect x="170" y="328" width="140" height="24" rx="3" fill="#4f7f74" fill-opacity=".6"/>
+    <rect x="170" y="328" width="140" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".6"/>
     <text x="318" y="345" class="fl-val">70</text>
 
     <text x="44" y="380" class="fl-rank">比六百石</text>
-    <rect x="170" y="363" width="120" height="24" rx="3" fill="#4f7f74" fill-opacity=".5"/>
+    <rect x="170" y="363" width="120" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".5"/>
     <text x="298" y="380" class="fl-val">60</text>
 
     <text x="44" y="415" class="fl-rank">四百石</text>
-    <rect x="170" y="398" width="100" height="24" rx="3" fill="#4f7f74" fill-opacity=".42"/>
+    <rect x="170" y="398" width="100" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".42"/>
     <text x="278" y="415" class="fl-val">50</text>
 
     <text x="44" y="450" class="fl-rank">比四百石</text>
-    <rect x="170" y="433" width="90" height="24" rx="3" fill="#4f7f74" fill-opacity=".36"/>
+    <rect x="170" y="433" width="90" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".36"/>
     <text x="268" y="450" class="fl-val">45</text>
 
     <text x="44" y="485" class="fl-rank">三百石</text>
-    <rect x="170" y="468" width="80" height="24" rx="3" fill="#4f7f74" fill-opacity=".3"/>
+    <rect x="170" y="468" width="80" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".3"/>
     <text x="258" y="485" class="fl-val">40</text>
 
     <text x="44" y="520" class="fl-rank">比三百石</text>
-    <rect x="170" y="503" width="74" height="24" rx="3" fill="#4f7f74" fill-opacity=".26"/>
+    <rect x="170" y="503" width="74" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".26"/>
     <text x="252" y="520" class="fl-val">37</text>
 
     <text x="44" y="555" class="fl-rank">二百石</text>
-    <rect x="170" y="538" width="60" height="24" rx="3" fill="#4f7f74" fill-opacity=".22"/>
+    <rect x="170" y="538" width="60" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".22"/>
     <text x="238" y="555" class="fl-val">30</text>
 
     <text x="44" y="590" class="fl-rank">比二百石</text>
-    <rect x="170" y="573" width="54" height="24" rx="3" fill="#4f7f74" fill-opacity=".18"/>
+    <rect x="170" y="573" width="54" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".18"/>
     <text x="232" y="590" class="fl-val">27</text>
 
     <text x="44" y="625" class="fl-rank">百石</text>
-    <rect x="170" y="608" width="32" height="24" rx="3" fill="#4f7f74" fill-opacity=".15"/>
+    <rect x="170" y="608" width="32" height="24" rx="3" fill="var(--jade, #40607E)" fill-opacity=".15"/>
     <text x="210" y="625" class="fl-val">16</text>
 
     <!-- 轴 -->

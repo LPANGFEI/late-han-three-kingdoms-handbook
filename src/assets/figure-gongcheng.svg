@@ -1,31 +1,31 @@
 <svg viewBox="0 0 1040 700" role="img" aria-label="攻城六法示意：云梯、冲车、楼橹土山、地道、发石车、水攻，各附做法与破法">
   <defs>
     <marker id="gc-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="gc-jd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade-strong, #33526B)"/>
     </marker>
     <style>
-      .bmap .framex { fill: rgba(181,138,76,0.05); stroke: var(--line-strong); stroke-width: 1.4; }
-      .bmap .card { fill: rgba(181,138,76,0.04); stroke: var(--line-strong); stroke-width: 1; }
+      .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
+      .bmap .card { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1; }
       .bmap .ct { font-family: var(--display); font-size: 16px; fill: var(--ink); letter-spacing: .05em; }
       .bmap .ctag { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .08em; }
       .bmap .line { fill: none; stroke: var(--ink-soft); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
       .bmap .thin { stroke-width: 1; opacity: .55; }
-      .bmap .atk { fill: none; stroke: #a13a2c; stroke-width: 1.6; marker-end: url(#gc-ar); }
-      .bmap .atkd { fill: none; stroke: #a13a2c; stroke-width: 1.3; stroke-dasharray: 4 3; }
-      .bmap .def { fill: none; stroke: #35594d; stroke-width: 1.5; stroke-dasharray: 5 3; marker-end: url(#gc-jd); }
+      .bmap .atk { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 1.6; marker-end: url(#gc-ar); }
+      .bmap .atkd { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 1.3; stroke-dasharray: 4 3; }
+      .bmap .def { fill: none; stroke: var(--jade-strong, #33526B); stroke-width: 1.5; stroke-dasharray: 5 3; marker-end: url(#gc-jd); }
       .bmap .stone { fill: var(--ink-soft); }
-      .bmap .fire { fill: #a13a2c; opacity: .8; }
-      .bmap .water { fill: #5b8ba5; opacity: .16; }
-      .bmap .wline { fill: none; stroke: #5b8ba5; stroke-width: 1.4; opacity: .7; }
-      .bmap .wall { fill: #d3ab96; fill-opacity: .5; stroke: #8a5f4c; stroke-width: 1.2; }
+      .bmap .fire { fill: var(--cinnabar, #B4453A); opacity: .8; }
+      .bmap .water { fill: var(--fig-water, #42708C); opacity: .16; }
+      .bmap .wline { fill: none; stroke: var(--fig-water, #42708C); stroke-width: 1.4; opacity: .7; }
+      .bmap .wall { fill: var(--m4, #D3AB96); fill-opacity: .5; stroke: var(--m4-line, #8A5F4C); stroke-width: 1.2; }
       .bmap .ground { stroke: var(--line-strong); stroke-width: 1; }
       .bmap .txt { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
       .bmap .lab { font-weight: 600; }
-      .bmap .lab.a { fill: #76271f; }
-      .bmap .lab.d { fill: #35594d; }
+      .bmap .lab.a { fill: var(--cinnabar-dark, #8E332B); }
+      .bmap .lab.d { fill: var(--jade-strong, #33526B); }
       .bmap .note { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); }
     </style>
   </defs>
@@ -63,7 +63,7 @@
       <text x="16" y="46" class="ctag">车顶蒙皮防矢，撞门破洞</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
-      <rect x="230" y="72" width="20" height="24" fill="rgba(57,48,35,.22)" stroke="#8a5f4c" stroke-width="1"/>
+      <rect x="230" y="72" width="20" height="24" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--m4-line, #8A5F4C)" stroke-width="1"/>
       <path d="M110 74 h64 v20 h-64 z" class="line"/>
       <path d="M104 74 L142 54 L180 74" class="line"/>
       <circle cx="126" cy="92" r="7" class="line"/>
@@ -83,7 +83,7 @@
       <text x="16" y="46" class="ctag">筑土山、起高橹，居高射城头</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
-      <path d="M18 96 L84 64 L150 96 Z" fill="rgba(181,138,76,.18)" stroke="#8a6a44" stroke-width="1"/>
+      <path d="M18 96 L84 64 L150 96 Z" fill="var(--gold-wash-strong, rgba(168,122,69,.16))" stroke="var(--map-han-line, #8A6A44)" stroke-width="1"/>
       <rect x="62" y="50" width="46" height="28" class="line"/>
       <line x1="72" y1="78" x2="70" y2="84" class="line thin"/>
       <line x1="98" y1="78" x2="100" y2="84" class="line thin"/>
@@ -122,7 +122,7 @@
       <line x1="82" y1="80" x2="110" y2="80" class="line thin"/>
       <line x1="96" y1="58" x2="150" y2="48" class="line"/>
       <line x1="96" y1="58" x2="66" y2="52" class="line"/>
-      <rect x="54" y="54" width="18" height="14" fill="rgba(57,48,35,.25)" stroke="var(--ink-soft)" stroke-width="1"/>
+      <rect x="54" y="54" width="18" height="14" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
       <line x1="150" y1="48" x2="160" y2="58" class="line thin"/>
       <circle cx="162" cy="60" r="5" class="stone"/>
       <path d="M166 56 C190 34 212 36 226 44" class="atkd"/>
@@ -141,7 +141,7 @@
       <path d="M10 92 h240 v14 h-240 z" class="water"/>
       <path d="M18 96 q14 -6 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" class="wline"/>
       <path d="M18 104 q14 -6 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" class="wline"/>
-      <rect x="60" y="64" width="8" height="32" fill="rgba(57,48,35,.22)" stroke="var(--ink-soft)" stroke-width="1"/>
+      <rect x="60" y="64" width="8" height="32" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
       <path d="M64 64 C100 58 150 60 210 64" class="wline"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>筑堤引水，灌城与营</text>
       <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节风向</text>

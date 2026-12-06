@@ -1,19 +1,19 @@
 <svg viewBox="0 0 1040 470" role="img" aria-label="146—189 年外戚与宦官轮替掌权示意图">
   <defs>
     <marker id="wq-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7d7566"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink-faint, #6A706B)"/>
     </marker>
     <style>
-      .band-wq { fill: rgba(161,58,44,0.13); stroke: var(--cinnabar); stroke-width: 1.3; }
-      .band-hg { fill: rgba(79,111,143,0.15); stroke: #4f6f8f; stroke-width: 1.3; }
-      .band-xn { fill: rgba(161,58,44,0.32); stroke: var(--cinnabar); stroke-width: 1.3; }
+      .band-wq { fill: color-mix(in srgb, var(--cinnabar, #B4453A) 14%, transparent); stroke: var(--cinnabar); stroke-width: 1.3; }
+      .band-hg { fill: color-mix(in srgb, var(--fig-blue, #3F5F7D) 16%, transparent); stroke: var(--fig-blue, #3F5F7D); stroke-width: 1.3; }
+      .band-xn { fill: color-mix(in srgb, var(--cinnabar, #B4453A) 32%, transparent); stroke: var(--cinnabar); stroke-width: 1.3; }
       .rowtag { font-family: var(--sans); font-size: 13px; fill: var(--ink-faint); letter-spacing: 0.12em; }
       .t1 { font-family: var(--display); font-size: 17px; fill: var(--ink); letter-spacing: 0.04em; }
       .t2 { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
       .span-year { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); letter-spacing: 0.06em; }
       .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
       .bmap .src { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
-      .handover { fill: none; stroke: #7d7566; stroke-width: 1.5; marker-end: url(#wq-ar); }
+      .handover { fill: none; stroke: var(--ink-faint, #6A706B); stroke-width: 1.5; marker-end: url(#wq-ar); }
     </style>
   </defs>
 

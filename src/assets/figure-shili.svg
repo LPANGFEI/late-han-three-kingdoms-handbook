@@ -1,11 +1,11 @@
 <svg viewBox="0 0 1040 790" role="img" aria-label="184、200、208、219、263、280 六个年份的势力形势小图组">
   <defs>
     <pattern id="hjx" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="6" stroke="#a13a2c" stroke-width="1.6" opacity=".55"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="var(--cinnabar, #B4453A)" stroke-width="1.6" opacity=".55"/>
     </pattern>
     <style>
-      .bmap .fillc { fill-opacity: .55; stroke: rgba(57,48,35,.35); stroke-width: .8; }
-      .bmap .hjz { fill: url(#hjx); stroke: #a13a2c; stroke-width: .9; }
+      .bmap .fillc { fill-opacity: .55; stroke: var(--line-strong, rgba(31,34,32,.20)); stroke-width: .8; }
+      .bmap .hjz { fill: url(#hjx); stroke: var(--cinnabar, #B4453A); stroke-width: .9; }
       .bmap .plab { font-family: var(--sans); font-size: 11px; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 1.7; stroke-linejoin: round; }
       .bmap .ptitle { font-family: var(--display); font-size: 15px; fill: var(--ink); letter-spacing: .04em; }
       .bmap .psub { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-faint); }
@@ -22,20 +22,20 @@
     <text x="0" y="0" class="ptitle">184 · 黄巾起</text>
     <text x="0" y="16" class="psub">八州响应，州郡募兵</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#d8cbb0"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#d8cbb0"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#d8cbb0"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d8cbb0"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="hjz" fill="#a13a2c"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#d8cbb0"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--map-han, #CBB68F)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--map-han, #CBB68F)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--map-han, #CBB68F)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--map-han, #CBB68F)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="hjz" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-han, #CBB68F)"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -55,21 +55,21 @@
     <text x="0" y="0" class="ptitle">200 · 官渡之后</text>
     <text x="0" y="16" class="psub">曹操守兖豫，袁绍据河北四州</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#8f6b4a"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#6b7f9e"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#6b7f9e"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#6b7f9e"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#6b7f9e"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d9a95c"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#8a9a6b"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#9c8b74"/>
-      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--map-mateng, #8F6B4A)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--map-yuanshao, #6B7F9E)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="var(--map-yuanshao, #6B7F9E)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="var(--map-yuanshao, #6B7F9E)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="var(--map-yuanshao, #6B7F9E)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--map-liuzhang, #D9A95C)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="var(--map-liubiao, #8A9A6B)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-shixie, #9C8B74)"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -89,22 +89,22 @@
     <text x="0" y="0" class="ptitle">208 · 赤壁之前</text>
     <text x="0" y="16" class="psub">曹操新得荆州，孙刘联手</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#8f6b4a"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#d9a95c"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#9c8b74"/>
-      <rect x="140.2" y="148.5" width="18.8" height="31.5" fill="#c07a3e" fill-opacity=".55"/>
-      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--map-mateng, #8F6B4A)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--map-liuzhang, #D9A95C)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-shixie, #9C8B74)"/>
+      <rect x="140.2" y="148.5" width="18.8" height="31.5" fill="var(--map-shu, #B4643C)" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -124,23 +124,23 @@
     <text x="0" y="0" class="ptitle">219 · 关羽北伐</text>
     <text x="0" y="16" class="psub">刘备跨有荆益，孙权全据江东</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#c07a3e"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#c07a3e"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="129.0" y="148.5" width="30.0" height="31.5" fill="#4f7f74" fill-opacity=".55"/>
-      <rect x="84" y="148.5" width="75" height="7.9" fill="#a13a2c" fill-opacity=".55"/>
-      <rect x="165" y="126.0" width="69" height="11.2" fill="#a13a2c" fill-opacity=".55"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--map-shu, #B4643C)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="var(--map-shu, #B4643C)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="129.0" y="148.5" width="30.0" height="31.5" fill="var(--map-wu, #40607E)" fill-opacity=".55"/>
+      <rect x="84" y="148.5" width="75" height="7.9" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="11.2" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -160,23 +160,23 @@
     <text x="0" y="0" class="ptitle">263 · 蜀亡</text>
     <text x="0" y="16" class="psub">邓艾入成都，益州入魏</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#a13a2c"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="84" y="148.5" width="75" height="17.3" fill="#a13a2c" fill-opacity=".55"/>
-      <rect x="165" y="126.0" width="69" height="14.4" fill="#a13a2c" fill-opacity=".55"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" fill="none" stroke="#c07a3e" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--cinnabar, #B4453A)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="84" y="148.5" width="75" height="17.3" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
+      <rect x="165" y="126.0" width="69" height="14.4" fill="var(--cinnabar, #B4453A)" fill-opacity=".55"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" fill="none" stroke="var(--map-shu, #B4643C)" stroke-width="1.4" stroke-dasharray="4 3"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -196,25 +196,25 @@
     <text x="0" y="0" class="ptitle">280 · 吴亡</text>
     <text x="0" y="16" class="psub">王濬下建业，三家归晋</text>
     <g transform="translate(0,24)">
-      <rect x="0" y="0" width="300" height="216" rx="5" fill="rgba(181,138,76,0.04)" stroke="var(--line-strong)" stroke-width=".9"/>
-      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="#a67c3d"/>
-      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="#4f7f74"/>
-      <rect x="84" y="165.8" width="75" height="14.2" fill="#4f7f74" fill-opacity=".55"/>
-      <rect x="165" y="143.1" width="69" height="27.9" fill="#4f7f74" fill-opacity=".55"/>
-      <rect x="162" y="177" width="69" height="21" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.4" stroke-dasharray="4 3"/>
-      <rect x="84" y="165.8" width="75" height="14.2" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.2" stroke-dasharray="4 3"/>
-      <rect x="165" y="143.1" width="69" height="27.9" rx="2.5" fill="none" stroke="#4f7f74" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <rect x="0" y="0" width="300" height="216" rx="5" fill="var(--fig-wash, rgba(31,34,32,.025))" stroke="var(--line-strong)" stroke-width=".9"/>
+      <rect x="12" y="30" width="54" height="54" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="73.5" y="18" width="48" height="45" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="129" y="9" width="78" height="36" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="129" y="51" width="51" height="42" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="187.5" y="48" width="45" height="36" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="79.5" y="67.5" width="45" height="49.5" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="132" y="94.5" width="48" height="27" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="183" y="87" width="48" height="36" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="96" y="115.5" width="51" height="33" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="12" y="90" width="63" height="72" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="84" y="148.5" width="75" height="31.5" rx="2.5" class="fillc" fill="var(--map-jin, #A67C3D)"/>
+      <rect x="165" y="126" width="69" height="45" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" class="fillc" fill="var(--map-wu, #40607E)"/>
+      <rect x="84" y="165.8" width="75" height="14.2" fill="var(--map-wu, #40607E)" fill-opacity=".55"/>
+      <rect x="165" y="143.1" width="69" height="27.9" fill="var(--map-wu, #40607E)" fill-opacity=".55"/>
+      <rect x="162" y="177" width="69" height="21" rx="2.5" fill="none" stroke="var(--map-wu, #40607E)" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="84" y="165.8" width="75" height="14.2" rx="2.5" fill="none" stroke="var(--map-wu, #40607E)" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <rect x="165" y="143.1" width="69" height="27.9" rx="2.5" fill="none" stroke="var(--map-wu, #40607E)" stroke-width="1.2" stroke-dasharray="4 3"/>
       <text x="39.0" y="60.5" class="plab" text-anchor="middle" style="font-size:11px">凉</text>
       <text x="97.5" y="44.0" class="plab" text-anchor="middle" style="font-size:11px">并</text>
       <text x="168.0" y="30.5" class="plab" text-anchor="middle" style="font-size:11px">幽</text>
@@ -232,27 +232,27 @@
   </g>
   <g transform="translate(30,620)">
     <text x="0" y="0" class="lg" style="fill:var(--cinnabar);letter-spacing:.18em;font-size:11px">图例</text>
-    <rect x="0" y="10" width="18" height="12" rx="2" fill="#d8cbb0" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="0" y="10" width="18" height="12" rx="2" fill="var(--map-han, #CBB68F)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="26" y="20" class="lg">汉（184）</text>
-    <rect x="196" y="10" width="18" height="12" rx="2" fill="#a13a2c" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="196" y="10" width="18" height="12" rx="2" fill="var(--cinnabar, #B4453A)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="222" y="20" class="lg">曹操／魏</text>
-    <rect x="392" y="10" width="18" height="12" rx="2" fill="#6b7f9e" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="392" y="10" width="18" height="12" rx="2" fill="var(--map-yuanshao, #6B7F9E)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="418" y="20" class="lg">袁绍</text>
-    <rect x="588" y="10" width="18" height="12" rx="2" fill="#8a9a6b" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="588" y="10" width="18" height="12" rx="2" fill="var(--map-liubiao, #8A9A6B)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="614" y="20" class="lg">刘表</text>
-    <rect x="784" y="10" width="18" height="12" rx="2" fill="#d9a95c" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="784" y="10" width="18" height="12" rx="2" fill="var(--map-liuzhang, #D9A95C)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="810" y="20" class="lg">刘璋</text>
-    <rect x="0" y="36" width="18" height="12" rx="2" fill="#8f6b4a" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="0" y="36" width="18" height="12" rx="2" fill="var(--map-mateng, #8F6B4A)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="26" y="46" class="lg">马腾·韩遂</text>
-    <rect x="196" y="36" width="18" height="12" rx="2" fill="#c07a3e" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="196" y="36" width="18" height="12" rx="2" fill="var(--map-shu, #B4643C)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="222" y="46" class="lg">刘备／蜀</text>
-    <rect x="392" y="36" width="18" height="12" rx="2" fill="#4f7f74" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="392" y="36" width="18" height="12" rx="2" fill="var(--map-wu, #40607E)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="418" y="46" class="lg">孙权／吴</text>
-    <rect x="588" y="36" width="18" height="12" rx="2" fill="#a67c3d" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="588" y="36" width="18" height="12" rx="2" fill="var(--map-jin, #A67C3D)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="614" y="46" class="lg">晋</text>
-    <rect x="784" y="36" width="18" height="12" rx="2" fill="#9c8b74" fill-opacity=".55" stroke="rgba(57,48,35,.35)" stroke-width=".7"/>
+    <rect x="784" y="36" width="18" height="12" rx="2" fill="var(--map-shixie, #9C8B74)" fill-opacity=".55" stroke="var(--line-strong, rgba(31,34,32,.20))" stroke-width=".7"/>
     <text x="810" y="46" class="lg">士燮</text>
-    <rect x="4" y="66" width="18" height="12" rx="2" fill="url(#hjx)" stroke="#a13a2c" stroke-width=".7"/>
+    <rect x="4" y="66" width="18" height="12" rx="2" fill="url(#hjx)" stroke="var(--cinnabar, #B4453A)" stroke-width=".7"/>
     <text x="30" y="76" class="lg">黄巾（响应八州）</text>
     <rect x="220" y="66" width="18" height="12" rx="2" fill="none" stroke="var(--ink-faint)" stroke-width="1.3" stroke-dasharray="4 3"/>
     <text x="246" y="76" class="lg">虚线框：该年亡国（蜀 263、吴 280）</text>

@@ -28,28 +28,28 @@
     <!-- 东汉峰值 -->
     <text x="44" y="170" class="hk-name">东汉</text>
     <text x="44" y="188" class="hk-yr">永寿三年 · 157</text>
-    <rect x="210" y="148" width="753.2" height="46" rx="4" fill="#cbb68f" fill-opacity=".7" stroke="#8a6a44" stroke-width="1"/>
+    <rect x="210" y="148" width="753.2" height="46" rx="4" fill="var(--map-han, #CBB68F)" fill-opacity=".7" stroke="var(--map-han-line, #8A6A44)" stroke-width="1"/>
     <text x="952" y="168" class="hk-val" text-anchor="end">口 5648.7 万</text>
     <text x="952" y="186" class="hk-hu" text-anchor="end">户 1067.8 万</text>
 
     <!-- 曹魏 -->
     <text x="44" y="246" class="hk-name">曹魏</text>
     <text x="44" y="264" class="hk-yr">约平蜀前后 · 除平蜀所得</text>
-    <rect x="210" y="230" width="59.1" height="34" rx="3" fill="#a13a2c" fill-opacity=".6" stroke="#76271f" stroke-width="1"/>
+    <rect x="210" y="230" width="59.1" height="34" rx="3" fill="var(--cinnabar, #B4453A)" fill-opacity=".6" stroke="var(--cinnabar-dark, #8E332B)" stroke-width="1"/>
     <text x="280" y="246" class="hk-val">口 443.3 万</text>
     <text x="280" y="262" class="hk-hu">户 66.3 万</text>
 
     <!-- 蜀汉 -->
     <text x="44" y="316" class="hk-name">蜀汉</text>
     <text x="44" y="334" class="hk-yr">263 年亡国时</text>
-    <rect x="210" y="300" width="12.5" height="34" rx="2" fill="#c07a3e" fill-opacity=".65" stroke="#8a5528" stroke-width="1"/>
+    <rect x="210" y="300" width="12.5" height="34" rx="2" fill="var(--map-shu, #B4643C)" fill-opacity=".65" stroke="var(--map-shu-line, #8A4A28)" stroke-width="1"/>
     <text x="234" y="316" class="hk-val">口 94 万</text>
     <text x="234" y="332" class="hk-hu">户 28 万</text>
 
     <!-- 孙吴 -->
     <text x="44" y="386" class="hk-name">孙吴</text>
     <text x="44" y="404" class="hk-yr">280 年亡国时</text>
-    <rect x="210" y="370" width="30.7" height="34" rx="3" fill="#4f7f74" fill-opacity=".6" stroke="#35594d" stroke-width="1"/>
+    <rect x="210" y="370" width="30.7" height="34" rx="3" fill="var(--jade, #40607E)" fill-opacity=".6" stroke="var(--jade-strong, #33526B)" stroke-width="1"/>
     <text x="252" y="386" class="hk-val">口 230 万</text>
     <text x="252" y="402" class="hk-hu">户 52.3 万</text>
 

@@ -1,13 +1,13 @@
 <svg viewBox="0 0 1040 620" role="img" aria-label="襄樊之战示意图：关羽围樊城，吕蒙袭取江陵">
   <defs>
     <marker id="xf-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="xf-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
     </marker>
     <marker id="xf-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade-strong, #33526B)"/>
     </marker>
   </defs>
 
@@ -18,15 +18,15 @@
 
     <!-- 山川 -->
     <path d="M480 60 C500 140 520 180 500 220 C480 280 470 360 480 470 C490 510 560 520 690 498" class="water"/>
-    <text x="492" y="320" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">汉　水</text>
+    <text x="492" y="320" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">汉　水</text>
     <path d="M100 480 C250 460 350 492 450 480 C550 468 620 500 700 490 C800 478 880 500 970 480" class="water"/>
-    <text x="108" y="466" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">长　江</text>
+    <text x="108" y="466" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">长　江</text>
     <path d="M170 120 L210 90 L250 125 L290 95 L330 130" class="mtn" opacity=".5"/>
     <path d="M700 140 L740 110 L780 145 L820 115" class="mtn" opacity=".45"/>
     <text x="705" y="175" class="b-sub">大洪山</text>
 
     <!-- 水淹七军 -->
-    <ellipse cx="505" cy="165" rx="78" ry="30" fill="#5b8ba5" opacity=".18"/>
+    <ellipse cx="505" cy="165" rx="78" ry="30" fill="var(--fig-water, #42708C)" opacity=".18"/>
     <text x="535" y="145" class="city-small">汉水暴涨</text>
     <text x="535" y="162" class="city-small">于禁七军没</text>
 

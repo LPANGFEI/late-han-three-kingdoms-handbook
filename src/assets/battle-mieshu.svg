@@ -1,10 +1,10 @@
 <svg viewBox="0 0 1040 620" role="img" aria-label="魏灭蜀之战示意图：钟会攻剑阁，邓艾走阴平">
   <defs>
     <marker id="ms-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="ms-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade-strong, #33526B)"/>
     </marker>
   </defs>
 
@@ -22,7 +22,7 @@
     <path d="M330 390 L370 360 L410 400 L450 365" class="mtn" opacity=".45"/>
     <text x="420" y="430" class="b-sub">大巴山</text>
     <path d="M600 360 C660 350 720 370 780 360" class="water2"/>
-    <text x="620" y="345" class="b-sub" fill="#4a7a94">嘉陵江</text>
+    <text x="620" y="345" class="b-sub" fill="var(--fig-water, #42708C)">嘉陵江</text>
     <path d="M200 470 C300 460 400 480 500 470 C600 460 700 480 800 470" class="water2" opacity=".3"/>
 
     <!-- 钟会 -->

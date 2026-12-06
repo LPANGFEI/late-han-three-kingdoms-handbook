@@ -9,8 +9,8 @@
       .xy-f { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
       .xy-flow { fill: none; stroke: var(--line-strong); stroke-width: 1.4; color: var(--line-strong); marker-end: url(#xy-ar); }
       .xy-side { fill: none; stroke: var(--cinnabar); stroke-width: 1.2; stroke-dasharray: 5 4; color: var(--cinnabar); marker-end: url(#xy-ar); }
-      .xy-warn { fill: rgba(161,58,44,0.06); stroke: var(--cinnabar); stroke-width: 1.1; }
-      .xy-gate { fill: rgba(53,89,77,0.08); stroke: var(--jade); stroke-width: 1.1; }
+      .xy-warn { fill: color-mix(in srgb, var(--cinnabar, #B4453A) 8%, transparent); stroke: var(--cinnabar); stroke-width: 1.1; }
+      .xy-gate { fill: color-mix(in srgb, var(--jade, #40607E) 10%, transparent); stroke: var(--jade); stroke-width: 1.1; }
     </style>
   </defs>
 

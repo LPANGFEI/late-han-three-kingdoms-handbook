@@ -1,37 +1,37 @@
 <svg viewBox="0 0 1040 840" role="img" aria-label="汉末五条水陆通道示意图：东西两京道、南北并荆道、关陇巴蜀谷道、江淮水道、河北与塞外弧线">
   <defs>
     <marker id="r1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="r2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#8a6a30"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--gold-line, #8A6A30)"/>
     </marker>
     <marker id="r3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#35594d"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade-strong, #33526B)"/>
     </marker>
     <marker id="r4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
     </marker>
     <marker id="r5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#7a5f86"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-purple, #765F86)"/>
     </marker>
     <style>
-      .bmap .framex { fill: rgba(181,138,76,0.05); stroke: var(--line-strong); stroke-width: 1.4; }
+      .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
       .bmap .zblock { stroke-width: 1.4; }
       .bmap .zname { font-family: var(--display); font-size: 15px; fill: var(--ink); opacity: .24; letter-spacing: .16em; }
-      .bmap .river { fill: none; stroke: #5b8ba5; stroke-width: 3.4; opacity: .45; stroke-linecap: round; }
+      .bmap .river { fill: none; stroke: var(--fig-water, #42708C); stroke-width: 3.4; opacity: .45; stroke-linecap: round; }
       .bmap .halo { paint-order: stroke; stroke: var(--paper); stroke-width: 3.2; stroke-linejoin: round; }
       .bmap .node { fill: var(--ink); }
       .bmap .node.key { fill: var(--cinnabar); }
       .bmap .nlabel { font-family: var(--serif); font-size: 13.5px; fill: var(--ink); }
       .bmap .nlabel.key { font-weight: 600; fill: var(--cinnabar-dark); }
-      .bmap .r1 { fill: none; stroke: #a13a2c; stroke-width: 3; stroke-linecap: round; marker-end: url(#r1); }
-      .bmap .r2 { fill: none; stroke: #8a6a30; stroke-width: 3; stroke-linecap: round; marker-end: url(#r2); }
-      .bmap .r3 { fill: none; stroke: #35594d; stroke-width: 3; stroke-linecap: round; marker-end: url(#r3); }
-      .bmap .r4 { fill: none; stroke: #4f6f8f; stroke-width: 3; stroke-linecap: round; marker-end: url(#r4); }
-      .bmap .r5 { fill: none; stroke: #7a5f86; stroke-width: 3; stroke-linecap: round; marker-end: url(#r5); }
+      .bmap .r1 { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 3; stroke-linecap: round; marker-end: url(#r1); }
+      .bmap .r2 { fill: none; stroke: var(--gold-line, #8A6A30); stroke-width: 3; stroke-linecap: round; marker-end: url(#r2); }
+      .bmap .r3 { fill: none; stroke: var(--jade-strong, #33526B); stroke-width: 3; stroke-linecap: round; marker-end: url(#r3); }
+      .bmap .r4 { fill: none; stroke: var(--fig-blue, #3F5F7D); stroke-width: 3; stroke-linecap: round; marker-end: url(#r4); }
+      .bmap .r5 { fill: none; stroke: var(--fig-purple, #765F86); stroke-width: 3; stroke-linecap: round; marker-end: url(#r5); }
       .bmap .dash { stroke-dasharray: 8 5; }
-      .bmap .badge { font-family: var(--sans); font-size: 12px; font-weight: 700; fill: #f7efe0; }
+      .bmap .badge { font-family: var(--sans); font-size: 12px; font-weight: 700; fill: var(--on-badge, #FFF8F2); }
       .bmap .lg-line { fill: none; stroke-width: 3; }
       .bmap .lg-text { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); }
       .bmap .note { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-faint); }
@@ -44,29 +44,29 @@
     <rect x="20" y="20" width="1000" height="600" rx="10" class="framex"/>
 
     <!-- 州部底图（与 4.1 同一骨架，边界只表大致方位） -->
-    <rect x="60" y="120" width="180" height="180" rx="6" class="zblock" fill="#d8bd93" fill-opacity="0.32" stroke="#8a6a44"/>
+    <rect x="60" y="120" width="180" height="180" rx="6" class="zblock" fill="var(--m1, #D8BD93)" fill-opacity="0.32" stroke="var(--map-han-line, #8A6A44)"/>
     <text x="76" y="150" class="zname">凉州</text>
-    <rect x="265" y="80" width="160" height="150" rx="6" class="zblock" fill="#bcc58f" fill-opacity="0.32" stroke="#6f7847"/>
+    <rect x="265" y="80" width="160" height="150" rx="6" class="zblock" fill="var(--m2, #BCC58F)" fill-opacity="0.32" stroke="var(--m2-line, #6F7847)"/>
     <text x="281" y="110" class="zname">并州</text>
-    <rect x="450" y="50" width="260" height="120" rx="6" class="zblock" fill="#a3bcba" fill-opacity="0.32" stroke="#56716f"/>
+    <rect x="450" y="50" width="260" height="120" rx="6" class="zblock" fill="var(--m3, #A3BCBA)" fill-opacity="0.32" stroke="var(--m3-line, #56716F)"/>
     <text x="466" y="80" class="zname">幽州</text>
-    <rect x="450" y="190" width="170" height="140" rx="6" class="zblock" fill="#d3ab96" fill-opacity="0.32" stroke="#8a5f4c"/>
+    <rect x="450" y="190" width="170" height="140" rx="6" class="zblock" fill="var(--m4, #D3AB96)" fill-opacity="0.32" stroke="var(--m4-line, #8A5F4C)"/>
     <text x="466" y="220" class="zname">冀州</text>
-    <rect x="645" y="180" width="150" height="120" rx="6" class="zblock" fill="#a9bed4" fill-opacity="0.32" stroke="#5a708c"/>
+    <rect x="645" y="180" width="150" height="120" rx="6" class="zblock" fill="var(--m5, #A9BED4)" fill-opacity="0.32" stroke="var(--m5-line, #5A708C)"/>
     <text x="661" y="210" class="zname">青州</text>
-    <rect x="285" y="245" width="150" height="165" rx="6" class="zblock" fill="#ddc27a" fill-opacity="0.42" stroke="#8f7530" stroke-width="2"/>
+    <rect x="285" y="245" width="150" height="165" rx="6" class="zblock" fill="var(--m6, #DDC27A)" fill-opacity="0.42" stroke="var(--m6-line, #8F7530)" stroke-width="2"/>
     <text x="303" y="268" class="zname">司隶</text>
-    <rect x="460" y="335" width="160" height="90" rx="6" class="zblock" fill="#c2a8c2" fill-opacity="0.32" stroke="#765f76"/>
+    <rect x="460" y="335" width="160" height="90" rx="6" class="zblock" fill="var(--m7, #C2A8C2)" fill-opacity="0.32" stroke="var(--m7-line, #765F76)"/>
     <text x="476" y="365" class="zname">兖州</text>
-    <rect x="630" y="310" width="160" height="120" rx="6" class="zblock" fill="#b0c9a6" fill-opacity="0.32" stroke="#637f59"/>
+    <rect x="630" y="310" width="160" height="120" rx="6" class="zblock" fill="var(--m8, #B0C9A6)" fill-opacity="0.32" stroke="var(--m8-line, #637F59)"/>
     <text x="646" y="340" class="zname">徐州</text>
-    <rect x="340" y="405" width="170" height="110" rx="6" class="zblock" fill="#d9c6a3" fill-opacity="0.32" stroke="#8c7752"/>
+    <rect x="340" y="405" width="170" height="110" rx="6" class="zblock" fill="var(--m9, #D9C6A3)" fill-opacity="0.32" stroke="var(--m9-line, #8C7752)"/>
     <text x="356" y="435" class="zname">豫州</text>
-    <rect x="60" y="320" width="210" height="240" rx="6" class="zblock" fill="#afc7b2" fill-opacity="0.32" stroke="#617c65"/>
+    <rect x="60" y="320" width="210" height="240" rx="6" class="zblock" fill="var(--m10, #AFC7B2)" fill-opacity="0.32" stroke="var(--m10-line, #617C65)"/>
     <text x="76" y="350" class="zname">益州</text>
-    <rect x="300" y="515" width="250" height="105" rx="6" class="zblock" fill="#bab2ca" fill-opacity="0.32" stroke="#6c6482"/>
+    <rect x="300" y="515" width="250" height="105" rx="6" class="zblock" fill="var(--m11, #BAB2CA)" fill-opacity="0.32" stroke="var(--m11-line, #6C6482)"/>
     <text x="316" y="545" class="zname">荆州</text>
-    <rect x="570" y="440" width="230" height="150" rx="6" class="zblock" fill="#b6d0d2" fill-opacity="0.32" stroke="#647f81"/>
+    <rect x="570" y="440" width="230" height="150" rx="6" class="zblock" fill="var(--m12, #B6D0D2)" fill-opacity="0.32" stroke="var(--m12-line, #647F81)"/>
     <text x="588" y="580" class="zname">扬州</text>
 
     <!-- 山脊：只表走向，解释通道为何卡在这些线上 -->
@@ -89,13 +89,13 @@
 
     <!-- 水道 -->
     <path d="M80 190 C180 170 250 205 330 220 C420 240 480 185 560 200 C650 215 710 190 790 215" class="river"/>
-    <text x="120" y="176" class="nlabel halo" fill="#4a7a94" style="font-size:12px;letter-spacing:.2em">黄　河</text>
+    <text x="120" y="176" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:12px;letter-spacing:.2em">黄　河</text>
     <path d="M560 468 C620 476 690 466 780 460" class="river" opacity=".35"/>
-    <text x="726" y="462" class="nlabel halo" fill="#4a7a94" style="font-size:11.5px;letter-spacing:.14em">淮</text>
+    <text x="726" y="462" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:11.5px;letter-spacing:.14em">淮</text>
     <path d="M300 602 C360 596 382 594 400 592 C450 585 505 570 545 562 C615 556 665 560 700 565 C740 562 768 532 790 505" class="river" opacity=".55"/>
-    <text x="585" y="545" class="nlabel halo" fill="#4a7a94" style="font-size:12px;letter-spacing:.2em">长　江</text>
+    <text x="585" y="545" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:12px;letter-spacing:.2em">长　江</text>
     <path d="M235 432 C320 470 400 520 455 552 C485 558 515 562 545 562" class="river" opacity=".35"/>
-    <text x="392" y="512" class="nlabel halo" fill="#4a7a94" style="font-size:11.5px">汉水</text>
+    <text x="392" y="512" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:11.5px">汉水</text>
 
     <!-- ① 东西两京道 -->
     <path d="M315 300 L303 320 L320 334 L350 345 L372 360 L388 368 L445 395 L665 395" class="r1"/>
@@ -202,28 +202,28 @@
 
     <!-- 通道编号 -->
     <g>
-      <circle cx="332" cy="286" r="10" fill="#a13a2c"/><text x="332" y="290" class="badge" text-anchor="middle">1</text>
-      <circle cx="333" cy="132" r="10" fill="#8a6a30"/><text x="333" y="136" class="badge" text-anchor="middle">2</text>
-      <circle cx="138" cy="252" r="10" fill="#35594d"/><text x="138" y="256" class="badge" text-anchor="middle">3</text>
-      <circle cx="668" cy="466" r="10" fill="#4f6f8f"/><text x="668" y="470" class="badge" text-anchor="middle">4</text>
-      <circle cx="586" cy="236" r="10" fill="#7a5f86"/><text x="586" y="240" class="badge" text-anchor="middle">5</text>
+      <circle cx="332" cy="286" r="10" fill="var(--cinnabar, #B4453A)"/><text x="332" y="290" class="badge" text-anchor="middle">1</text>
+      <circle cx="333" cy="132" r="10" fill="var(--gold-line, #8A6A30)"/><text x="333" y="136" class="badge" text-anchor="middle">2</text>
+      <circle cx="138" cy="252" r="10" fill="var(--jade-strong, #33526B)"/><text x="138" y="256" class="badge" text-anchor="middle">3</text>
+      <circle cx="668" cy="466" r="10" fill="var(--fig-blue, #3F5F7D)"/><text x="668" y="470" class="badge" text-anchor="middle">4</text>
+      <circle cx="586" cy="236" r="10" fill="var(--fig-purple, #765F86)"/><text x="586" y="240" class="badge" text-anchor="middle">5</text>
     </g>
 
     <!-- 图例 -->
     <g>
-      <line x1="40" y1="645" x2="86" y2="645" class="lg-line" stroke="#a13a2c"/>
+      <line x1="40" y1="645" x2="86" y2="645" class="lg-line" stroke="var(--cinnabar, #B4453A)"/>
       <text x="96" y="649" class="lg-text">① 东西两京道：长安 · 潼关 · 函谷 · 洛阳 · 成皋 · 荥阳 · 陈留 · 彭城</text>
 
-      <line x1="40" y1="673" x2="86" y2="673" class="lg-line" stroke="#8a6a30"/>
+      <line x1="40" y1="673" x2="86" y2="673" class="lg-line" stroke="var(--gold-line, #8A6A30)"/>
       <text x="96" y="677" class="lg-text">② 南北并荆道：晋阳 · 天井关 · 河内 · 洛阳 · 伊阙 · 鲁阳关 · 宛 · 襄阳 · 江陵</text>
 
-      <line x1="40" y1="701" x2="86" y2="701" class="lg-line" stroke="#35594d"/>
+      <line x1="40" y1="701" x2="86" y2="701" class="lg-line" stroke="var(--jade-strong, #33526B)"/>
       <text x="96" y="705" class="lg-text">③ 关陇巴蜀：长安 · 散关 · 汉中 · 阳平关 · 剑阁 · 成都；虚线为祁山道</text>
 
-      <line x1="40" y1="729" x2="86" y2="729" class="lg-line" stroke="#4f6f8f"/>
+      <line x1="40" y1="729" x2="86" y2="729" class="lg-line" stroke="var(--fig-blue, #3F5F7D)"/>
       <text x="96" y="733" class="lg-text">④ 江淮水道：寿春 · 合肥 · 濡须口 · 建业；江陵 · 夏口 · 柴桑 · 建业（长江）；襄阳 · 夏口（汉水）</text>
 
-      <line x1="40" y1="757" x2="86" y2="757" class="lg-line" stroke="#7a5f86"/>
+      <line x1="40" y1="757" x2="86" y2="757" class="lg-line" stroke="var(--fig-purple, #765F86)"/>
       <text x="96" y="761" class="lg-text">⑤ 河北与塞外：邺 · 黎阳 · 白马 · 延津 · 官渡；蓟 · 涿 · 邺；虚线为井陉、卢龙道</text>
 
       <circle cx="890" cy="645" r="4.6" fill="var(--cinnabar)"/><text x="902" y="649" class="lg-text">决战／枢纽要地</text>
@@ -232,7 +232,7 @@
       <text x="936" y="678" class="lg-text">山脊示意</text>
     </g>
 
-    <text x="40" y="786" class="note">要县关隘共 72 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
+    <text x="40" y="786" class="note">要县关隘共 78 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
     <text x="40" y="808" class="note">秦岭五道、太行八陉的逐条说明见本节正文；山不是背景，是通道成形的理由。</text>
     <text x="40" y="830" class="note">线是路，不是边界；点只表位置，不表规模；山脊只表走向，不是等高线，也不代替州界。示意，不按比例。</text>
   </g>

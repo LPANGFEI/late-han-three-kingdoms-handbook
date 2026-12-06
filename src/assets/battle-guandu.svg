@@ -1,10 +1,10 @@
 <svg viewBox="0 0 1040 620" role="img" aria-label="官渡之战示意图：袁绍南下与曹操奇袭乌巢">
   <defs>
     <marker id="gd-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#a13a2c"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
     </marker>
     <marker id="gd-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#4f6f8f"/>
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
     </marker>
   </defs>
 
@@ -15,9 +15,9 @@
 
     <!-- 山川 -->
     <path d="M60 150 C180 130 260 160 360 150 C470 140 560 165 660 150 C760 135 860 160 960 145" class="water"/>
-    <text x="70" y="136" class="b-sub" fill="#4a7a94" letter-spacing="0.18em">黄　河</text>
+    <text x="70" y="136" class="b-sub" fill="var(--fig-water, #42708C)" letter-spacing="0.18em">黄　河</text>
     <path d="M420 300 C500 320 580 330 680 350 C760 365 820 380 900 390" class="water2"/>
-    <text x="700" y="378" class="b-sub" fill="#4a7a94">鸿沟（汴水）</text>
+    <text x="700" y="378" class="b-sub" fill="var(--fig-water, #42708C)">鸿沟（汴水）</text>
     <path d="M145 95 L185 155 L225 115 L265 185 L305 135 L345 195" class="mtn"/>
     <path d="M145 115 L185 170 L225 135 L265 200 L305 150" class="mtn" opacity=".35"/>
     <text x="170" y="215" class="b-sub">太行山</text>
