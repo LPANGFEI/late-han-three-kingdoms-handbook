@@ -4,7 +4,7 @@
   "description": "汉末三国手册：结构化数据 + 构建脚本 + 本地底本引文核对",
   "scripts": {
     "build": "node build.mjs",
-    "verify": "node build.mjs && node scripts/audit-consistency.mjs && node scripts/audit-refs.mjs && node scripts/b4-verify.mjs && node test/mobile-check.mjs",
+    "verify": "node build.mjs && node scripts/audit-consistency.mjs && node scripts/audit-refs.mjs && node scripts/b4-verify.mjs && node test/mobile-check.mjs && node test/viewport-check.mjs",
     "refs:fetch": "node scripts/fetch-refs.mjs",
     "refs:check": "node scripts/quote-check.mjs"
   },

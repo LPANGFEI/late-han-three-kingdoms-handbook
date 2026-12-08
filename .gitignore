@@ -6,6 +6,7 @@
 shot-*.png
 crop-*.png
 roster.tmp.txt
+*.log
 
 # 构建产物（node build.mjs 可重建）
 dist/
@@ -14,3 +15,7 @@ dist/
 backup/
 
 node_modules/
+
+# 系统杂项
+Thumbs.db
+.DS_Store

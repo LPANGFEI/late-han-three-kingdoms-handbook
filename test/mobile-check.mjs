@@ -56,7 +56,8 @@ await send("Page.enable");
 await send("Runtime.enable");
 await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
 await send("Page.navigate", { url: URL });
-await sleep(1600);
+for (let i = 0; i < 60; i++) { if (await ev("document.readyState") === "complete") break; await sleep(100); }
+await sleep(250);
 
 const results = [];
 const check = (name, ok, detail) => results.push(`${ok ? "PASS" : "FAIL"} ${name}${detail ? " · " + detail : ""}`);
