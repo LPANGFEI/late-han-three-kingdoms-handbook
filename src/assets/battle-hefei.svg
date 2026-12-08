@@ -46,7 +46,7 @@
 
     <!-- 张辽追击 -->
     <path d="M530 278 C550 340 572 392 594 432" class="route-red route-dash" marker-end="url(#hf-red)"/>
-    <text x="430" y="350" class="army-label txt-red">张辽追击</text>
+    <text x="430" y="330" class="army-label txt-red">张辽追击</text>
 
     <!-- 孙权退渡 -->
     <path d="M650 372 C632 400 616 424 604 446 C620 478 640 502 660 522" class="route-blue" marker-end="url(#hf-blue)"/>

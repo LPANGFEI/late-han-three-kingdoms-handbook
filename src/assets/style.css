@@ -674,6 +674,8 @@ body.nav-open { overflow: hidden; }
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   .entry, figure.fig { break-inside: avoid; page-break-inside: avoid; }
+  /* 高图按页高等比收缩，减少整页图前的大段留白 */
+  figure.fig .canvas svg { min-width: 0; width: auto; max-width: 100%; height: auto; max-height: 185mm; margin: 0 auto; }
   .sec { break-inside: auto; page-break-inside: auto; }
   .vol { break-before: page; page-break-before: always; }
   .vol:first-child { break-before: auto; page-break-before: auto; }

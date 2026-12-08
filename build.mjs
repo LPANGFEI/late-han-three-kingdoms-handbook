@@ -331,8 +331,20 @@ const typeLabel = { office: "官制", place: "地名", person: "人物", event: 
 
 function figAttr(no) { return no ? ` id="fig-${no}" data-fig="${no}"` : ""; }
 function figNoTag(no) { return no ? `<span class="fig-no">图 ${no}</span> ` : ""; }
+// 内联 SVG 的 <style> 是全局作用域，同名 class 会跨图互相覆盖；统一加 figure 作用域前缀
+function scopeSvg(raw, no) {
+  if (!no) return raw;
+  const scope = `figure[data-fig="${no}"]`;
+  return raw.replace(/<style>([\s\S]*?)<\/style>/g, (m, css) => {
+    const scoped = css.replace(/(^|\})([^{}]+)\{/g, (mm, brace, sels) => {
+      const list = sels.split(",").map((s) => s.trim()).filter(Boolean);
+      return `${brace}\n      ${list.map((s) => `${scope} ${s}`).join(",\n      ")} {`;
+    });
+    return `<style>${scoped}</style>`;
+  });
+}
 function renderFig(svg, no, caption, disclaim, cls) {
-  return `<figure class="fig${cls ? " " + cls : ""}"${figAttr(no)}><div class="canvas">${read(path.join(ASSETS, svg))}</div>` +
+  return `<figure class="fig${cls ? " " + cls : ""}"${figAttr(no)}><div class="canvas">${scopeSvg(read(path.join(ASSETS, svg)), no)}</div>` +
     `<figcaption>${figNoTag(no)}${inline(caption || "")}${disclaim ? ` <span class="disclaim">${inline(disclaim)}</span>` : ""}</figcaption></figure>`;
 }
 
@@ -424,7 +436,7 @@ function renderSection(s) {
     if (s.after2) { const ap = path.join(CONTENT, s.after2); if (fs.existsSync(ap)) out.push(mdToHtml(read(ap))); }
     if (list.length) out.push(renderEntryList(list));
   } else if (s.kind === "figure") {
-    const svg = read(path.join(ASSETS, s.svg));
+    const svg = scopeSvg(read(path.join(ASSETS, s.svg)), s.figNo);
     out.push(`<figure class="fig"${figAttr(s.figNo)}>`);
     if (s.toggle) out.push(`<div class="fig-tools"><button class="fig-toggle" data-layer="${s.toggle}" aria-pressed="false">今省</button></div>`);
     out.push(`<div class="canvas">${svg}</div>`);

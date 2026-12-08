@@ -38,7 +38,7 @@
 
     <!-- 曹魏救兵 -->
     <path d="M432 82 L462 185" class="route-red" marker-end="url(#xf-red)"/>
-    <text x="438" y="120" class="army-label txt-red">徐晃救樊</text>
+    <text x="474" y="122" class="army-label txt-red">徐晃救樊</text>
     <text x="480" y="180" class="b-sub txt-red">曹仁守樊城</text>
     <text x="511" y="234" class="b-sub txt-red">吕常守襄阳</text>
 

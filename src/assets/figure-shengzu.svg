@@ -1,14 +1,14 @@
-<svg viewBox="0 0 1040 720" role="img" aria-label="主要人物生卒年轴：146—280 年，按阵营着色">
+<svg viewBox="0 0 1040 920" role="img" aria-label="主要人物生卒年轴：146—280 年，按阵营着色">
   <defs>
     <style>
       .axis-line { stroke: var(--line-strong); stroke-width: 1; }
       .grid { stroke: var(--line-strong); stroke-width: .6; opacity: .18; }
       .keyline { stroke: var(--cinnabar); stroke-width: .8; opacity: .35; stroke-dasharray: 3 4; }
-      .year-tick { font-family: var(--sans); font-size: 8px; fill: var(--ink-faint); }
-      .key-year { font-family: var(--sans); font-size: 8px; fill: var(--cinnabar-text); }
-      .row-name { font-family: var(--serif); font-size: 8px; fill: var(--ink); }
-      .legend-text { font-family: var(--sans); font-size: 10px; fill: var(--ink-soft); }
-      .note { font-family: var(--sans); font-size: 9.5px; fill: var(--ink-faint); }
+      .year-tick { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .key-year { font-family: var(--sans); font-size: 10px; fill: var(--cinnabar-text); }
+      .row-name { font-family: var(--serif); font-size: 11px; fill: var(--ink); }
+      .legend-text { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-soft); }
+      .note { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
       .title { font-family: var(--display); font-size: 19px; fill: var(--ink); letter-spacing: .08em; }
       .sub { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
       .dot { stroke: var(--paper); stroke-width: .8; }
@@ -19,265 +19,265 @@
   </defs>
   <text x="24" y="30" class="title">主要人物生卒年</text>
   <text x="24" y="50" class="sub">146—280 · 每人一行 · 条形按阵营着色；生年不详以虚线起点，生年早于 146 或卒年晚于 280 者截于轴端</text>
-  <line x1="405.4" y1="78" x2="405.4" y2="654" class="keyline"/>
+  <line x1="405.4" y1="78" x2="405.4" y2="865.5" class="keyline"/>
   <text x="405.4" y="74" text-anchor="middle" class="key-year">184</text>
-  <line x1="504.5" y1="78" x2="504.5" y2="654" class="keyline"/>
+  <line x1="504.5" y1="78" x2="504.5" y2="865.5" class="keyline"/>
   <text x="504.5" y="74" text-anchor="middle" class="key-year">200</text>
-  <line x1="554.0" y1="78" x2="554.0" y2="654" class="keyline"/>
+  <line x1="554.0" y1="78" x2="554.0" y2="865.5" class="keyline"/>
   <text x="554.0" y="74" text-anchor="middle" class="key-year">208</text>
-  <line x1="628.4" y1="78" x2="628.4" y2="654" class="keyline"/>
+  <line x1="628.4" y1="78" x2="628.4" y2="865.5" class="keyline"/>
   <text x="628.4" y="74" text-anchor="middle" class="key-year">220</text>
-  <line x1="715.1" y1="78" x2="715.1" y2="654" class="keyline"/>
+  <line x1="715.1" y1="78" x2="715.1" y2="865.5" class="keyline"/>
   <text x="715.1" y="74" text-anchor="middle" class="key-year">234</text>
-  <line x1="894.7" y1="78" x2="894.7" y2="654" class="keyline"/>
+  <line x1="894.7" y1="78" x2="894.7" y2="865.5" class="keyline"/>
   <text x="894.7" y="74" text-anchor="middle" class="key-year">263</text>
-  <line x1="1000.0" y1="78" x2="1000.0" y2="654" class="keyline"/>
+  <line x1="1000.0" y1="78" x2="1000.0" y2="865.5" class="keyline"/>
   <text x="1000.0" y="74" text-anchor="middle" class="key-year">280</text>
-  <line x1="170.0" y1="654" x2="170.0" y2="658" class="axis-line"/>
-  <text x="170.0" y="667" text-anchor="middle" class="year-tick">146</text>
-  <line x1="256.7" y1="654" x2="256.7" y2="658" class="axis-line"/>
-  <text x="256.7" y="667" text-anchor="middle" class="year-tick">160</text>
-  <line x1="380.6" y1="654" x2="380.6" y2="658" class="axis-line"/>
-  <text x="380.6" y="667" text-anchor="middle" class="year-tick">180</text>
-  <line x1="504.5" y1="654" x2="504.5" y2="658" class="axis-line"/>
-  <text x="504.5" y="667" text-anchor="middle" class="year-tick">200</text>
-  <line x1="628.4" y1="654" x2="628.4" y2="658" class="axis-line"/>
-  <text x="628.4" y="667" text-anchor="middle" class="year-tick">220</text>
-  <line x1="752.2" y1="654" x2="752.2" y2="658" class="axis-line"/>
-  <text x="752.2" y="667" text-anchor="middle" class="year-tick">240</text>
-  <line x1="876.1" y1="654" x2="876.1" y2="658" class="axis-line"/>
-  <text x="876.1" y="667" text-anchor="middle" class="year-tick">260</text>
-  <line x1="1000.0" y1="654" x2="1000.0" y2="658" class="axis-line"/>
-  <text x="1000.0" y="667" text-anchor="middle" class="year-tick">280</text>
-  <line x1="170" y1="654" x2="1000" y2="654" class="axis-line"/>
-  <line x1="20" y1="90.7" x2="1012" y2="90.7" class="grid"/>
+  <line x1="170.0" y1="865.5" x2="170.0" y2="868.5" class="axis-line"/>
+  <text x="170.0" y="860.7" text-anchor="middle" class="year-tick">146</text>
+  <line x1="256.7" y1="865.5" x2="256.7" y2="868.5" class="axis-line"/>
+  <text x="256.7" y="860.7" text-anchor="middle" class="year-tick">160</text>
+  <line x1="380.6" y1="865.5" x2="380.6" y2="868.5" class="axis-line"/>
+  <text x="380.6" y="860.7" text-anchor="middle" class="year-tick">180</text>
+  <line x1="504.5" y1="865.5" x2="504.5" y2="868.5" class="axis-line"/>
+  <text x="504.5" y="860.7" text-anchor="middle" class="year-tick">200</text>
+  <line x1="628.4" y1="865.5" x2="628.4" y2="868.5" class="axis-line"/>
+  <text x="628.4" y="860.7" text-anchor="middle" class="year-tick">220</text>
+  <line x1="752.2" y1="865.5" x2="752.2" y2="868.5" class="axis-line"/>
+  <text x="752.2" y="860.7" text-anchor="middle" class="year-tick">240</text>
+  <line x1="876.1" y1="865.5" x2="876.1" y2="868.5" class="axis-line"/>
+  <text x="876.1" y="860.7" text-anchor="middle" class="year-tick">260</text>
+  <line x1="1000.0" y1="865.5" x2="1000.0" y2="868.5" class="axis-line"/>
+  <text x="1000.0" y="860.7" text-anchor="middle" class="year-tick">280</text>
+  <line x1="170" y1="865.5" x2="1000" y2="865.5" class="axis-line"/>
+  <line x1="20" y1="90.2" x2="1012" y2="90.2" class="grid"/>
   <text x="24" y="91.9" class="row-name">曹操</text>
-  <circle cx="150" cy="90.0" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="225.7" y="87.6" width="402.6" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="101.2" class="row-name">曹丕</text>
-  <circle cx="150" cy="99.3" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="424.0" y="96.9" width="241.6" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="110.5" class="row-name">曹植</text>
-  <circle cx="150" cy="108.6" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="454.9" y="106.2" width="247.8" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="119.8" class="row-name">曹仁</text>
-  <circle cx="150" cy="117.9" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="306.3" y="115.5" width="340.7" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="129.1" class="row-name">夏侯惇</text>
-  <circle cx="150" cy="127.2" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <line x1="190" y1="127.2" x2="628.4" y2="127.2" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="127.2" r="2.2" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
-  <line x1="20" y1="137.2" x2="1012" y2="137.2" class="grid"/>
-  <text x="24" y="138.4" class="row-name">夏侯渊</text>
-  <circle cx="150" cy="136.5" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <line x1="190" y1="136.5" x2="622.2" y2="136.5" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="136.5" r="2.2" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
-  <text x="24" y="147.7" class="row-name">荀彧</text>
-  <circle cx="150" cy="145.8" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="275.3" y="143.4" width="303.5" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <text x="24" y="157.0" class="row-name">荀攸</text>
-  <circle cx="150" cy="155.1" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="238.1" y="152.7" width="353.1" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="166.3" class="row-name">郭嘉</text>
-  <circle cx="150" cy="164.4" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="318.7" y="162.0" width="229.2" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="175.6" class="row-name">贾诩</text>
-  <circle cx="150" cy="173.7" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="176.2" y="171.3" width="470.7" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <line x1="20" y1="183.7" x2="1012" y2="183.7" class="grid"/>
-  <text x="24" y="184.9" class="row-name">程昱</text>
-  <circle cx="150" cy="183.0" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="170.0" y="180.6" width="458.4" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <path d="M170 183 l-9 -3.6 v7.2 z" fill="var(--cinnabar,#B4453A)"/>
-  <text x="24" y="194.2" class="row-name">钟繇</text>
-  <circle cx="150" cy="192.3" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="201.0" y="189.9" width="489.3" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="203.5" class="row-name">陈群</text>
-  <circle cx="150" cy="201.6" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <line x1="190" y1="201.6" x2="733.7" y2="201.6" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="201.6" r="2.2" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
-  <text x="24" y="212.8" class="row-name">司马懿</text>
-  <circle cx="150" cy="210.9" r="2.6" fill="var(--m11-line,#6C6482)" class="dot"/>
-  <rect x="374.4" y="208.5" width="446.0" height="4.8" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
-  <text x="24" y="222.1" class="row-name">司马师</text>
-  <circle cx="150" cy="220.2" r="2.6" fill="var(--m11-line,#6C6482)" class="dot"/>
-  <rect x="554.0" y="217.8" width="291.1" height="4.8" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
-  <line x1="20" y1="230.2" x2="1012" y2="230.2" class="grid"/>
-  <text x="24" y="231.4" class="row-name">司马昭</text>
-  <circle cx="150" cy="229.5" r="2.6" fill="var(--m11-line,#6C6482)" class="dot"/>
-  <rect x="572.6" y="227.1" width="334.5" height="4.8" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
-  <text x="24" y="240.7" class="row-name">张辽</text>
-  <circle cx="150" cy="238.8" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="312.5" y="236.4" width="328.3" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="250.0" class="row-name">徐晃</text>
-  <circle cx="150" cy="248.1" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <line x1="190" y1="248.1" x2="671.7" y2="248.1" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="248.1" r="2.2" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
-  <text x="24" y="259.3" class="row-name">张郃</text>
-  <circle cx="150" cy="257.4" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <line x1="190" y1="257.4" x2="696.5" y2="257.4" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="257.4" r="2.2" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
-  <text x="24" y="268.6" class="row-name">邓艾</text>
-  <circle cx="150" cy="266.7" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="485.9" y="264.3" width="415.0" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <line x1="20" y1="276.6" x2="1012" y2="276.6" class="grid"/>
-  <text x="24" y="277.9" class="row-name">钟会</text>
-  <circle cx="150" cy="276.0" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="659.3" y="273.6" width="241.6" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
-  <text x="24" y="287.2" class="row-name">刘备</text>
-  <circle cx="150" cy="285.3" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="262.9" y="282.9" width="384.0" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="296.5" class="row-name">诸葛亮</text>
-  <circle cx="150" cy="294.6" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="386.8" y="292.2" width="328.3" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="305.8" class="row-name">关羽</text>
-  <circle cx="150" cy="303.9" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <line x1="190" y1="303.9" x2="628.4" y2="303.9" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="303.9" r="2.2" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
-  <text x="24" y="315.1" class="row-name">张飞</text>
-  <circle cx="150" cy="313.2" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <line x1="190" y1="313.2" x2="634.6" y2="313.2" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="313.2" r="2.2" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
-  <line x1="20" y1="323.1" x2="1012" y2="323.1" class="grid"/>
-  <text x="24" y="324.4" class="row-name">赵云</text>
-  <circle cx="150" cy="322.5" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <line x1="190" y1="322.5" x2="684.1" y2="322.5" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="322.5" r="2.2" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
-  <text x="24" y="333.7" class="row-name">马超</text>
-  <circle cx="150" cy="331.8" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="355.8" y="329.4" width="284.9" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="343.0" class="row-name">黄忠</text>
-  <circle cx="150" cy="341.1" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <line x1="190" y1="341.1" x2="628.4" y2="341.1" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="341.1" r="2.2" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
-  <text x="24" y="352.3" class="row-name">庞统</text>
-  <circle cx="150" cy="350.4" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="374.4" y="348.0" width="216.8" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="361.6" class="row-name">法正</text>
-  <circle cx="150" cy="359.7" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="355.8" y="357.3" width="272.5" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <line x1="20" y1="369.6" x2="1012" y2="369.6" class="grid"/>
-  <text x="24" y="370.9" class="row-name">姜维</text>
-  <circle cx="150" cy="369.0" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="516.9" y="366.6" width="384.0" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="380.2" class="row-name">刘禅</text>
-  <circle cx="150" cy="378.3" r="2.6" fill="var(--m2-line,#6F7847)" class="dot"/>
-  <rect x="547.8" y="375.9" width="396.4" height="4.8" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
-  <text x="24" y="389.5" class="row-name">孙坚</text>
-  <circle cx="150" cy="387.6" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="225.7" y="385.2" width="223.0" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="398.8" class="row-name">孙策</text>
-  <circle cx="150" cy="396.9" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="349.6" y="394.5" width="154.9" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="408.1" class="row-name">孙权</text>
-  <circle cx="150" cy="406.2" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="393.0" y="403.8" width="433.6" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <line x1="20" y1="416.1" x2="1012" y2="416.1" class="grid"/>
-  <text x="24" y="417.4" class="row-name">周瑜</text>
-  <circle cx="150" cy="415.5" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="349.6" y="413.1" width="216.8" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="426.7" class="row-name">鲁肃</text>
-  <circle cx="150" cy="424.8" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="331.0" y="422.4" width="278.7" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="436.0" class="row-name">吕蒙</text>
-  <circle cx="150" cy="434.1" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="368.2" y="431.7" width="260.1" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="445.3" class="row-name">陆逊</text>
-  <circle cx="150" cy="443.4" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="399.2" y="441.0" width="384.0" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="454.6" class="row-name">陆抗</text>
-  <circle cx="150" cy="452.7" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="665.5" y="450.3" width="297.3" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <line x1="20" y1="462.6" x2="1012" y2="462.6" class="grid"/>
-  <text x="24" y="463.9" class="row-name">张昭</text>
-  <circle cx="150" cy="462.0" r="2.6" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
-  <rect x="231.9" y="459.6" width="495.5" height="4.8" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
-  <text x="24" y="473.2" class="row-name">董卓</text>
-  <circle cx="150" cy="471.3" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="471.3" x2="454.9" y2="471.3" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="471.3" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="482.5" class="row-name">袁绍</text>
-  <circle cx="150" cy="480.6" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="480.6" x2="516.9" y2="480.6" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="480.6" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="491.8" class="row-name">袁术</text>
-  <circle cx="150" cy="489.9" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="489.9" x2="498.3" y2="489.9" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="489.9" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="501.1" class="row-name">刘表</text>
-  <circle cx="150" cy="499.2" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="496.8" width="384.0" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 499.20000000000005 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <line x1="20" y1="509.2" x2="1012" y2="509.2" class="grid"/>
-  <text x="24" y="510.4" class="row-name">刘焉</text>
-  <circle cx="150" cy="508.5" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="508.5" x2="467.3" y2="508.5" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="508.5" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="519.7" class="row-name">郑玄</text>
-  <circle cx="150" cy="517.8" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="515.4" width="334.5" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 517.8 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <text x="24" y="529.0" class="row-name">蔡邕</text>
-  <circle cx="150" cy="527.1" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="524.7" width="284.9" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 527.1 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <text x="24" y="538.3" class="row-name">孔融</text>
-  <circle cx="150" cy="536.4" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="213.4" y="534.0" width="340.7" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <text x="24" y="547.6" class="row-name">刘协</text>
-  <circle cx="150" cy="545.7" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="386.8" y="543.3" width="328.3" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <line x1="20" y1="555.6" x2="1012" y2="555.6" class="grid"/>
-  <text x="24" y="556.9" class="row-name">司马炎</text>
-  <circle cx="150" cy="555.0" r="2.6" fill="var(--m11-line,#6C6482)" class="dot"/>
-  <rect x="727.5" y="552.6" width="272.5" height="4.8" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
-  <path d="M1000 555 l9 -3.6 v7.2 z" fill="var(--m11-line,#6C6482)"/>
-  <text x="24" y="566.2" class="row-name">李膺</text>
-  <circle cx="150" cy="564.3" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="564.3" x2="312.5" y2="564.3" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="564.3" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="575.5" class="row-name">范滂</text>
-  <circle cx="150" cy="573.6" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="571.2" width="142.5" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 573.6 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <text x="24" y="584.8" class="row-name">陈蕃</text>
-  <circle cx="150" cy="582.9" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="582.9" x2="306.3" y2="582.9" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="582.9" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="594.1" class="row-name">窦武</text>
-  <circle cx="150" cy="592.2" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="592.2" x2="306.3" y2="592.2" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="592.2" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <circle cx="150" cy="89.3" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="225.7" y="85.9" width="402.6" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="104.7" class="row-name">曹丕</text>
+  <circle cx="150" cy="102.1" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="424.0" y="98.7" width="241.6" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="117.5" class="row-name">曹植</text>
+  <circle cx="150" cy="114.9" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="454.9" y="111.5" width="247.8" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="130.3" class="row-name">曹仁</text>
+  <circle cx="150" cy="127.7" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="306.3" y="124.3" width="340.7" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="143.1" class="row-name">夏侯惇</text>
+  <circle cx="150" cy="140.5" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <line x1="190" y1="140.5" x2="628.4" y2="140.5" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="140.5" r="2.8" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
+  <line x1="20" y1="154.2" x2="1012" y2="154.2" class="grid"/>
+  <text x="24" y="155.9" class="row-name">夏侯渊</text>
+  <circle cx="150" cy="153.3" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <line x1="190" y1="153.3" x2="622.2" y2="153.3" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="153.3" r="2.8" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
+  <text x="24" y="168.7" class="row-name">荀彧</text>
+  <circle cx="150" cy="166.1" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="275.3" y="162.7" width="303.5" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <text x="24" y="181.5" class="row-name">荀攸</text>
+  <circle cx="150" cy="178.9" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="238.1" y="175.5" width="353.1" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="194.3" class="row-name">郭嘉</text>
+  <circle cx="150" cy="191.7" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="318.7" y="188.3" width="229.2" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="207.1" class="row-name">贾诩</text>
+  <circle cx="150" cy="204.5" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="176.2" y="201.1" width="470.7" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <line x1="20" y1="218.2" x2="1012" y2="218.2" class="grid"/>
+  <text x="24" y="219.9" class="row-name">程昱</text>
+  <circle cx="150" cy="217.3" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="170.0" y="213.9" width="458.4" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <path d="M170 217.3 l-11 -5 v10 z" fill="var(--cinnabar,#B4453A)"/>
+  <text x="24" y="232.7" class="row-name">钟繇</text>
+  <circle cx="150" cy="230.1" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="201.0" y="226.7" width="489.3" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="245.5" class="row-name">陈群</text>
+  <circle cx="150" cy="242.9" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <line x1="190" y1="242.9" x2="733.7" y2="242.9" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="242.9" r="2.8" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
+  <text x="24" y="258.3" class="row-name">司马懿</text>
+  <circle cx="150" cy="255.7" r="3.2" fill="var(--m11-line,#6C6482)" class="dot"/>
+  <rect x="374.4" y="252.3" width="446.0" height="6.6" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
+  <text x="24" y="271.1" class="row-name">司马师</text>
+  <circle cx="150" cy="268.5" r="3.2" fill="var(--m11-line,#6C6482)" class="dot"/>
+  <rect x="554.0" y="265.1" width="291.1" height="6.6" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
+  <line x1="20" y1="282.2" x2="1012" y2="282.2" class="grid"/>
+  <text x="24" y="283.9" class="row-name">司马昭</text>
+  <circle cx="150" cy="281.3" r="3.2" fill="var(--m11-line,#6C6482)" class="dot"/>
+  <rect x="572.6" y="277.9" width="334.5" height="6.6" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
+  <text x="24" y="296.7" class="row-name">张辽</text>
+  <circle cx="150" cy="294.1" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="312.5" y="290.7" width="328.3" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="309.5" class="row-name">徐晃</text>
+  <circle cx="150" cy="306.9" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <line x1="190" y1="306.9" x2="671.7" y2="306.9" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="306.9" r="2.8" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
+  <text x="24" y="322.3" class="row-name">张郃</text>
+  <circle cx="150" cy="319.7" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <line x1="190" y1="319.7" x2="696.5" y2="319.7" stroke="var(--cinnabar,#B4453A)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="319.7" r="2.8" fill="var(--paper)" stroke="var(--cinnabar,#B4453A)" stroke-width="1.2"/>
+  <text x="24" y="335.1" class="row-name">邓艾</text>
+  <circle cx="150" cy="332.5" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="485.9" y="329.1" width="415.0" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <line x1="20" y1="346.1" x2="1012" y2="346.1" class="grid"/>
+  <text x="24" y="347.9" class="row-name">钟会</text>
+  <circle cx="150" cy="345.3" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="659.3" y="341.9" width="241.6" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="360.7" class="row-name">刘备</text>
+  <circle cx="150" cy="358.1" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="262.9" y="354.7" width="384.0" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="373.5" class="row-name">诸葛亮</text>
+  <circle cx="150" cy="370.9" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="386.8" y="367.5" width="328.3" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="386.3" class="row-name">关羽</text>
+  <circle cx="150" cy="383.7" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <line x1="190" y1="383.7" x2="628.4" y2="383.7" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="383.7" r="2.8" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
+  <text x="24" y="399.1" class="row-name">张飞</text>
+  <circle cx="150" cy="396.5" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <line x1="190" y1="396.5" x2="634.6" y2="396.5" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="396.5" r="2.8" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
+  <line x1="20" y1="410.1" x2="1012" y2="410.1" class="grid"/>
+  <text x="24" y="411.9" class="row-name">赵云</text>
+  <circle cx="150" cy="409.3" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <line x1="190" y1="409.3" x2="684.1" y2="409.3" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="409.3" r="2.8" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
+  <text x="24" y="424.7" class="row-name">马超</text>
+  <circle cx="150" cy="422.1" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="355.8" y="418.7" width="284.9" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="437.5" class="row-name">黄忠</text>
+  <circle cx="150" cy="434.9" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <line x1="190" y1="434.9" x2="628.4" y2="434.9" stroke="var(--m2-line,#6F7847)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="434.9" r="2.8" fill="var(--paper)" stroke="var(--m2-line,#6F7847)" stroke-width="1.2"/>
+  <text x="24" y="450.3" class="row-name">庞统</text>
+  <circle cx="150" cy="447.7" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="374.4" y="444.3" width="216.8" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="463.1" class="row-name">法正</text>
+  <circle cx="150" cy="460.5" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="355.8" y="457.1" width="272.5" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <line x1="20" y1="474.1" x2="1012" y2="474.1" class="grid"/>
+  <text x="24" y="475.9" class="row-name">姜维</text>
+  <circle cx="150" cy="473.3" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="516.9" y="469.9" width="384.0" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="488.7" class="row-name">刘禅</text>
+  <circle cx="150" cy="486.1" r="3.2" fill="var(--m2-line,#6F7847)" class="dot"/>
+  <rect x="547.8" y="482.7" width="396.4" height="6.6" rx="1" fill="var(--m2-line,#6F7847)" opacity=".88"/>
+  <text x="24" y="501.5" class="row-name">孙坚</text>
+  <circle cx="150" cy="498.9" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="225.7" y="495.5" width="223.0" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="514.3" class="row-name">孙策</text>
+  <circle cx="150" cy="511.7" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="349.6" y="508.3" width="154.9" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="527.1" class="row-name">孙权</text>
+  <circle cx="150" cy="524.5" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="393.0" y="521.1" width="433.6" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <line x1="20" y1="538.1" x2="1012" y2="538.1" class="grid"/>
+  <text x="24" y="539.9" class="row-name">周瑜</text>
+  <circle cx="150" cy="537.3" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="349.6" y="533.9" width="216.8" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="552.7" class="row-name">鲁肃</text>
+  <circle cx="150" cy="550.1" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="331.0" y="546.7" width="278.7" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="565.5" class="row-name">吕蒙</text>
+  <circle cx="150" cy="562.9" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="368.2" y="559.5" width="260.1" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="578.3" class="row-name">陆逊</text>
+  <circle cx="150" cy="575.7" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="399.2" y="572.3" width="384.0" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="591.1" class="row-name">陆抗</text>
+  <circle cx="150" cy="588.5" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="665.5" y="585.1" width="297.3" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
   <line x1="20" y1="602.1" x2="1012" y2="602.1" class="grid"/>
-  <text x="24" y="603.4" class="row-name">张俭</text>
-  <circle cx="150" cy="601.5" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <line x1="190" y1="601.5" x2="492.1" y2="601.5" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
-  <circle cx="190" cy="601.5" r="2.2" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
-  <text x="24" y="612.7" class="row-name">郭泰</text>
-  <circle cx="150" cy="610.8" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="608.4" width="142.5" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 610.8000000000001 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <text x="24" y="622.0" class="row-name">许劭</text>
-  <circle cx="150" cy="620.1" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="194.8" y="617.7" width="278.7" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <text x="24" y="631.3" class="row-name">桥玄</text>
-  <circle cx="150" cy="629.4" r="2.6" fill="var(--gold,#A87A45)" class="dot"/>
-  <rect x="170.0" y="627.0" width="229.2" height="4.8" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
-  <path d="M170 629.4000000000001 l-9 -3.6 v7.2 z" fill="var(--gold,#A87A45)"/>
-  <text x="24" y="640.6" class="row-name">杨修</text>
-  <circle cx="150" cy="638.7" r="2.6" fill="var(--cinnabar,#B4453A)" class="dot"/>
-  <rect x="349.6" y="636.3" width="272.5" height="4.8" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
+  <text x="24" y="603.9" class="row-name">张昭</text>
+  <circle cx="150" cy="601.3" r="3.2" fill="var(--fig-blue,#3F5F7D)" class="dot"/>
+  <rect x="231.9" y="597.9" width="495.5" height="6.6" rx="1" fill="var(--fig-blue,#3F5F7D)" opacity=".88"/>
+  <text x="24" y="616.7" class="row-name">董卓</text>
+  <circle cx="150" cy="614.1" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="614.1" x2="454.9" y2="614.1" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="614.1" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="629.5" class="row-name">袁绍</text>
+  <circle cx="150" cy="626.9" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="626.9" x2="516.9" y2="626.9" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="626.9" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="642.3" class="row-name">袁术</text>
+  <circle cx="150" cy="639.7" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="639.7" x2="498.3" y2="639.7" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="639.7" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="655.1" class="row-name">刘表</text>
+  <circle cx="150" cy="652.5" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="649.1" width="384.0" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 652.5 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <line x1="20" y1="666.2" x2="1012" y2="666.2" class="grid"/>
+  <text x="24" y="667.9" class="row-name">刘焉</text>
+  <circle cx="150" cy="665.3" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="665.3" x2="467.3" y2="665.3" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="665.3" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="680.7" class="row-name">郑玄</text>
+  <circle cx="150" cy="678.1" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="674.7" width="334.5" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 678.1 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <text x="24" y="693.5" class="row-name">蔡邕</text>
+  <circle cx="150" cy="690.9" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="687.5" width="284.9" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 690.9 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <text x="24" y="706.3" class="row-name">孔融</text>
+  <circle cx="150" cy="703.7" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="213.4" y="700.3" width="340.7" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <text x="24" y="719.1" class="row-name">刘协</text>
+  <circle cx="150" cy="716.5" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="386.8" y="713.1" width="328.3" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <line x1="20" y1="730.1" x2="1012" y2="730.1" class="grid"/>
+  <text x="24" y="731.9" class="row-name">司马炎</text>
+  <circle cx="150" cy="729.3" r="3.2" fill="var(--m11-line,#6C6482)" class="dot"/>
+  <rect x="727.5" y="725.9" width="272.5" height="6.6" rx="1" fill="var(--m11-line,#6C6482)" opacity=".88"/>
+  <path d="M1000 729.3 l11 -5 v10 z" fill="var(--m11-line,#6C6482)"/>
+  <text x="24" y="744.7" class="row-name">李膺</text>
+  <circle cx="150" cy="742.1" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="742.1" x2="312.5" y2="742.1" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="742.1" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="757.5" class="row-name">范滂</text>
+  <circle cx="150" cy="754.9" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="751.5" width="142.5" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 754.9 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <text x="24" y="770.3" class="row-name">陈蕃</text>
+  <circle cx="150" cy="767.7" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="767.7" x2="306.3" y2="767.7" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="767.7" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="783.1" class="row-name">窦武</text>
+  <circle cx="150" cy="780.5" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="780.5" x2="306.3" y2="780.5" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="780.5" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <line x1="20" y1="794.1" x2="1012" y2="794.1" class="grid"/>
+  <text x="24" y="795.9" class="row-name">张俭</text>
+  <circle cx="150" cy="793.3" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <line x1="190" y1="793.3" x2="492.1" y2="793.3" stroke="var(--gold,#A87A45)" stroke-width="3" stroke-dasharray="2 2" opacity=".85"/>
+  <circle cx="190" cy="793.3" r="2.8" fill="var(--paper)" stroke="var(--gold,#A87A45)" stroke-width="1.2"/>
+  <text x="24" y="808.7" class="row-name">郭泰</text>
+  <circle cx="150" cy="806.1" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="802.7" width="142.5" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 806.1 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <text x="24" y="821.5" class="row-name">许劭</text>
+  <circle cx="150" cy="818.9" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="194.8" y="815.5" width="278.7" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <text x="24" y="834.3" class="row-name">桥玄</text>
+  <circle cx="150" cy="831.7" r="3.2" fill="var(--gold,#A87A45)" class="dot"/>
+  <rect x="170.0" y="828.3" width="229.2" height="6.6" rx="1" fill="var(--gold,#A87A45)" opacity=".88"/>
+  <path d="M170 831.7 l-11 -5 v10 z" fill="var(--gold,#A87A45)"/>
+  <text x="24" y="847.1" class="row-name">杨修</text>
+  <circle cx="150" cy="844.5" r="3.2" fill="var(--cinnabar,#B4453A)" class="dot"/>
+  <rect x="349.6" y="841.1" width="272.5" height="6.6" rx="1" fill="var(--cinnabar,#B4453A)" opacity=".88"/>
   <g transform="translate(0,0)">
-  <rect x="40" y="680" width="9" height="9" rx="1.5" fill="var(--cinnabar,#B4453A)"/>
-  <text x="54" y="688" class="legend-text">曹魏 18</text>
-  <rect x="152" y="680" width="9" height="9" rx="1.5" fill="var(--m2-line,#6F7847)"/>
-  <text x="166" y="688" class="legend-text">蜀汉 11</text>
-  <rect x="264" y="680" width="9" height="9" rx="1.5" fill="var(--fig-blue,#3F5F7D)"/>
-  <text x="278" y="688" class="legend-text">孙吴 9</text>
-  <rect x="376" y="680" width="9" height="9" rx="1.5" fill="var(--gold,#A87A45)"/>
-  <text x="390" y="688" class="legend-text">汉廷群雄 18</text>
-  <rect x="488" y="680" width="9" height="9" rx="1.5" fill="var(--m11-line,#6C6482)"/>
-  <text x="502" y="688" class="legend-text">晋 4</text>
+  <rect x="40" y="873.7" width="9" height="9" rx="1.5" fill="var(--cinnabar,#B4453A)"/>
+  <text x="54" y="881.7" class="legend-text">曹魏 18</text>
+  <rect x="152" y="873.7" width="9" height="9" rx="1.5" fill="var(--m2-line,#6F7847)"/>
+  <text x="166" y="881.7" class="legend-text">蜀汉 11</text>
+  <rect x="264" y="873.7" width="9" height="9" rx="1.5" fill="var(--fig-blue,#3F5F7D)"/>
+  <text x="278" y="881.7" class="legend-text">孙吴 9</text>
+  <rect x="376" y="873.7" width="9" height="9" rx="1.5" fill="var(--gold,#A87A45)"/>
+  <text x="390" y="881.7" class="legend-text">汉廷群雄 18</text>
+  <rect x="488" y="873.7" width="9" height="9" rx="1.5" fill="var(--m11-line,#6C6482)"/>
+  <text x="502" y="881.7" class="legend-text">晋 4</text>
   </g>
-  <text x="1000" y="706" text-anchor="end" class="note">生年不详以虚线起点（非 146）示意；早于 146/晚于 280 截于轴端；生卒异说见 11.4；竖线 184/200/208/220/234/263/280</text>
+  <text x="1000" y="899.7" text-anchor="end" class="note">生年不详以虚线起点（非 146）示意；早于 146/晚于 280 截于轴端；生卒异说见 11.4；竖线 184/200/208/220/234/263/280</text>
 </svg>

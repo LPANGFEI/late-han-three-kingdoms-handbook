@@ -1,6 +1,7 @@
 <svg viewBox="0 0 1040 540" role="img" aria-label="146—280 年汉、魏、蜀、吴、晋五政权并立时间条">
   <defs>
     <style>
+      .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
       .bmap .band { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); letter-spacing: .06em; }
       .bmap .band-sub { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
       .bmap .phase { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: .9; }
@@ -52,7 +53,7 @@
     <rect x="612" y="288" width="44" height="32" rx="4" fill="var(--map-wu, #40607E)" fill-opacity=".24"/>
     <line x1="656" y1="288" x2="656" y2="320" stroke="var(--jade-strong, #33526B)" stroke-width="1" stroke-dasharray="3 2"/>
     <text x="624" y="302" class="rname">吴</text>
-    <text x="624" y="316" class="rspan">221 吴王 · 222 改元 · 229 称帝 · 280 亡</text>
+    <text x="536" y="316" class="rspan">221 吴王 · 222 改元 · 229 称帝 · 280 亡</text>
 
     <!-- 晋 -->
     <rect x="891" y="334" width="89" height="32" rx="4" class="bar" fill="var(--map-jin, #A67C3D)" fill-opacity=".55" stroke="var(--map-han-line, #8A6A44)"/>

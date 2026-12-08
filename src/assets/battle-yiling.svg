@@ -30,7 +30,7 @@
 
     <!-- 刘备军 -->
     <path d="M300 340 C380 345 470 362 560 376" class="route-green" marker-end="url(#yl-green)"/>
-    <text x="330" y="330" class="army-label txt-green">刘备连营东进</text>
+    <text x="330" y="368" class="army-label txt-green">刘备连营东进</text>
     <circle cx="340" cy="344" r="3" class="dot-green"/><circle cx="390" cy="350" r="3" class="dot-green"/>
     <circle cx="440" cy="357" r="3" class="dot-green"/><circle cx="490" cy="364" r="3" class="dot-green"/>
     <circle cx="540" cy="371" r="3" class="dot-green"/>

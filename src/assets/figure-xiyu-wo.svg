@@ -68,7 +68,7 @@
     <text x="540" y="116" class="panel-title">倭路线</text>
     <text x="540" y="136" class="p-small">据《倭人传》：带方至邪马壹，万二千余里</text>
 
-    <text x="596" y="300" class="sea-label">海　路</text>
+    <text x="556" y="330" class="sea-label">海　路</text>
     <ellipse cx="610" cy="275" rx="10" ry="6" class="isle"/>
     <ellipse cx="640" cy="315" rx="12" ry="6" class="isle"/>
     <ellipse cx="705" cy="380" rx="16" ry="8" class="isle"/>
@@ -78,7 +78,7 @@
     <circle cx="560" cy="180" r="4.2" class="city"/><text x="572" y="176" class="p-label">带方</text>
     <circle cx="580" cy="230" r="4" class="city"/><text x="592" y="226" class="p-label">狗邪韩</text>
     <circle cx="610" cy="275" r="4" class="city"/><text x="598" y="271" text-anchor="end" class="p-label">对马</text>
-    <text x="598" y="286" text-anchor="end" class="p-small">千余户</text>
+    <text x="598" y="284" text-anchor="end" class="p-small">千余户</text>
     <circle cx="640" cy="315" r="4" class="city"/><text x="652" y="311" class="p-label">一大国</text>
     <circle cx="670" cy="350" r="4" class="city"/><text x="658" y="346" text-anchor="end" class="p-label">末卢</text>
     <circle cx="705" cy="380" r="4" class="city"/><text x="717" y="376" class="p-label">伊都</text>

@@ -50,7 +50,7 @@
     <text x="560" y="466" class="army-label txt-red">曹操渡渭</text>
 
     <!-- 马超、韩遂 -->
-    <circle cx="512" cy="302" r="4.8" class="dot-blue"/><text x="482" y="296" text-anchor="end" class="city-label">马超营</text>
+    <circle cx="512" cy="302" r="4.8" class="dot-blue"/><text x="424" y="298" text-anchor="end" class="city-label">马超营</text>
     <circle cx="570" cy="288" r="4.8" class="dot-blue"/><text x="582" y="283" class="city-label">韩遂营</text>
     <path d="M516 300 H566" class="route-blue route-dash"/>
     <text x="520" y="250" text-anchor="middle" class="army-label txt-blue">离间马韩</text>

@@ -2,7 +2,7 @@
 
 制度 · 地理 · 人物 · 大事（146—280）。单文件离线 HTML 手册，双用途：**历史学习资料**与**三国同人写作核查**。
 
-当前版本：初稿 v0.72（以 outline.json 为准）
+当前版本：初稿 v0.73（以 outline.json 为准）
 
 - 12 个板块 68 节（11 卷正编＋附卷）：通览、前史、官制爵位、地理交通、军事、人物谱系、经济社会、文化思想科技、民族边疆、礼制法制外交、史料辨误、大事年表。
 - 903 条结构化条目，每条带出处；关键条目附史书原文折叠块与异说标注。
@@ -23,22 +23,24 @@
 node build.mjs
 ```
 
-Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.html`（约 2.9 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。引文核对脚本需先 `npm install`（opencc-js），见「审查·引文核对」。
+Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.html`（约 3.0 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。引文核对脚本需先 `npm install`（opencc-js），见「审查·引文核对」。
 
 ## 审查
 
 只查内部一致性（结构、互引、名录、年份、声明），不核史实；明细写入 `.cache/`（不入库）。
 
 ```bash
-npm run verify                        # 一键：构建 → 一致性 → 引文映射 → 结构契约 → 移动端，任一步失败即停
+npm run verify                        # 一键：构建 → 一致性 → 引文映射 → 结构契约 → 移动端 → 多视口，任一步失败即停
 node scripts/audit-consistency.mjs    # 可单独运行
 node scripts/audit-refs.mjs
 node scripts/b4-verify.mjs
+node scripts/fig-audit.mjs            # 配图测量（越界/重叠/遮挡/字号/对比度，明暗双主题），需本机 Chrome
+node test/viewport-check.mjs          # 四档视口回归（390/768/1280/1440），需本机 Chrome
 ```
 
-audit-consistency 在 F 硬性失败非空时、b4-verify 在任一检查 FAIL 时、audit-refs 在映射表不一致时，均以退出码 1 结束。b4-verify 与 mobile-check 读取 dist 产物，需先构建（verify 已含构建）；mobile-check 还需本机 Chrome。
+audit-consistency 在 F 硬性失败非空时、b4-verify 在任一检查 FAIL 时、audit-refs 在映射表不一致时，均以退出码 1 结束。b4-verify、mobile-check、viewport-check 读取 dist 产物，需先构建（verify 已含构建）；mobile-check 与 viewport-check 还需本机 Chrome。
 
-`main` 推送与 PR 由 `.github/workflows/verify.yml` 在 Node 18 与 24 两个版本上跑 `npm ci` → 构建 → 一致性 → 引文映射 → 结构契约 → 引文核对（不含需本机 Chrome 的 mobile-check）；`.npmrc` 的 `engine-strict=true` 让 `package.json` 的 `engines.node >= 18` 在安装时硬生效而非仅告警。
+`main` 推送与 PR 由 `.github/workflows/verify.yml` 在 Node 18 与 24 两个版本上跑 `npm ci` → 构建 → 一致性 → 引文映射 → 结构契约 → 引文核对（不含需本机 Chrome 的 mobile-check 与 viewport-check）；`.npmrc` 的 `engine-strict=true` 让 `package.json` 的 `engines.node >= 18` 在安装时硬生效而非仅告警。
 
 ### 引文核对
 

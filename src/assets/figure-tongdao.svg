@@ -24,6 +24,8 @@
       .bmap .node { fill: var(--ink); }
       .bmap .node.key { fill: var(--cinnabar); }
       .bmap .nlabel { font-family: var(--serif); font-size: 13.5px; fill: var(--ink); }
+      .bmap .river { font-size: 12px; letter-spacing: .2em; }
+      .bmap .river.sm { font-size: 11.5px; letter-spacing: .14em; }
       .bmap .nlabel.key { font-weight: 600; fill: var(--cinnabar-dark); }
       .bmap .r1 { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 3; stroke-linecap: round; marker-end: url(#r1); }
       .bmap .r2 { fill: none; stroke: var(--gold-line, #8A6A30); stroke-width: 3; stroke-linecap: round; marker-end: url(#r2); }
@@ -89,13 +91,13 @@
 
     <!-- 水道 -->
     <path d="M80 190 C180 170 250 205 330 220 C420 240 480 185 560 200 C650 215 710 190 790 215" class="river"/>
-    <text x="120" y="176" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:12px;letter-spacing:.2em">黄　河</text>
+    <text x="120" y="176" class="nlabel river halo" fill="var(--fig-water, #42708C)">黄　河</text>
     <path d="M560 468 C620 476 690 466 780 460" class="river" opacity=".35"/>
-    <text x="726" y="462" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:11.5px;letter-spacing:.14em">淮</text>
+    <text x="726" y="462" class="nlabel river sm halo" fill="var(--fig-water, #42708C)">淮</text>
     <path d="M300 602 C360 596 382 594 400 592 C450 585 505 570 545 562 C615 556 665 560 700 565 C740 562 768 532 790 505" class="river" opacity=".55"/>
-    <text x="585" y="545" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:12px;letter-spacing:.2em">长　江</text>
+    <text x="585" y="545" class="nlabel river halo" fill="var(--fig-water, #42708C)">长　江</text>
     <path d="M235 432 C320 470 400 520 455 552 C485 558 515 562 545 562" class="river" opacity=".35"/>
-    <text x="392" y="512" class="nlabel halo" fill="var(--fig-water, #42708C)" style="font-size:11.5px">汉水</text>
+    <text x="392" y="512" class="nlabel river sm halo" fill="var(--fig-water, #42708C)">汉水</text>
 
     <!-- ① 东西两京道 -->
     <path d="M315 300 L303 320 L320 334 L350 345 L372 360 L388 368 L445 395 L665 395" class="r1"/>
@@ -232,7 +234,7 @@
       <text x="936" y="678" class="lg-text">山脊示意</text>
     </g>
 
-    <text x="40" y="786" class="note">要县关隘共 78 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
+    <text x="40" y="786" class="note">要县关隘共 89 处，本图只标干线节点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
     <text x="40" y="808" class="note">秦岭五道、太行八陉的逐条说明见本节正文；山不是背景，是通道成形的理由。</text>
     <text x="40" y="830" class="note">线是路，不是边界；点只表位置，不表规模；山脊只表走向，不是等高线，也不代替州界。示意，不按比例。</text>
   </g>
