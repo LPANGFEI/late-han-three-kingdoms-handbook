@@ -70,7 +70,7 @@
   --m11: #BAB2CA; --m11-line: #6C6482;
   --m12: #B6D0D2; --m12-line: #647F81;
   --m13: #D2BBA7; --m13-line: #85705C;
-  --map-sea: #E8EDEE; --map-land: #F4F0E6; --map-coast: #6D7774; --map-border: #7C7466;
+  --map-sea: #F4F6F6; --map-land: #F6F4EE; --map-coast: #A9B1AD; --map-border: #8C8474; --map-lake: #DCE9EF;
   --on-badge: #FFF8F2;
   --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
   --display: "KaiTi", "STKaiti", "FZKai-Z03", "Noto Serif CJK SC", serif;
@@ -152,11 +152,11 @@ html[data-theme="dark"] {
   --m11: #7D759B; --m11-line: #C6BFE0;
   --m12: #6F9395; --m12-line: #B4D6D8;
   --m13: #96755F; --m13-line: #DCBBA6;
-  --map-sea: #0E1518; --map-land: #1A201C; --map-coast: #7E8C86; --map-border: #A3ADA6;
+  --map-sea: #0E1518; --map-land: #1A201C; --map-coast: #5E6A66; --map-border: #8E9893; --map-lake: #1B2A32;
   --on-badge: #121613;
 }
 
-html[data-theme="dark"] figure .terrain { filter: brightness(.42) saturate(.55) contrast(1.06); }
+html[data-theme="dark"] figure .terrain { filter: brightness(.29) saturate(.5) contrast(1.3); }
 
 /* ============ 基础 ============ */
 * { box-sizing: border-box; }
@@ -666,7 +666,7 @@ body.nav-open { overflow: hidden; }
     --m9: #D9C6A3; --m9-line: #8C7752; --m10: #AFC7B2; --m10-line: #617C65;
     --m11: #BAB2CA; --m11-line: #6C6482; --m12: #B6D0D2; --m12-line: #647F81;
     --m13: #D2BBA7; --m13-line: #85705C;
-  --map-sea: #E8EDEE; --map-land: #F4F0E6; --map-coast: #6D7774; --map-border: #7C7466;
+  --map-sea: #F4F6F6; --map-land: #F6F4EE; --map-coast: #A9B1AD; --map-border: #8C8474; --map-lake: #DCE9EF;
   --on-badge: #FFF8F2;
   }
   .topbar, .sidebar, .search-pop, .totop, .menu-btn, .filters, #scrim { display: none !important; }
