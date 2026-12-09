@@ -1,0 +1,69 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="濮阳之战示意图：194 年陈宫、张邈迎吕布入兖，曹操回军攻濮阳，相持百余日">
+  <defs>
+    <marker id="py-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="py-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#py-red); }
+      .bmap .route-blue { marker-end: url(#py-blue); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">濮阳之战</text>
+    <text x="44" y="80" class="b-sub">公元 194 年 · 陈宫、张邈迎吕布入兖，曹操回军攻濮阳，相持百余日</text>
+
+    <!-- 黄河 -->
+    <path d="M30 125 C300 148 600 118 1010 138" class="water"/>
+    <text x="760" y="112" class="b-sub" fill="var(--fig-water, #42708C)">黄　河</text>
+
+    <!-- 泰山 -->
+    <path d="M890 212 L915 182 L940 214 L965 184 L990 216" class="mtn"/>
+    <text x="940" y="172" class="b-sub">泰　山</text>
+
+    <!-- 曹操回军 -->
+    <path d="M900 500 C780 460 660 400 582 240" class="route-red"/>
+    <text x="640" y="490" class="army-label txt-red" text-anchor="end">曹操自徐州回军</text>
+    <text x="600" y="337" class="b-sub txt-red">吕布不据东平、不断亢父泰山之道</text>
+
+    <!-- 吕布入兖 -->
+    <path d="M492 392 C520 330 545 280 558 232" class="route-blue"/>
+    <text x="470" y="342" class="army-label txt-blue" text-anchor="end">陈宫、张邈迎吕布入兖</text>
+
+    <!-- 攻鄄城不下 -->
+    <path d="M550 210 C480 198 420 192 372 188" class="route-blue route-dash"/>
+    <text x="430" y="175" class="b-sub txt-blue">攻鄄城不下</text>
+
+    <!-- 城邑 -->
+    <circle cx="560" cy="215" r="5.2" class="city-key"/><text x="572" y="220" class="city-label key">濮阳</text>
+    <text x="572" y="238" class="city-small">吕布西屯</text>
+    <text x="572" y="256" class="city-small">相守百余日，蝗灾粮尽各退</text>
+    <circle cx="360" cy="185" r="4.2" class="city"/><text x="348" y="190" class="city-label" text-anchor="end">鄄城</text>
+    <text x="348" y="208" class="city-small" text-anchor="end">荀彧、程昱固守</text>
+    <circle cx="250" cy="235" r="4.2" class="city"/><text x="238" y="240" class="city-label" text-anchor="end">范</text>
+    <circle cx="180" cy="275" r="4.2" class="city"/><text x="168" y="280" class="city-label" text-anchor="end">东阿</text>
+    <circle cx="770" cy="200" r="4.2" class="city"/><text x="782" y="205" class="city-label">东平</text>
+    <text x="782" y="222" class="city-small">要道未断</text>
+    <circle cx="850" cy="300" r="4.2" class="city"/><text x="862" y="305" class="city-label">亢父</text>
+    <circle cx="480" cy="400" r="4.2" class="city"/><text x="492" y="405" class="city-label">陈留</text>
+    <text x="492" y="422" class="city-small">张邈迎吕布</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red"/>
+      <text x="46" y="22" class="b-legend">曹军回军</text>
+      <line x1="160" y1="18" x2="196" y2="18" class="route-blue"/>
+      <text x="206" y="22" class="b-legend">吕布军</text>
+      <line x1="300" y1="18" x2="336" y2="18" class="route-blue route-dash"/>
+      <text x="346" y="22" class="b-legend">进攻受挫</text>
+      <circle cx="450" cy="18" r="5" class="city-key"/>
+      <text x="462" y="22" class="b-legend">濮阳</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。鄄城、范、东阿三城与濮阳的相对位置取大势。</text>
+  </g>
+</svg>

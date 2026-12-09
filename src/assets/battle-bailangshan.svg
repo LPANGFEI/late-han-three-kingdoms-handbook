@@ -1,0 +1,84 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="白狼山之战示意图：207 年曹操轻兵出卢龙塞，登白狼山破乌桓蹋顿">
+  <defs>
+    <marker id="bl-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="bl-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <marker id="bl-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink-faint, #6A706B)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#bl-red); }
+      .bmap .route-blue { marker-end: url(#bl-blue); }
+      .bmap .route-gray { fill: none; stroke: var(--ink-faint, #6A706B); stroke-width: 2.2; stroke-dasharray: 7 5; marker-end: url(#bl-gray); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">白狼山之战</text>
+    <text x="44" y="80" class="b-sub">公元 207 年 · 曹操弃傍海道、轻兵出卢龙塞，登白狼山破乌桓蹋顿</text>
+
+    <!-- 山 -->
+    <path d="M300 330 L325 300 L350 330 L375 302 L395 328" class="mtn"/>
+    <text x="296" y="292" class="b-sub">燕　山</text>
+    <path d="M598 252 L618 226 L638 252" class="mtn"/>
+
+    <!-- 易水 -->
+    <path d="M30 518 C120 506 200 518 270 538" class="water2"/>
+    <text x="60" y="504" class="b-sub" fill="var(--fig-water, #42708C)">易水</text>
+
+    <!-- 曹军轻兵 -->
+    <path d="M152 462 C195 450 230 440 262 432" class="route-red"/>
+    <path d="M278 425 C320 400 360 372 392 350" class="route-red"/>
+    <path d="M410 338 C480 305 560 278 630 266" class="route-red"/>
+    <text x="330" y="395" class="army-label txt-red" text-anchor="end">轻兵出卢龙塞</text>
+
+    <!-- 张辽先锋 -->
+    <path d="M652 258 C700 242 730 228 752 214" class="route-red route-dash"/>
+    <text x="560" y="332" class="b-sub txt-red">张辽先锋纵击</text>
+
+    <!-- 乌桓 -->
+    <path d="M750 208 C720 228 690 245 655 258" class="route-blue"/>
+    <text x="690" y="187" class="b-sub txt-blue" text-anchor="end">蹋顿主力</text>
+
+    <!-- 弃道与奔亡 -->
+    <path d="M282 438 C400 480 560 455 700 340 C740 300 755 245 758 214" class="route-gray"/>
+    <text x="520" y="478" class="b-sub" fill="var(--ink-faint, #6A706B)">傍海道（弃）</text>
+    <path d="M772 198 C830 178 880 162 920 154" class="route-gray"/>
+    <text x="790" y="150" class="b-sub" fill="var(--ink-faint, #6A706B)">袁尚、袁熙奔辽东</text>
+
+    <!-- 城邑 -->
+    <circle cx="140" cy="470" r="4.2" class="city"/><text x="152" y="475" class="city-label">蓟</text>
+    <text x="152" y="492" class="city-small">幽州治所</text>
+    <circle cx="270" cy="430" r="4.2" class="city"/><text x="282" y="435" class="city-label">无终</text>
+    <circle cx="400" cy="345" r="5" class="city-key"/><text x="412" y="350" class="city-label key">卢龙塞</text>
+    <text x="412" y="368" class="city-small">出塞 · 田畴向导</text>
+    <circle cx="640" cy="265" r="5.2" class="city-key"/><text x="652" y="270" class="city-label key">白狼山</text>
+    <text x="652" y="288" class="city-small">八月登高望敌阵不整</text>
+    <text x="652" y="306" class="city-small">斩蹋顿，降者二十余万口</text>
+    <circle cx="760" cy="200" r="4.2" class="city"/><text x="772" y="205" class="city-label">柳城</text>
+    <text x="772" y="222" class="city-small">乌桓蹋顿</text>
+    <circle cx="930" cy="150" r="4.2" class="city"/><text x="942" y="155" class="city-label">襄平</text>
+    <text x="942" y="172" class="city-small">辽东公孙康</text>
+    <text x="190" y="534" class="city-small">十一月还至易水</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red"/>
+      <text x="46" y="22" class="b-legend">曹军</text>
+      <line x1="130" y1="18" x2="166" y2="18" class="route-red route-dash"/>
+      <text x="176" y="22" class="b-legend">张辽先锋</text>
+      <line x1="290" y1="18" x2="326" y2="18" class="route-blue"/>
+      <text x="336" y="22" class="b-legend">乌桓</text>
+      <line x1="420" y1="18" x2="456" y2="18" class="route-gray"/>
+      <text x="466" y="22" class="b-legend">弃道／奔亡</text>
+      <circle cx="590" cy="18" r="5" class="city-key"/>
+      <text x="602" y="22" class="b-legend">决战地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。年份从《武帝纪》，异说见 11.4。</text>
+  </g>
+</svg>

@@ -77,7 +77,7 @@
       <text x="434" y="152" class="rname">太行</text>
 
       <path class="ridge" d="M212 338 L220 330 L228 338 L236 330 L244 339 L252 331 L260 340 L268 332 L276 340 L284 332 L292 340 L300 332 L310 339"/>
-      <text x="250" y="322" class="rname" text-anchor="middle">秦岭</text>
+      <text x="250" y="312" class="rname" text-anchor="middle">秦岭</text>
 
       <path class="ridge" d="M210 292 L202 302 L210 312 L200 322 L208 332 L200 342 L206 352"/>
       <text x="190" y="334" class="rname" text-anchor="end">陇山</text>

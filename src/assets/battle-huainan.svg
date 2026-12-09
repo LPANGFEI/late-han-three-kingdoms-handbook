@@ -1,0 +1,93 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="淮南三叛示意图：251 王凌、255 毌丘俭与文钦、257—258 诸葛诞三次举兵，皆被司马氏各个击破">
+  <defs>
+    <marker id="hn-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="hn-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <marker id="hn-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade, #4E7A63)"/>
+    </marker>
+    <marker id="hn-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--gold, #9A7B2F)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#hn-red); }
+      .bmap .route-blue { marker-end: url(#hn-blue); }
+      .bmap .route-green { marker-end: url(#hn-green); }
+      .bmap .route-gold { marker-end: url(#hn-gold); }
+      .bmap .siege-blue { fill: none; stroke: var(--fig-blue, #3F5F7D); stroke-width: 2.2; stroke-dasharray: 7 5; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">淮南三叛</text>
+    <text x="44" y="80" class="b-sub">公元 251、255、257—258 年 · 淮南三次举兵，皆被司马氏各个击破</text>
+
+    <!-- 淮水 -->
+    <path d="M30 350 C300 365 600 340 1010 360" class="water"/>
+    <text x="120" y="340" class="b-sub" fill="var(--fig-water, #42708C)">淮　水</text>
+
+    <!-- 251 王凌 -->
+    <path d="M535 422 C500 390 465 350 440 310" class="route-red"/>
+    <text x="500" y="380" class="army-label txt-red" text-anchor="end">251 王凌举兵</text>
+    <path d="M425 292 C340 250 240 215 142 195" class="route-red route-dash"/>
+    <text x="180" y="237" class="b-sub txt-red">谋立曹彪都许昌</text>
+    <path d="M82 105 C150 160 230 220 300 262" class="route-blue"/>
+    <path d="M320 272 C360 285 395 295 420 300" class="route-blue"/>
+    <text x="180" y="130" class="army-label txt-blue">司马懿水军</text>
+
+    <!-- 255 毌丘俭、文钦 -->
+    <path d="M525 420 C480 380 450 340 435 315" class="route-green"/>
+    <text x="240" y="410" class="army-label txt-green">255 毌丘俭、文钦渡淮</text>
+    <path d="M272 152 C320 150 370 155 410 160" class="route-blue"/>
+    <path d="M428 172 C520 250 620 380 692 462" class="route-green route-dash"/>
+    <text x="600" y="300" class="b-sub txt-green">文钦夜袭败走</text>
+    <path d="M712 475 C780 490 850 500 912 503" class="route-green route-dash"/>
+
+    <!-- 257—258 诸葛诞 -->
+    <circle cx="540" cy="430" r="34" class="siege-blue"/>
+    <text x="585" y="400" class="b-sub txt-blue">司马昭二十六万围城</text>
+    <path d="M915 490 C820 460 700 440 585 425" class="route-gold route-dash"/>
+    <text x="700" y="432" class="b-sub txt-gold">257—258 吴军屡援不进</text>
+
+    <!-- 城邑 -->
+    <circle cx="70" cy="95" r="4.2" class="city"/><text x="82" y="100" class="city-label">洛阳</text>
+    <circle cx="130" cy="190" r="4.2" class="city"/><text x="142" y="195" class="city-label">许昌</text>
+    <text x="142" y="212" class="city-small">251 谋立曹彪都此</text>
+    <circle cx="260" cy="150" r="4.2" class="city"/><text x="272" y="155" class="city-label">汝阳</text>
+    <text x="272" y="172" class="city-small">255 司马师屯军</text>
+    <circle cx="420" cy="160" r="4.2" class="city"/><text x="432" y="165" class="city-label">乐嘉</text>
+    <text x="432" y="182" class="city-small">邓艾诱文钦</text>
+    <circle cx="310" cy="270" r="4.2" class="city"/><text x="298" y="275" class="city-label" text-anchor="end">百尺</text>
+    <text x="298" y="292" class="city-small" text-anchor="end">司马懿水军掩至</text>
+    <circle cx="430" cy="300" r="4.2" class="city"/><text x="442" y="305" class="city-label">项</text>
+    <text x="442" y="322" class="city-small">王凌出降 · 饮药死</text>
+    <circle cx="540" cy="430" r="5.2" class="city-key"/><text x="552" y="435" class="city-label key">寿春</text>
+    <text x="552" y="452" class="city-small">淮南重镇</text>
+    <text x="525" y="455" class="city-small txt-gold" text-anchor="end">257 诸葛诞据城</text>
+    <text x="525" y="473" class="city-small txt-gold" text-anchor="end">258 二月城破</text>
+    <circle cx="700" cy="470" r="4.2" class="city"/><text x="712" y="475" class="city-label">慎县</text>
+    <text x="712" y="492" class="city-small">毌丘俭被杀</text>
+    <circle cx="920" cy="500" r="4.2" class="city"/><text x="932" y="505" class="city-label">吴</text>
+    <text x="932" y="522" class="city-small">文钦奔吴 · 吴援不进</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue"/>
+      <text x="46" y="22" class="b-legend">司马氏军</text>
+      <line x1="130" y1="18" x2="166" y2="18" class="route-red"/>
+      <text x="176" y="22" class="b-legend">251 王凌</text>
+      <line x1="260" y1="18" x2="296" y2="18" class="route-green"/>
+      <text x="306" y="22" class="b-legend">255 毌丘俭、文钦</text>
+      <line x1="440" y1="18" x2="476" y2="18" class="route-gold"/>
+      <text x="486" y="22" class="b-legend">257 诸葛诞</text>
+      <line x1="590" y1="18" x2="626" y2="18" class="siege-blue"/>
+      <text x="636" y="22" class="b-legend">围城</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。三役分色，路线只表进退大势。</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="宛城之战示意图：197 年张绣降而复反，夜袭曹营，典韦、曹昂、曹安民战死">
+  <defs>
+    <marker id="wc-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="wc-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#wc-red); }
+      .bmap .route-blue { marker-end: url(#wc-blue); }
+      .bmap .camp { fill: none; stroke: var(--ink-soft, #4A4F4B); stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">宛城之战</text>
+    <text x="44" y="80" class="b-sub">公元 197 年 · 张绣降而复反，夜袭曹营；典韦、曹昂、曹安民战死</text>
+
+    <!-- 淯水 -->
+    <path d="M560 60 C545 180 525 300 505 420 C495 480 485 515 475 545" class="water"/>
+    <text x="572" y="130" class="b-sub" fill="var(--fig-water, #42708C)">淯　水</text>
+
+    <!-- 张绣夜袭 -->
+    <path d="M420 218 C380 262 340 300 312 330" class="route-blue"/>
+    <text x="432" y="292" class="army-label txt-blue">张绣夜袭</text>
+
+    <!-- 曹操脱险 -->
+    <path d="M312 352 C380 385 450 405 500 405" class="route-red route-dash"/>
+    <text x="530" y="432" class="b-sub txt-red">曹操中流矢，乘绝影得脱</text>
+
+    <!-- 曹营 -->
+    <rect x="286" y="326" width="28" height="28" rx="3" class="camp"/>
+    <text x="272" y="340" class="city-label" text-anchor="end">曹营</text>
+    <text x="272" y="358" class="city-small" text-anchor="end">典韦守营门力战死</text>
+    <text x="272" y="376" class="city-small" text-anchor="end">曹昂、曹安民遇害</text>
+
+    <!-- 城邑 -->
+    <circle cx="430" cy="200" r="5.2" class="city-key"/><text x="442" y="205" class="city-label key">宛</text>
+    <text x="442" y="223" class="city-small">南阳郡治 · 张绣据守</text>
+    <circle cx="420" cy="490" r="4.2" class="city"/><text x="432" y="495" class="city-label">穰</text>
+    <text x="432" y="512" class="city-small">张绣退保</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue"/>
+      <text x="46" y="22" class="b-legend">张绣军夜袭</text>
+      <line x1="170" y1="18" x2="206" y2="18" class="route-red route-dash"/>
+      <text x="216" y="22" class="b-legend">曹操脱险</text>
+      <rect x="330" y="10" width="16" height="16" rx="2" class="camp"/>
+      <text x="354" y="22" class="b-legend">营垒</text>
+      <circle cx="430" cy="18" r="5" class="city-key"/>
+      <text x="442" y="22" class="b-legend">宛城</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。曹营位置与脱险路线为示意，史载「公得马走」，未明渡水处。</text>
+  </g>
+</svg>

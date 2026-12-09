@@ -18,14 +18,14 @@ check("条目903", entries.length === 903, String(entries.length));
 let figs = 0;
 for (const v of outline.volumes) for (const s of v.sections) { if (s.svg) figs++; if (s.svg2) figs++; }
 for (const e of entries) if (e.svg) figs++;
-check("图38", figs === 38, String(figs));
+check("图49", figs === 49, String(figs));
 const figNos = [];
 for (const v of outline.volumes) for (const s of v.sections) { if (s.figNo) figNos.push(s.figNo); if (s.figNo2) figNos.push(s.figNo2); }
 for (const e of entries) if (e.figNo) figNos.push(e.figNo);
-check("图号1—38唯一", figNos.length === 38 && new Set(figNos).size === 38 && Math.min(...figNos) === 1 && Math.max(...figNos) === 38, figNos.sort((a, b) => a - b).join(","));
-check("图锚点38", (html.match(/id="fig-\d+"/g) || []).length === 38, String((html.match(/id="fig-\d+"/g) || []).length));
+check("图号1—49唯一", figNos.length === 49 && new Set(figNos).size === 49 && Math.min(...figNos) === 1 && Math.max(...figNos) === 49, figNos.sort((a, b) => a - b).join(","));
+check("图锚点49", (html.match(/id="fig-\d+"/g) || []).length === 49, String((html.match(/id="fig-\d+"/g) || []).length));
 const v13 = fs.readFileSync("src/content/v01-3.md", "utf8");
-check("1.3图链接38", (v13.match(/\]\(#fig-\d+\)/g) || []).length === 38, String((v13.match(/\]\(#fig-\d+\)/g) || []).length));
+check("1.3图链接49", (v13.match(/\]\(#fig-\d+\)/g) || []).length === 49, String((v13.match(/\]\(#fig-\d+\)/g) || []).length));
 const idxM = html.match(/<script id="search-data" type="application\/json">([\s\S]*?)<\/script>/);
 const searchIdx = idxM ? JSON.parse(idxM[1]) : [];
 check("索引1048", searchIdx.length === 1048, String(searchIdx.length));

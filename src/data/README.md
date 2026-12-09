@@ -2,14 +2,14 @@
 
 构建脚本 `build.mjs` 自动加载本目录全部 `*.json`，**除 `outline.json` 与 `core-roster.json` 外，每个文件都必须是条目数组**。新增文件即自动入库，无需注册；但请同步更新下方映射表。
 
-- `outline.json`：全书目录（卷 → 节），含 `version`、每节 `kind`（prose / entries / figure / figure-pending）、`file`（正文 md）、`after`（附表 md）、`svg` 等。
+- `outline.json`：全书目录（卷 → 节），含 `version`、每节 `kind`（prose / entries / figure / figure-pending）、`file`（正文 md）、`after`（附表 md）、`svg` / `svg2` 与 `figNo` / `figNo2`、`caption` / `caption2`、`disclaim` / `disclaim2` 等。
 - `core-roster.json`：6.6 核心名单数据（对象，非条目数组），按阵营分组。
 
 ## 条目字段
 
 必需：`id`（全局唯一）、`type`（office / place / person / event / card）、`volume`、`section`、`order`（数字）、`title`、`lede`、`points`、`source`、`depth`。
 
-可选：`titleFull`、`aliases`、`kind`（类目标签）、`group`（小标题分组）、`svg` + `caption`、`yanyi`（演义差异行）、`caveats`（⚠ 注）、`quote`（原文折叠）、`related`（相关条目 id）。
+可选：`titleFull`、`aliases`、`kind`（类目标签）、`group`（小标题分组）、`svg` + `figNo` + `caption`（条目配图，figNo 即全书图号，须与 1.3 目录一致）、`yanyi`（演义差异行）、`caveats`（⚠ 注）、`quote`（原文折叠）、`related`（相关条目 id）。
 
 ## order 与 group 规则
 

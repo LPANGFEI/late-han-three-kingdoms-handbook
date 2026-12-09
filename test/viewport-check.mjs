@@ -1,4 +1,4 @@
-// 多视口配图回归：页面无横向溢出、38 图均有渲染尺寸、图注不被裁
+// 多视口配图回归：页面无横向溢出、49 图均有渲染尺寸、图注不被裁
 import { spawn } from "node:child_process";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -42,7 +42,7 @@ for (const [w, h, mobile] of VIEWPORTS) {
   check(`${w}×${h} 页面无横向溢出`, d.sw <= d.iw + 2, `scrollWidth=${d.sw} innerWidth=${d.iw}`);
   const figs = JSON.parse(await ev(`JSON.stringify(Array.prototype.map.call(document.querySelectorAll('figure.fig'), function(f,i){ var s=f.querySelector('.canvas svg'); var b=s?s.getBoundingClientRect():null; var c=f.querySelector('figcaption'); var cb=c?c.getBoundingClientRect():null; return {i:i, w:b?Math.round(b.width):0, h:b?Math.round(b.height):0, capH:cb?Math.round(cb.height):0}; }))`));
   const zero = figs.filter((f) => !f.w || !f.h);
-  check(`${w}×${h} 38 图均有渲染尺寸`, figs.length === 38 && zero.length === 0, `figs=${figs.length} zero=${zero.length}`);
+  check(`${w}×${h} 49 图均有渲染尺寸`, figs.length === 49 && zero.length === 0, `figs=${figs.length} zero=${zero.length}`);
   const noCap = figs.filter((f) => !f.capH);
   check(`${w}×${h} 图注未被裁`, noCap.length === 0, `noCaption=${noCap.length}`);
 }

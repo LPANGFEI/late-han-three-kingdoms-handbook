@@ -16,7 +16,7 @@
     <!-- 山川 -->
     <path d="M380 145 L420 110 L460 150 L500 115 L540 155 L580 120" class="mtn"/>
     <path d="M400 170 L440 135 L480 175 L520 140 L560 180" class="mtn" opacity=".45"/>
-    <text x="405" y="200" class="b-sub">秦　岭</text>
+    <text x="405" y="192" class="b-sub">秦　岭</text>
     <path d="M250 330 L290 300 L330 340 L370 305 L410 345" class="mtn" opacity=".5"/>
     <text x="260" y="370" class="b-sub">岷山</text>
     <path d="M330 390 L370 360 L410 400 L450 365" class="mtn" opacity=".45"/>

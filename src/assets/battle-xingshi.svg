@@ -1,0 +1,77 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="兴势之战示意图：244 年曹爽自骆谷入蜀，王平据兴势拒险，费祎继至，魏军粮尽而退">
+  <defs>
+    <marker id="xs-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="xs-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <marker id="xs-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--ink-faint, #6A706B)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#xs-red); }
+      .bmap .route-blue { marker-end: url(#xs-blue); }
+      .bmap .route-gray { fill: none; stroke: var(--ink-faint, #6A706B); stroke-width: 2.2; stroke-dasharray: 7 5; marker-end: url(#xs-gray); }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">兴势之战</text>
+    <text x="44" y="80" class="b-sub">公元 244 年 · 曹爽伐蜀，王平据兴势拒险，费祎继至，魏军粮尽而退</text>
+
+    <!-- 谷道两侧山 -->
+    <path d="M300 252 L325 220 L350 252 L375 222 L400 254" class="mtn"/>
+    <text x="300" y="278" class="b-sub">秦　岭</text>
+    <path d="M520 275 L545 243 L570 275 L595 247 L620 277" class="mtn"/>
+
+    <!-- 魏军入谷 -->
+    <path d="M312 128 C350 140 390 148 420 158" class="route-blue"/>
+    <path d="M440 172 C455 230 465 280 468 330" class="route-blue"/>
+    <text x="480" y="215" class="army-label txt-blue">曹爽步骑十余万</text>
+    <path d="M478 325 C495 260 485 210 452 172" class="route-gray"/>
+    <text x="490" y="320" class="b-sub" fill="var(--ink-faint, #6A706B)">粮尽退还</text>
+
+    <!-- 蜀军 -->
+    <path d="M478 492 C476 440 472 390 470 350" class="route-red"/>
+    <path d="M490 492 C540 450 590 400 632 342" class="route-red route-dash"/>
+    <path d="M212 505 C280 498 350 495 468 500" class="route-red"/>
+    <text x="230" y="480" class="army-label txt-red">费祎自成都继至</text>
+
+    <!-- 城邑 -->
+    <circle cx="300" cy="118" r="4.2" class="city"/><text x="312" y="123" class="city-label">长安</text>
+    <text x="312" y="140" class="city-small">魏都</text>
+    <circle cx="430" cy="160" r="5" class="city-key"/><text x="442" y="165" class="city-label key">骆谷</text>
+    <text x="442" y="182" class="city-small">傥骆道北口</text>
+    <circle cx="470" cy="340" r="5.2" class="city-key"/><text x="482" y="345" class="city-label key">兴势</text>
+    <text x="482" y="362" class="city-small">王平遣刘敏据险</text>
+    <circle cx="640" cy="330" r="4.2" class="city"/><text x="652" y="335" class="city-label">黄金城</text>
+    <text x="652" y="352" class="city-small">王平预设分兵下临</text>
+    <circle cx="420" cy="430" r="4.2" class="city"/><text x="408" y="435" class="city-label" text-anchor="end">汉城</text>
+    <circle cx="560" cy="440" r="4.2" class="city"/><text x="572" y="445" class="city-label">乐城</text>
+    <text x="430" y="468" class="city-small">诸将欲固守汉、乐二城（未采）</text>
+    <circle cx="480" cy="500" r="5" class="city-key"/><text x="492" y="505" class="city-label key">汉中</text>
+    <text x="492" y="522" class="city-small">王平后拒</text>
+    <circle cx="200" cy="510" r="4.2" class="city"/><text x="212" y="515" class="city-label">成都</text>
+    <text x="212" y="532" class="city-small">费祎继至</text>
+    <text x="600" y="472" class="city-small">邓芝在东</text>
+    <text x="380" y="530" class="city-small">马忠在南</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue"/>
+      <text x="46" y="22" class="b-legend">魏军</text>
+      <line x1="130" y1="18" x2="166" y2="18" class="route-red"/>
+      <text x="176" y="22" class="b-legend">蜀军</text>
+      <line x1="260" y1="18" x2="296" y2="18" class="route-red route-dash"/>
+      <text x="306" y="22" class="b-legend">分兵预案</text>
+      <line x1="410" y1="18" x2="446" y2="18" class="route-gray"/>
+      <text x="456" y="22" class="b-legend">撤退</text>
+      <circle cx="530" cy="18" r="5" class="city-key"/>
+      <text x="542" y="22" class="b-legend">要地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。兴势在傥骆道南口；兵力为史载概数。</text>
+  </g>
+</svg>

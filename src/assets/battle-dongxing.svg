@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="东兴之战示意图：252 年诸葛恪修东兴堤，魏军七万来攻，吴军雪夜突袭，魏军争渡浮桥">
+  <defs>
+    <marker id="dx-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="dx-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#dx-red); }
+      .bmap .route-blue { marker-end: url(#dx-blue); }
+      .bmap .lake { fill: var(--fig-water, #42708C); fill-opacity: .16; stroke: var(--fig-water, #42708C); stroke-width: 1.4; }
+      .bmap .dike { stroke: var(--ink-soft, #4A4F4B); stroke-width: 5; stroke-linecap: round; }
+      .bmap .pontoon { stroke: var(--fig-blue, #3F5F7D); stroke-width: 3; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">东兴之战</text>
+    <text x="44" y="80" class="b-sub">公元 252 年 · 诸葛恪修东兴堤，魏军七万来攻，吴军雪夜突袭破敌</text>
+
+    <!-- 巢湖与濡须水 -->
+    <ellipse cx="300" cy="150" rx="110" ry="60" class="lake"/>
+    <text x="280" y="156" class="b-sub" fill="var(--fig-water, #42708C)">巢湖</text>
+    <path d="M320 210 C340 280 360 380 380 495" class="water2"/>
+    <path d="M30 500 C300 520 600 490 1010 510" class="water"/>
+    <text x="120" y="488" class="b-sub" fill="var(--fig-water, #42708C)">长　江</text>
+
+    <!-- 东兴堤与浮桥 -->
+    <path d="M280 330 L500 330" class="dike"/>
+    <text x="390" y="356" class="b-sub" text-anchor="middle">东兴堤</text>
+    <path d="M345 318 L435 318" class="pontoon"/>
+    <text x="390" y="306" class="b-sub txt-blue" text-anchor="middle">浮桥</text>
+
+    <!-- 魏军 -->
+    <path d="M110 215 C200 290 260 305 330 315" class="route-blue"/>
+    <text x="130" y="232" class="army-label txt-blue">胡遵、诸葛诞七万</text>
+    <path d="M352 316 C330 318 310 322 296 327" class="route-blue route-dash"/>
+    <path d="M428 316 C450 318 470 322 484 327" class="route-blue route-dash"/>
+    <text x="300" y="270" class="city-small">天寒雪，魏将会饮解甲</text>
+    <path d="M335 310 C260 292 180 282 122 272" class="route-blue route-dash"/>
+    <text x="130" y="312" class="b-sub txt-blue">争渡浮桥，桥坏溺死数万</text>
+
+    <!-- 吴军 -->
+    <path d="M850 462 C700 420 560 380 470 345" class="route-red"/>
+    <text x="620" y="455" class="army-label txt-red">诸葛恪四万晨夜赴救</text>
+    <path d="M400 348 C400 330 400 310 400 292" class="route-red route-dash"/>
+    <text x="440" y="288" class="b-sub txt-red">丁奉等前部鼓噪乱斫</text>
+
+    <!-- 城邑 -->
+    <circle cx="290" cy="330" r="5" class="city-key"/><text x="278" y="335" class="city-label key" text-anchor="end">左城</text>
+    <circle cx="490" cy="330" r="5" class="city-key"/><text x="502" y="335" class="city-label key">右城</text>
+    <circle cx="860" cy="470" r="4.2" class="city"/><text x="872" y="475" class="city-label">建业</text>
+    <text x="872" y="492" class="city-small">吴都</text>
+    <circle cx="100" cy="200" r="4.2" class="city"/><text x="112" y="205" class="city-label">寿春</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue"/>
+      <text x="46" y="22" class="b-legend">魏军</text>
+      <line x1="105" y1="18" x2="141" y2="18" class="route-red"/>
+      <text x="151" y="22" class="b-legend">吴军</text>
+      <line x1="210" y1="18" x2="246" y2="18" class="route-red route-dash"/>
+      <text x="256" y="22" class="b-legend">突袭</text>
+      <line x1="315" y1="18" x2="351" y2="18" class="route-blue route-dash"/>
+      <text x="361" y="22" class="b-legend">溃退</text>
+      <line x1="430" y1="18" x2="466" y2="18" class="dike"/>
+      <text x="476" y="22" class="b-legend">东兴堤</text>
+      <circle cx="545" cy="18" r="5" class="city-key"/>
+      <text x="557" y="22" class="b-legend">两城</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。「死者数万」出吴人记载，详见 5.6。</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="合肥新城之战示意图：233—234 年孙权、253 年诸葛恪两次攻合肥新城不克">
+  <defs>
+    <marker id="hx-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="hx-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <marker id="hx-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--jade, #4E7A63)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#hx-red); }
+      .bmap .route-blue { marker-end: url(#hx-blue); }
+      .bmap .route-green { marker-end: url(#hx-green); }
+      .bmap .lake { fill: var(--fig-water, #42708C); fill-opacity: .16; stroke: var(--fig-water, #42708C); stroke-width: 1.4; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">合肥新城之战</text>
+    <text x="44" y="80" class="b-sub">公元 233—234、253 年 · 满宠移城诱敌，孙权、诸葛恪两次攻新城不克</text>
+
+    <!-- 水 -->
+    <ellipse cx="780" cy="200" rx="120" ry="70" class="lake"/>
+    <text x="760" y="206" class="b-sub" fill="var(--fig-water, #42708C)">巢湖</text>
+    <path d="M380 60 C390 200 400 340 420 515" class="water2"/>
+    <text x="392" y="172" class="b-sub" fill="var(--fig-water, #42708C)">淝　水</text>
+    <path d="M30 520 C300 535 600 505 1010 525" class="water"/>
+    <text x="120" y="508" class="b-sub" fill="var(--fig-water, #42708C)">长　江</text>
+
+    <!-- 233 孙权 -->
+    <path d="M300 500 C310 460 330 420 345 400" class="route-red"/>
+    <text x="100" y="455" class="army-label txt-red">233 孙权远水不敢下船</text>
+    <path d="M352 312 C340 340 340 370 345 395" class="route-blue"/>
+    <text x="60" y="360" class="b-sub txt-blue">满宠伏兵六千卒起击退</text>
+
+    <!-- 234 孙权再攻 -->
+    <path d="M480 505 C420 450 390 380 372 320" class="route-red route-dash"/>
+    <text x="440" y="442" class="b-sub txt-red">234 再攻，宠纵火焚攻具</text>
+
+    <!-- 253 诸葛恪 -->
+    <path d="M620 505 C560 440 480 360 400 315" class="route-green"/>
+    <text x="640" y="442" class="army-label txt-green">253 诸葛恪围城</text>
+    <path d="M370 320 C420 400 500 460 600 500" class="route-green route-dash"/>
+    <text x="420" y="385" class="b-sub txt-green">253 恪退</text>
+
+    <!-- 魏援 -->
+    <path d="M335 130 C340 170 350 235 358 290" class="route-blue"/>
+    <text x="200" y="180" class="b-sub txt-blue">魏救兵至，恪退</text>
+
+    <!-- 城邑 -->
+    <circle cx="360" cy="300" r="5.2" class="city-key"/><text x="348" y="305" class="city-label key" text-anchor="end">合肥新城</text>
+    <text x="348" y="322" class="city-small" text-anchor="end">满宠移城西三十里</text>
+    <text x="370" y="285" class="city-small">张特守城，暑疫，病者大半</text>
+    <circle cx="500" cy="340" r="4.2" class="city"/><text x="512" y="345" class="city-label">合肥旧城</text>
+    <text x="512" y="362" class="city-small">南临江湖 · 渐废</text>
+    <text x="512" y="380" class="city-small">逍遥津（215 旧战场）</text>
+    <circle cx="330" cy="120" r="4.2" class="city"/><text x="342" y="125" class="city-label">寿春</text>
+    <text x="342" y="142" class="city-small">魏军援兵</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red"/>
+      <text x="46" y="22" class="b-legend">233—234 孙权</text>
+      <line x1="165" y1="18" x2="201" y2="18" class="route-green"/>
+      <text x="211" y="22" class="b-legend">253 诸葛恪</text>
+      <line x1="320" y1="18" x2="356" y2="18" class="route-blue"/>
+      <text x="366" y="22" class="b-legend">魏军</text>
+      <line x1="410" y1="18" x2="446" y2="18" class="route-green route-dash"/>
+      <text x="456" y="22" class="b-legend">撤退</text>
+      <circle cx="505" cy="18" r="5" class="city-key"/>
+      <text x="517" y="22" class="b-legend">合肥新城</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。两次攻新城与 215 年合肥之战分属三条。</text>
+  </g>
+</svg>

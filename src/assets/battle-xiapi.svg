@@ -1,0 +1,66 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="下邳之战示意图：198 年曹操围吕布于下邳，决泗、沂水灌城，199 年初城破">
+  <defs>
+    <marker id="xp-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="xp-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#xp-red); }
+      .bmap .route-blue { marker-end: url(#xp-blue); }
+      .bmap .siege { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 2.2; stroke-dasharray: 7 5; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">下邳之战</text>
+    <text x="44" y="80" class="b-sub">公元 198—199 年 · 曹操围吕布于下邳，决泗、沂水灌城，岁末城破</text>
+
+    <!-- 水道 -->
+    <path d="M400 60 C430 140 460 200 480 250" class="water"/>
+    <text x="366" y="130" class="b-sub" fill="var(--fig-water, #42708C)">泗水</text>
+    <path d="M700 60 C660 140 620 200 570 250" class="water"/>
+    <text x="690" y="130" class="b-sub" fill="var(--fig-water, #42708C)">沂水</text>
+    <path d="M500 352 C490 420 470 480 450 545" class="water2"/>
+    <text x="510" y="432" class="b-sub" fill="var(--fig-water, #42708C)">泗、沂合流</text>
+    <path d="M30 522 C300 506 600 530 1010 512" class="water"/>
+    <text x="150" y="506" class="b-sub" fill="var(--fig-water, #42708C)">淮　水</text>
+
+    <!-- 围城 -->
+    <ellipse cx="520" cy="300" rx="96" ry="72" class="siege"/>
+    <path d="M482 256 L504 280" class="route-blue route-dash"/>
+    <path d="M568 256 L538 280" class="route-blue route-dash"/>
+    <text x="640" y="272" class="b-sub txt-blue">决泗、沂水以灌城</text>
+
+    <!-- 曹军进军 -->
+    <path d="M120 420 C220 385 320 345 418 322" class="route-red"/>
+    <text x="170" y="345" class="army-label txt-red">曹操围城</text>
+
+    <!-- 城破 -->
+    <text x="650" y="305" class="b-sub">白门楼：吕布缢杀，陈宫、高顺处死</text>
+    <text x="650" y="325" class="city-small">宋宪、魏续执陈宫举城降</text>
+
+    <!-- 城邑 -->
+    <circle cx="520" cy="300" r="5.2" class="city-key"/><text x="532" y="305" class="city-label key">下邳</text>
+    <text x="532" y="323" class="city-small">吕布据守</text>
+    <circle cx="300" cy="200" r="4.2" class="city"/><text x="312" y="205" class="city-label">彭城</text>
+    <circle cx="100" cy="470" r="4.2" class="city"/><text x="112" y="475" class="city-label">许</text>
+    <text x="112" y="492" class="city-small">曹操后方</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-red"/>
+      <text x="46" y="22" class="b-legend">曹军进军</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="siege"/>
+      <text x="196" y="22" class="b-legend">围城</text>
+      <line x1="270" y1="18" x2="306" y2="18" class="route-blue route-dash"/>
+      <text x="316" y="22" class="b-legend">决水灌城</text>
+      <circle cx="420" cy="18" r="5" class="city-key"/>
+      <text x="432" y="22" class="b-legend">下邳城</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。泗、沂与下邳城的相对位置取大势；擒吕布在汉历已入 199 年。</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg viewBox="0 0 1040 620" role="img" aria-label="长坂之战示意图：曹操精骑追及当阳长坂，刘备弃妻子走，张飞据水断桥">
+  <defs>
+    <marker id="cb-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--cinnabar, #B4453A)"/>
+    </marker>
+    <marker id="cb-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="var(--fig-blue, #3F5F7D)"/>
+    </marker>
+    <style>
+      .bmap .route-red { marker-end: url(#cb-red); }
+      .bmap .route-blue { marker-end: url(#cb-blue); }
+      .bmap .bridge { stroke: var(--ink-soft, #4A4F4B); stroke-width: 3; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <g class="bmap">
+    <rect x="20" y="20" width="1000" height="530" rx="10" class="frame"/>
+    <text x="44" y="58" class="b-title">长坂之战</text>
+    <text x="44" y="80" class="b-sub">公元 208 年 · 曹操精骑追及当阳长坂，刘备弃妻子走，张飞据水断桥</text>
+
+    <!-- 水道 -->
+    <path d="M720 110 C700 200 670 290 640 380 C615 440 595 490 580 545" class="water2"/>
+    <text x="700" y="180" class="b-sub" fill="var(--fig-water, #42708C)">沮　水</text>
+    <path d="M30 532 C300 520 600 542 1010 522" class="water"/>
+    <text x="160" y="516" class="b-sub" fill="var(--fig-water, #42708C)">长　江</text>
+
+    <!-- 曹军追击 -->
+    <path d="M508 128 C505 175 490 215 462 243" class="route-blue"/>
+    <path d="M452 262 C465 295 490 325 510 340" class="route-blue"/>
+    <text x="530" y="190" class="army-label txt-blue">曹纯虎豹骑急追</text>
+    <text x="530" y="208" class="city-small">一日一夜行三百余里</text>
+
+    <!-- 刘备南撤 -->
+    <path d="M492 122 C460 160 440 200 446 243" class="route-red"/>
+    <path d="M455 262 C470 300 495 330 512 342" class="route-red"/>
+    <text x="425" y="200" class="army-label txt-red" text-anchor="end">刘备南撤</text>
+
+    <!-- 赵云救护 -->
+    <path d="M515 352 C485 375 470 400 480 425" class="route-red route-dash"/>
+    <text x="465" y="405" class="b-sub txt-red" text-anchor="end">赵云抱刘禅、护甘夫人得免</text>
+
+    <!-- 转走汉津 -->
+    <path d="M530 350 C640 390 740 420 822 450" class="route-red"/>
+    <text x="680" y="460" class="army-label txt-red">刘备转走汉津</text>
+
+    <!-- 断桥 -->
+    <path d="M612 384 L652 396" class="bridge"/>
+    <text x="660" y="400" class="army-label txt-red">张飞二十骑据水断桥</text>
+
+    <!-- 城邑 -->
+    <circle cx="500" cy="115" r="5" class="city-key"/><text x="512" y="120" class="city-label key">襄阳</text>
+    <text x="512" y="138" class="city-small">曹操得荆州后自此南追</text>
+    <circle cx="450" cy="250" r="4.2" class="city"/><text x="438" y="255" class="city-label" text-anchor="end">当阳</text>
+    <circle cx="520" cy="345" r="5.2" class="city-key"/><text x="532" y="350" class="city-label key">长坂</text>
+    <text x="532" y="368" class="city-small">刘备弃妻子走</text>
+    <circle cx="420" cy="490" r="4.2" class="city"/><text x="408" y="495" class="city-label" text-anchor="end">江陵</text>
+    <text x="408" y="512" class="city-small" text-anchor="end">刘备原欲往此</text>
+    <circle cx="830" cy="455" r="4.2" class="city"/><text x="842" y="460" class="city-label">汉津</text>
+    <text x="842" y="477" class="city-small">与关羽水军会</text>
+
+    <!-- 图例 -->
+    <g transform="translate(44,570)">
+      <text x="0" y="0" class="b-legend-title">图例</text>
+      <line x1="0" y1="18" x2="36" y2="18" class="route-blue"/>
+      <text x="46" y="22" class="b-legend">曹军追击</text>
+      <line x1="150" y1="18" x2="186" y2="18" class="route-red"/>
+      <text x="196" y="22" class="b-legend">刘备南撤</text>
+      <line x1="300" y1="18" x2="336" y2="18" class="route-red route-dash"/>
+      <text x="346" y="22" class="b-legend">赵云救护</text>
+      <line x1="450" y1="18" x2="486" y2="18" class="bridge"/>
+      <text x="496" y="22" class="b-legend">断桥处</text>
+      <circle cx="590" cy="18" r="5" class="city-key"/>
+      <text x="602" y="22" class="b-legend">决战地</text>
+    </g>
+    <text x="1000" y="604" text-anchor="end" class="b-note">示意：不按比例。断桥处水名从沮水通行说。</text>
+  </g>
+</svg>
