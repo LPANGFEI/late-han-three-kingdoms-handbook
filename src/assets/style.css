@@ -70,6 +70,7 @@
   --m11: #BAB2CA; --m11-line: #6C6482;
   --m12: #B6D0D2; --m12-line: #647F81;
   --m13: #D2BBA7; --m13-line: #85705C;
+  --map-sea: #E8EDEE; --map-land: #F4F0E6; --map-coast: #6D7774;
   --on-badge: #FFF8F2;
   --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
   --display: "KaiTi", "STKaiti", "FZKai-Z03", "Noto Serif CJK SC", serif;
@@ -151,6 +152,7 @@ html[data-theme="dark"] {
   --m11: #7D759B; --m11-line: #C6BFE0;
   --m12: #6F9395; --m12-line: #B4D6D8;
   --m13: #96755F; --m13-line: #DCBBA6;
+  --map-sea: #0E1518; --map-land: #1A201C; --map-coast: #7E8C86;
   --on-badge: #121613;
 }
 
@@ -661,7 +663,9 @@ body.nav-open { overflow: hidden; }
     --m7: #C2A8C2; --m7-line: #765F76; --m8: #B0C9A6; --m8-line: #637F59;
     --m9: #D9C6A3; --m9-line: #8C7752; --m10: #AFC7B2; --m10-line: #617C65;
     --m11: #BAB2CA; --m11-line: #6C6482; --m12: #B6D0D2; --m12-line: #647F81;
-    --m13: #D2BBA7; --m13-line: #85705C; --on-badge: #FFF8F2;
+    --m13: #D2BBA7; --m13-line: #85705C;
+  --map-sea: #E8EDEE; --map-land: #F4F0E6; --map-coast: #6D7774;
+  --on-badge: #FFF8F2;
   }
   .topbar, .sidebar, .search-pop, .totop, .menu-btn, .filters, #scrim { display: none !important; }
   body.nav-open { overflow: visible !important; }
