@@ -11,9 +11,6 @@ roster.tmp.txt
 # 构建产物（node build.mjs 可重建）
 dist/
 
-# 配图审查工作台快照（本地预览用，全仓无引用；清单以「地图类配图清单」为准）
-review/配图审查工作台-*.html
-
 # 备份快照
 backup/
 
