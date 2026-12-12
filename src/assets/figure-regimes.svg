@@ -3,14 +3,14 @@
     <style>
       .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
       .bmap .band { font-family: var(--sans); font-size: 12.5px; fill: var(--ink-soft); letter-spacing: .06em; }
-      .bmap .band-sub { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .bmap .band-sub { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
       .bmap .phase { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: .9; }
       .bmap .bar { stroke-width: 1; }
       .bmap .rname { font-family: var(--display); font-size: 18px; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
-      .bmap .rspan { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .04em; paint-order: stroke; stroke: var(--paper); stroke-width: 2.4px; stroke-linejoin: round; }
+      .bmap .rspan { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); letter-spacing: .04em; paint-order: stroke; stroke: var(--paper); stroke-width: 2.4px; stroke-linejoin: round; }
       .bmap .ev { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
       .bmap .ev b { font-weight: 600; fill: var(--ink); }
-      .bmap .yr { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); }
+      .bmap .yr { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
       .bmap .note { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); }
     </style>
   </defs>
@@ -23,15 +23,25 @@
     <!-- 阶段带 -->
     <rect x="130" y="100" width="241" height="34" class="phase"/>
     <text x="250" y="116" class="band" text-anchor="middle">前史 · 汉室在漏气</text>
-    <text x="250" y="129" class="band-sub" text-anchor="middle">146—184</text>
+    <text x="250" y="131" class="band-sub" text-anchor="middle">146—184</text>
 
     <rect x="371" y="100" width="228" height="34" class="phase"/>
     <text x="485" y="116" class="band" text-anchor="middle">群雄 · 先破后立</text>
-    <text x="485" y="129" class="band-sub" text-anchor="middle">184—220</text>
+    <text x="485" y="131" class="band-sub" text-anchor="middle">184—220</text>
 
     <rect x="599" y="100" width="381" height="34" class="phase"/>
     <text x="789" y="116" class="band" text-anchor="middle">三国与归晋 · 三分与内变</text>
-    <text x="789" y="129" class="band-sub" text-anchor="middle">220—280</text>
+    <text x="789" y="131" class="band-sub" text-anchor="middle">220—280</text>
+
+    <!-- 年刻度参考线 -->
+    <g stroke="var(--line)" stroke-width="1" stroke-dasharray="2 6" opacity=".38">
+      <line x1="257" y1="142" x2="257" y2="380"/>
+      <line x1="384" y1="142" x2="384" y2="380"/>
+      <line x1="511" y1="142" x2="511" y2="380"/>
+      <line x1="637" y1="142" x2="637" y2="380"/>
+      <line x1="764" y1="142" x2="764" y2="380"/>
+      <line x1="891" y1="142" x2="891" y2="380"/>
+    </g>
 
     <!-- 汉 -->
     <rect x="130" y="150" width="469" height="32" rx="4" class="bar" fill="var(--map-han, #CBB68F)" fill-opacity=".62" stroke="var(--map-han-line, #8A6A44)"/>
@@ -53,7 +63,8 @@
     <rect x="612" y="288" width="44" height="32" rx="4" fill="var(--map-wu, #40607E)" fill-opacity=".24"/>
     <line x1="656" y1="288" x2="656" y2="320" stroke="var(--jade-strong, #33526B)" stroke-width="1" stroke-dasharray="3 2"/>
     <text x="624" y="302" class="rname">吴</text>
-    <text x="536" y="316" class="rspan">221 吴王 · 222 改元 · 229 称帝 · 280 亡</text>
+    <text x="604" y="302" class="rspan" text-anchor="end">221 吴王 · 222 改元（未称帝）</text>
+    <text x="604" y="316" class="rspan" text-anchor="end">229 称帝 · 280 亡</text>
 
     <!-- 晋 -->
     <rect x="891" y="334" width="89" height="32" rx="4" class="bar" fill="var(--map-jin, #A67C3D)" fill-opacity=".55" stroke="var(--map-han-line, #8A6A44)"/>
@@ -108,7 +119,7 @@
     <text x="891" y="473" class="yr" text-anchor="middle">266</text>
     <text x="980" y="473" class="yr" text-anchor="end">280</text>
 
-    <text x="44" y="496" class="note">读法：横条只表政权起止，不表疆域；蜀自 221 称帝起，吴自 222 改元黄武起，229 称帝。</text>
+    <text x="44" y="496" class="note">读法：横条只表本卷存续区间，不表疆域；汉条自 146 截起；蜀自 221 称帝，吴自 222 改元黄武、229 称帝。</text>
     <text x="44" y="514" class="note">汉 220 禅魏；孙权 221 受魏封吴王；晋代魏按公历为 266。据《后汉书》《三国志》《晋书》诸纪传。</text>
   </g>
 </svg>
