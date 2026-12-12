@@ -65,7 +65,7 @@ src/
   assets/          内嵌 SVG、样式与前端脚本
 dist/              构建产物（不入库）
 export/            整本与分卷 Markdown（构建生成，入库）
-docs/              任务模型速查卡（HTML/PDF）、地图类配图清单与配图审查工作台快照（HTML）
+docs/              任务模型速查卡（HTML/PDF）、地图类配图清单与配图审查工作台快照（12-08/12-12，HTML）
 review/            史实核查表与一致性检查报告
 refs/              本地底本（《三国志》《后汉书》《晋书》纯文本；随仓库入库，来源与许可见 refs/README.md）
 scripts/           数据生成 / 修复、全量审查与引文核对脚本
