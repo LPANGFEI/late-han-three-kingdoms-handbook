@@ -46,6 +46,8 @@ const MEASURE = `(function(idx){
   var items = texts.map(function(t){
     var r = t.getBoundingClientRect();
     var cs = getComputedStyle(t);
+    var ctm = t.getScreenCTM();
+    var es = ctm ? ctm.a : scale; // 内层 transform（如图 8 帧内 scale(0.3)、图 9 裁切）会改变实际显示比例
     return {
       el: t,
       txt: (t.textContent||'').trim().replace(/\\s+/g,' ').slice(0,40),
@@ -55,7 +57,7 @@ const MEASURE = `(function(idx){
       w: Math.round(r.width/scale*10)/10,
       h: Math.round(r.height/scale*10)/10,
       cx: r.left + r.width/2, cy: r.top + r.height/2,
-      fs: Math.round(parseFloat(cs.fontSize)*scale*10)/10,
+      fs: Math.round(parseFloat(cs.fontSize)*es*10)/10,
       fill: cs.fill, stroke: cs.stroke, sw: cs.strokeWidth, po: cs.paintOrder, op: cs.opacity
     };
   });

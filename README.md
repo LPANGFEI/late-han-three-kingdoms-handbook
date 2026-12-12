@@ -23,7 +23,7 @@
 node build.mjs
 ```
 
-Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.html`（约 3.7 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。引文核对脚本需先 `npm install`（opencc-js），见「审查·引文核对」。
+Node 18+；构建本身无第三方依赖。产物为 `dist/汉末三国手册.html`（约 4.1 MB，单文件）。构建同时执行结构与引用校验，任一失败即报错退出。引文核对脚本需先 `npm install`（opencc-js），见「审查·引文核对」。
 
 ## 审查
 
@@ -34,7 +34,7 @@ npm run verify                        # 一键：构建 → 一致性 → 引文
 node scripts/audit-consistency.mjs    # 可单独运行
 node scripts/audit-refs.mjs
 node scripts/b4-verify.mjs
-node scripts/fig-audit.mjs            # 配图测量（越界/重叠/遮挡/字号/对比度，明暗双主题），需本机 Chrome
+node scripts/fig-audit.mjs            # 配图测量（越界/重叠/遮挡/字号/对比度，明暗双主题；字号按元素实际显示比例计，含内层 transform），需本机 Chrome
 node test/viewport-check.mjs          # 四档视口回归（390/768/1280/1440），需本机 Chrome
 ```
 
