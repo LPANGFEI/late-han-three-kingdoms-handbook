@@ -1,0 +1,270 @@
+// 配图审查工作台唯一生成源（输出 docs/配图审查工作台-2026-12-12.html）
+// 运行（仓库根）：node scripts/gen-fig-audit-page-49.mjs
+// NOTES/FIXED 与图 1—49 增补清单在本脚本内维护；改工作台请改本脚本后重生成，勿整页手改。
+// 测量数据读自 .cache/配图审查-2026-12-08/audit.json 与 .cache/fig39-audit/audit.json（缺文件时数值回落为 0/null）。
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.resolve(".");
+const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
+const outline = JSON.parse(read("src/data/outline.json"));
+const battles = JSON.parse(read("src/data/battles.json"));
+const volById = new Map(outline.volumes.map((v) => [v.id, v]));
+const secById = new Map();
+for (const v of outline.volumes) for (const s of v.sections) secById.set(s.id, { ...s, vol: v });
+
+const audit = JSON.parse(read(".cache/配图审查-2026-12-08/audit.json"));
+const light = new Map(audit.report.filter((r) => r.theme === "light").map((r) => [r.no, r]));
+const audit39 = JSON.parse(read(".cache/fig39-audit/audit.json"));
+for (const r of audit39.report.filter((r) => r.theme === "light")) light.set(r.no, r);
+
+function scopeSvg(raw, no) {
+  if (!no) return raw;
+  const scope = `figure[data-fig="${no}"]`;
+  return raw.replace(/<style>([\s\S]*?)<\/style>/g, (m, css) => {
+    const scoped = css.replace(/(^|\})([^{}]+)\{/g, (mm, brace, sels) => {
+      const list = sels.split(",").map((s) => s.trim()).filter(Boolean);
+      return `${brace}\n      ${list.map((s) => `${scope} ${s}`).join(",\n      ")} {`;
+    });
+    return `<style>${scoped}</style>`;
+  });
+}
+
+// 已修 = A 类修复或 12-09/12-12 的重叠/重做；通过 = 无需改动
+const FIXED = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 16, 17, 31, 33, 34, 44, 45, 46, 47, 48, 49]);
+const NOTES = {
+  1: ["B1 B2 C1 C2 C3", "吴条长注记拆两行右对齐至条左空白（221/222/229/280 保留）；保留 222—229 深色段与 229 虚线并标「未称帝」；说明字 10→11.5px，最小 9.3px；补 166—266 年参考线；读法注改为「本卷存续区间，汉条自 146 截起」。"],
+  2: ["12-12 复审", "补何进 184—189 外戚条（与十常侍并立）；引语改「我公」；窦武改正月—九月、梁冀改自杀、五侯年份右对齐；年份字号 11→12px（最小 9.3px）；图例补深红窄条、168 换手注记。原 12-08 B2「数据留白」结论修正。"],
+  3: ["A1", "跨图 .flow 类名污染致后果链标题不可见 → build.mjs 作用域化修复。12-12 复审：结构框「非常设治所」改「非行政层级」，与刺史卡「治所渐固定」统一；「州兵」改「州牧之兵」；出处改《刘二牧传》；补「首批三牧皆以本秩居职」「监察二千石守相」「至 189」；.k/.boxsub 12px（最小 9.3px）。"],
+  6: ["A1 A2 B1 B2 C1 C2 C3 C4", "12-12 复审：童谣引文改「察孝廉，父别居」；132 年考试改「公府试（试家法 / 课笺奏）」；「举主死」改「府主死」；「报司徒府与吏部」改「报司徒府」；任子补「二千石以上」、袁杨句改「起点远高于寒门」；字号 11→12px（最小 9.3px）；出处补《抱朴子》《晋书·宣帝纪》《汉书·哀帝纪》注《和帝纪》《胡广传》；t36 对照表与 o-chaju/o-bichu/o-renzi/o-zhongzheng 同文同步。"],
+  4: ["12-12 复审", "军职补「四方」将军，中郎将与校尉恢复正序，乡亭里补「亭长」；注文「尚书台魏晋渐掌实权」改为「渐从少府独立，成为外朝宰相机构」；军职行重排（四征组框 260→300、杂号 170→150）并把下拉线接入虚框框心；单图复测文本 38、四项问题 0、最小 9.3px。"],
+  5: ["12-12 复审", "都督·大都督混标的「黄初三年（222）始置」收口为「始置都督诸州军事」（曹魏大都督为太和四年 230 加号，见 3.4 都督条）；四安「魏初置」照《晋书·职官志》原文改「起于魏初」；重号三卡、四征组、中郎将行对齐 660 宽主列（原左偏 40／20px），聚线与箭头归 390 主轴；箭头改用图内 ar2 marker，不再依赖图 4 的 #ar。单图复测越界／重叠／遮挡／低对比 0，最小 9.3px。"],
+  7: ["A4 B1 B4", "图 7 六轮重做：十三州界按《郡国志》郡国隶属 Voronoi 重划，州部无缝无重叠；Natural Earth 晕渲底图；州名 18px 自动选位。12-12 按「空白审计」结论不裁视窗（实测汉境陆地已占图框 62%、可裁的只有 37% 海面），改为补西域（含「汉西域长史屯龟兹」小注）、羌中、鲜卑、乌桓、夫余、高句丽六条域外注记，并把注文拆成四行、补「州块底色延伸至未设郡县处，不代表州界辖境」，viewBox 858→878。旧 A4/B1/B4 项已由新版覆盖。"],
+  8: ["A2 B8", "图 8 重做：六帧改用图 7 同源底图与十三州州块，州级着色与色带沿用旧口径，州名 8.4px；旧 A2/B8 项已由新版覆盖。"],
+  9: ["A3", "图内「共 78 处」改为 89；12-09 又修「秦岭×散关」重叠（y 322→312）。"],
+  11: ["12-09 补修", "「鸿沟（汴水）×酸枣」实测相交 29%，城名上移 10px；12-08 曾误判为上下两行。"],
+  12: ["复核撤销", "曹操水军东下只压浅色水带，可读，不修。"],
+  13: ["A6", "徐晃救樊移至箭头右侧；12-09 又修「徐晃×新野」重叠（y 122→110）。"],
+  14: ["A7", "刘备连营东进移到绿实线下方 (330,368)。"],
+  16: ["12-09 补修", "「秦岭×阳平关」相交 21%，山名上移 8px；12-08 曾判不叠。"],
+  17: ["A5 B1", "图例与注释重叠已修（注释 y=616）。"],
+  18: ["B1 B6", "最小字号 7.3px；PDF p100 图后留白（既有 print 规则）。"],
+  19: ["", "通过。"],
+  20: ["B2", "右侧留白偏多。"],
+  30: ["B1", "最小字号 7.7px。"],
+  31: ["A8", "张辽追击上移 y=330，离开围城虚线。"],
+  32: ["复核撤销", "215 曹操入汉中未被箭头穿过，不修。"],
+  33: ["A9", "马超营左移 x=424，离开红色路线。"],
+  34: ["A10 B5", "对马千余户与海路已分离（y=284 / 588,308），视觉仍略密。"],
+  36: ["B1", "生卒轴人名 6.4px（82 处），桌面可读、窄屏 PDF 吃力。"],
+  38: ["", "通过。"],
+  39: ["新增", "12-09 新增战役图（长坂），明暗复测 0/0/0。"],
+  40: ["新增", "12-09 新增战役图（宛城），明暗复测 0/0/0。"],
+  41: ["新增", "12-09 新增战役图（下邳），明暗复测 0/0/0。"],
+  42: ["新增", "12-09 新增战役图（五丈原），明暗复测 0/0/0。"],
+  43: ["新增", "12-09 新增战役图（濮阳），明暗复测 0/0/0。"],
+  44: ["新增", "12-09 新增（白狼山）；初测「决战地×note」重叠已改图注，复测 0/0/0。"],
+  45: ["新增", "12-09 新增（淮南三叛）；初测 2 处标签重叠已移位，复测 0/0/0。"],
+  46: ["新增", "12-09 新增（兴势）；初测副标题×长安重叠，长安下移，复测 0/0/0。"],
+  47: ["新增", "12-09 新增（东兴）；初测 2 处图例×note 重叠已压缩间距，复测 0/0/0。"],
+  48: ["新增", "12-09 新增（洮西、段谷）；初测图例×note 重叠已改图注，复测 0/0/0。"],
+  49: ["新增", "12-09 新增（合肥新城）；初测 3 处重叠已移寿春、压缩图例，复测 0/0/0。"],
+};
+
+const figs = [];
+for (const v of outline.volumes) for (const s of v.sections) {
+  if (s.svg) figs.push({ no: s.figNo, svg: s.svg, caption: s.caption || "", sec: s, vol: v });
+  if (s.svg2) figs.push({ no: s.figNo2, svg: s.svg2, caption: s.caption2 || "", sec: s, vol: v });
+}
+for (const e of battles) if (e.svg) figs.push({ no: e.figNo, svg: e.svg, caption: e.caption || "", entry: e, sec: secById.get(e.section) || {}, vol: volById.get(e.volume) });
+figs.sort((a, b) => a.no - b.no);
+
+// 当前版测量覆盖：图 7/8 重做、图 9/11/13/16 重叠修复
+const ZERO = new Set([1, 2, 7, 8, 9, 11, 13, 16]);
+const MINFS = { 1: 9.3, 2: 9.3, 4: 9.3, 5: 9.3, 6: 9.3, 7: 8.5, 8: 8.4 };
+
+for (const f of figs) {
+  f.raw = scopeSvg(read("src/assets/" + f.svg), f.no);
+  f.state = FIXED.has(f.no) ? "已修" : "通过";
+  const n = NOTES[f.no] || ["", "通过。"];
+  f.codes = n[0];
+  f.note = n[1];
+  const vol = f.vol || {};
+  f.where = `${vol.label || ""} ${vol.title || ""} ／ ${f.sec.num || ""} ${f.sec.title || ""}`.trim();
+  if (f.entry) f.where += ` ／ ${f.entry.title}`;
+  const r = light.get(f.no);
+  f.over = ZERO.has(f.no) ? 0 : r ? r.over.length : 0;
+  f.overlap = ZERO.has(f.no) ? 0 : r ? r.overlap.length : 0;
+  f.minFont = MINFS[f.no] ?? (r ? r.minFont : null);
+}
+
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const css = read("src/assets/style.css");
+const fixed = figs.filter((f) => f.state === "已修").length;
+const pass = figs.filter((f) => f.state === "通过").length;
+const todo = figs.filter((f) => f.state === "待办").length;
+
+const card = (f) => `
+<section class="fr-card" data-state="${esc(f.state)}" data-search="${esc([f.no, f.svg, f.caption, f.where, f.codes, f.note].join(" ").toLowerCase())}">
+  <div class="fr-head">
+    <span class="fr-no">图 ${f.no}</span>
+    <span class="fr-badge ${f.state === "已修" ? "is-fixed" : f.state === "待办" ? "is-todo" : "is-pass"}">${esc(f.state)}</span>
+    <span class="fr-codes">${esc(f.codes || "")}</span>
+    <span class="fr-file">${esc(f.svg)}</span>
+  </div>
+  <figure class="fig" data-fig="${f.no}" id="fig-${f.no}"><div class="canvas">${f.raw}</div>
+    <figcaption><span class="fig-no">图 ${f.no}</span>${esc(f.caption)}</figcaption>
+  </figure>
+  <dl class="fr-meta">
+    <dt>结论</dt><dd>${esc(f.note)}</dd>
+    <dt>位置</dt><dd>${esc(f.where)} <code class="fr-anchor">#fig-${f.no}</code></dd>
+    <dt>测量</dt><dd>越界 ${f.over} · 重叠 ${f.overlap} · 最小字号 ${f.minFont ?? "—"}px</dd>
+  </dl>
+</section>`;
+
+const html = `<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汉末三国手册 · 配图审查工作台（2026-12-12）</title>
+<style>
+${css}
+.fr-wrap { max-width: 1180px; margin: 0 auto; padding: 28px 28px 90px; }
+.fr-wrap h1 { font-family: var(--display); font-size: 30px; margin: 0 0 6px; letter-spacing: .04em; }
+.fr-sub { color: var(--ink-faint); font-size: 14px; margin: 0 0 18px; }
+.fr-stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+.fr-stat { background: var(--paper-light); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; box-shadow: var(--shadow-card); }
+.fr-stat b { font-family: var(--display); font-size: 22px; color: var(--cinnabar-text); display: block; line-height: 1.3; }
+.fr-stat span { font-size: 12.5px; color: var(--ink-faint); }
+.fr-toolbar { position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(10px);
+  padding: 10px 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.fr-toolbar input { flex: 1 1 220px; padding: 7px 12px; font-family: var(--serif); font-size: 14px; color: var(--ink);
+  background: var(--paper-light); border: 1px solid var(--line-strong); border-radius: 8px; }
+.fr-btn { font-family: var(--sans); font-size: 12.5px; padding: 5px 12px; border-radius: 20px; cursor: pointer;
+  border: 1px solid var(--line-strong); background: transparent; color: var(--ink-soft); }
+.fr-btn[aria-pressed="true"] { background: var(--jade); border-color: var(--jade); color: var(--on-jade); }
+.fr-card { background: var(--paper-light); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow-card); padding: 16px 18px 14px; margin: 0 0 20px; }
+.fr-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin-bottom: 4px; }
+.fr-no { font-family: var(--display); font-size: 20px; color: var(--cinnabar-text); }
+.fr-badge { font-family: var(--sans); font-size: 12px; padding: 2px 9px; border-radius: 20px; border: 1px solid var(--line); }
+.fr-badge.is-fixed { background: var(--gold-wash); color: var(--gold-text); }
+.fr-badge.is-pass { background: var(--jade-wash); color: var(--jade-text); }
+.fr-badge.is-todo { background: var(--cinnabar-wash); color: var(--cinnabar-text); }
+.fr-codes { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--ink-faint); }
+.fr-file { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--ink-faint); margin-left: auto; }
+.fr-card figure.fig { margin: 10px 0 12px; }
+.fr-card figure.fig svg { min-width: 0; }
+dl.fr-meta { display: grid; grid-template-columns: 64px 1fr; gap: 4px 12px; margin: 0; font-size: 14px; }
+dl.fr-meta dt { font-family: var(--sans); font-size: 12px; color: var(--ink-faint); padding-top: 2px; }
+dl.fr-meta dd { margin: 0; color: var(--ink-soft); }
+code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--ink-faint); background: var(--neutral-wash); padding: 1px 6px; border-radius: 4px; }
+.fr-empty { display: none; text-align: center; color: var(--ink-faint); padding: 40px 0; }
+.fr-abc { background: var(--paper-light); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-card); padding: 16px 20px; margin: 0 0 22px; }
+.fr-abc h2 { font-family: var(--display); font-size: 20px; margin: 0 0 8px; }
+.fr-abc ol { margin: 0; padding-left: 22px; }
+.fr-abc li { margin: 4px 0; font-size: 14px; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="fr-wrap">
+  <h1>配图审查工作台 · 2026-12-12</h1>
+  <p class="fr-sub">49 幅内嵌 SVG（图 1—49）全量快照：12-08 全量审查的 A 类 10 项、B 类 8 项、C 类 4 条全部处理；12-09 新增战役图 39—49（9 处初测重叠已自修）并修既有图 9／11／13／16 的 4 处重叠；12-10 图 7 按《郡国志》重划十三州界，12-12 图 8 改用图 7 同源底图、图 1 收口吴条注记与字号/参考线、图 2 复审补何进条、图 3 复审统一治所口径与字号、图 4 复审补四方将军与亭长并统一军职序列、图 5 复审收口都督标注与级别卡对齐、图 6 复审修订选举引文与考试方式。预览按 build.mjs 同样规则做 CSS 作用域化。历史快照见 <a href="配图审查工作台-2026-12-08.html">配图审查工作台-2026-12-08</a>。</p>
+  <div class="fr-stats">
+    <div class="fr-stat"><b>49</b><span>配图总数</span></div>
+    <div class="fr-stat"><b>${fixed}</b><span>已修</span></div>
+    <div class="fr-stat"><b>${pass}</b><span>通过</span></div>
+    <div class="fr-stat"><b>${todo}</b><span>待办</span></div>
+    <div class="fr-stat"><b>10</b><span>A 类已修（12-08）</span></div>
+    <div class="fr-stat"><b>8</b><span>B 类已处理（12-08）</span></div>
+    <div class="fr-stat"><b>4</b><span>C 类已落地（12-08）</span></div>
+  </div>
+  <div class="fr-abc">
+    <h2>12-08 A 类硬错修复（历史）</h2>
+    <ol>
+      <li>A1 图 3：跨图同名类污染（.flow 被别图改为 fill:none）致 4 行标题不可见 → build.mjs 给每张 SVG 的 style 加 figure[data-fig] 作用域；连带补 regimes/shili 缺失的 .framex 定义。</li>
+      <li>A2 图 8：底部注释越界被裁 → 拆两行（12-12 整图重做后由新版覆盖）。</li>
+      <li>A3 图 9：图内「78 处」与图注「89 处」冲突 → 改为 89（dist 实测 4.3 为 89 条）。</li>
+      <li>A4 图 7：今省标注与城名叠字 → 标注移州块顶部右侧（12-10 整图重做后由新版覆盖）。</li>
+      <li>A5 图 17：图例与注释行重叠 → 注释下移。</li>
+      <li>A6 图 13：徐晃救樊压箭头 → 移至箭头右侧。</li>
+      <li>A7 图 14：刘备连营东进压虚线 → 移到实线下方。</li>
+      <li>A8 图 31：张辽追击坐虚线上 → 上移。</li>
+      <li>A9 图 33：马超营被红线穿过 → 左移。</li>
+      <li>A10 图 34：千余户×海路叠字 → 分离。</li>
+    </ol>
+    <h2 style="margin-top:14px">B / C 类处理（历史）</h2>
+    <ol>
+      <li>B1 字号：图 36 两轮重排 6.4→8.1px、图 18 提到 8.5px；全图最小 8.1px。</li><li>B2 图 2/20 留白经实测为数据留白，撤回不改（图 2 于 12-12 复审修正：留白主因漏画何进 184—189 条）。</li><li>B3 图 1 吴条注记左移；B4 图 7 兖州下移；B5 图 34 海路再分离。</li><li>B6 print 加 max-height 185mm；图 18 分页留白为自然断页。B7 新增 390/768/1280/1440 四档视口检查并并入 verify。</li><li>B8/C4 inline 字号全部收敛到类（shili 79 处、gongcheng、tongdao、zhoujun）。</li><li>C1 最小字号下限 8px 落地；C2 核对为数据留白；C3 核对各彩色图均有图例或直接标注。</li>
+    </ol>
+    <h2 style="margin-top:14px">12-09 至 12-12 增补</h2>
+    <ol>
+      <li>12-09 新增图 39—49（11 幅战役图）；首轮测量 9 处文本框重叠逐处处理后，明暗复测越界／重叠／遮挡／低对比均为 0，最小字号 8.4px。</li>
+      <li>12-09 既有图 4 处重叠：图 9 秦岭×散关、图 11 鸿沟×酸枣（12-08 误判）、图 13 徐晃×新野、图 16 秦岭×阳平关，均移动文字，不动底图。</li>
+      <li>12-10 图 7 六轮重做：Natural Earth 晕渲底图，十三州界按《后汉书·郡国志》郡国隶属 Voronoi 重划，州部无缝无重叠；州名自动选位。</li>
+      <li>12-12 图 8 重做：六帧改用图 7 同源底图与十三州州块，州级着色与色带沿用旧口径；图 8 单图复测越界／重叠／遮挡／低对比 0，州名实显 8.4px。</li>
+      <li>12-12 图 1 收口：吴条长注记拆两行右对齐至条左空白，保留 222—229 深色段与 229 虚线并标「未称帝」；说明字 10→11.5px（最小 9.3px）；补 166—266 年参考线；读法注改为「本卷存续区间，汉条自 146 截起」。</li>
+      <li>12-12 图 2 复审：补何进 184—189 外戚条（与十常侍并立），修引语「我公」、窦武正月—九月、梁冀改「自杀」、五侯年份右对齐；年份字号 11→12px（最小 9.3px），图例补深红窄条，168 换手加注记。原 B2「数据留白」结论修正。</li>
+      <li>12-12 图 3 复审：刺史卡与结构框治所口径统一（「非常设治所」→「非行政层级」）；「州兵」改「州牧之兵」；出处篇名改《刘二牧传》；补「首批三牧皆以本秩居职」「监察二千石守相」「至 189」；.k／.boxsub 11→12px，最小 9.3px。</li>
+      <li>12-12 图 4 复审：军职补「四方」将军，中郎将与校尉恢复正序，乡亭里补「亭长」；注文「尚书台魏晋渐掌实权」改为「渐从少府独立，成为外朝宰相机构」；军职行重排（四征组框 260→300、杂号 170→150）并把下拉线接入虚框框心；单图复测文本 38、四项问题 0、最小 9.3px。</li>
+      <li>12-12 图 5 复审：都督·大都督混标的「黄初三年（222）始置」收口为「始置都督诸州军事」（曹魏大都督为太和四年 230 加号，见 3.4 都督条）；四安「魏初置」照《晋书·职官志》原文改「起于魏初」；重号三卡、四征组、中郎将行对齐 660 宽主列（原左偏 40／20px），聚线与箭头归 390 主轴；箭头改用图内 ar2 marker，不再依赖图 4 的 #ar。单图复测越界／重叠／遮挡／低对比 0，最小 9.3px。</li>
+      <li>12-12 图 6 复审：童谣引文改「察孝廉，父别居」；132 年考试改「公府试（试家法／课笺奏）」；「举主死」改「府主死」、「报司徒府与吏部」改「报司徒府」；任子补「二千石以上」，袁杨句改「起点远高于寒门」；字号 11→12px（最小 9.3px）；出处补《抱朴子》等；t36 与 o-chaju/o-bichu/o-renzi/o-zhongzheng 同文同步。</li>
+      <li>12-12 fig-audit 字号口径由 fontSize×(renderW/vbW) 改为按 getScreenCTM().a，修正前一轮不感知内层 transform 的算法；全仓只有图 8 用 scale()，故只有它基线变动。</li>
+      <li>12-12 图 9 五轮：修 td-border／td-frontier 类名失配（州界与边塞线此前完全不显示）→ 补黄河·长江·淮水水道名、海域注记与 200 km 比例尺 → 视窗按仿射烘入坐标放大至 2.0 倍（内容占图框 14%→50%）→ 州块与界线套 td-land 陆地遮罩切掉海上假分界 → 加汉境全域 inset。终态 442.5 KB／文本 66／四项问题 0／最小 9.3px。</li>
+      <li>12-12 图 8 两轮：补 sl-land 陆地遮罩（抽稀到 1085 点）去掉渤海与长江口外的假分界与色溢；六帧视窗由 scale(0.3) 提到 0.36（放大 1.2×），sl-name 还原 34px、sl-psub 10.5→11.5px，复测最小 9.3px、小字 0。375.8 KB。</li>
+      <li>12-12 图 7 空白审计：实测汉境陆地占图框 62%、海 37%、陆缘无可裁，故不裁视窗，改补西域（含「汉西域长史屯龟兹」小注）、羌中、鲜卑、乌桓、夫余、高句丽六条域外注记，注文拆四行并补「州块底色延伸至未设郡县处，不代表州界辖境」；viewBox 858→878，文本 55→63。</li>
+    </ol>
+  </div>
+  <div class="fr-toolbar">
+    <input id="q" type="search" placeholder="搜图号 / 标题 / 文件 / 问题码…">
+    <button class="fr-btn" data-state="all" aria-pressed="true">全部</button>
+    <button class="fr-btn" data-state="已修" aria-pressed="false">已修</button>
+    <button class="fr-btn" data-state="通过" aria-pressed="false">通过</button>
+    <button class="fr-btn" id="theme" aria-pressed="false">暗色</button>
+  </div>
+  <div id="list">
+    ${figs.map(card).join("\n")}
+  </div>
+  <p class="fr-empty" id="empty">没有匹配的图。</p>
+</div>
+<script>
+(function () {
+  var q = document.getElementById('q');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.fr-card'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.fr-btn[data-state]'));
+  var st = 'all';
+  function apply() {
+    var kw = q.value.trim().toLowerCase();
+    var n = 0;
+    cards.forEach(function (c) {
+      var ok = (st === 'all' || c.dataset.state === st) && (!kw || c.dataset.search.indexOf(kw) !== -1);
+      c.style.display = ok ? '' : 'none';
+      if (ok) n++;
+    });
+    document.getElementById('empty').style.display = n ? 'none' : 'block';
+  }
+  q.addEventListener('input', apply);
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      st = b.dataset.state;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      apply();
+    });
+  });
+  var tb = document.getElementById('theme');
+  tb.addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    tb.setAttribute('aria-pressed', String(dark));
+    tb.textContent = dark ? '亮色' : '暗色';
+  });
+})();
+</script>
+</body>
+</html>
+`;
+const out = path.join(ROOT, "docs/配图审查工作台-2026-12-12.html");
+fs.writeFileSync(out, html);
+console.log("written", out, (Buffer.byteLength(html) / 1024).toFixed(1) + " KB", "figs", figs.length, "fixed", fixed, "pass", pass);

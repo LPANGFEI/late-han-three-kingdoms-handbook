@@ -78,31 +78,31 @@
 
   <rect x="770" y="392" width="180" height="50" rx="6" class="bx"/>
   <text x="860" y="414" class="lbl" text-anchor="middle">乡 · 亭 · 里</text>
-  <text x="860" y="432" class="sm" text-anchor="middle">三老 · 啬夫 · 游徼</text>
+  <text x="860" y="432" class="sm" text-anchor="middle">三老 · 啬夫 · 游徼 · 亭长</text>
 
   <!-- 军职 -->
   <text x="20" y="480" class="rowlab">军　职</text>
-  <rect x="20" y="492" width="150" height="46" rx="6" class="bx"/>
-  <text x="95" y="520" class="sml" text-anchor="middle">大将军</text>
+  <rect x="20" y="492" width="140" height="46" rx="6" class="bx"/>
+  <text x="90" y="520" class="sml" text-anchor="middle">大将军</text>
 
-  <line x1="170" y1="515" x2="208" y2="515" class="ln arw"/>
+  <line x1="160" y1="515" x2="198" y2="515" class="ln arw"/>
 
-  <rect x="210" y="492" width="230" height="46" rx="6" class="bx"/>
-  <text x="325" y="520" class="sml" text-anchor="middle">骠骑 · 车骑 · 卫将军</text>
+  <rect x="200" y="492" width="220" height="46" rx="6" class="bx"/>
+  <text x="310" y="520" class="sml" text-anchor="middle">骠骑 · 车骑 · 卫将军</text>
 
-  <line x1="440" y1="515" x2="478" y2="515" class="ln arw"/>
+  <line x1="420" y1="515" x2="458" y2="515" class="ln arw"/>
 
-  <rect x="480" y="492" width="260" height="46" rx="6" class="bx"/>
-  <text x="610" y="520" class="sml" text-anchor="middle">四征 · 四镇 · 四安 · 四平</text>
+  <rect x="460" y="492" width="300" height="46" rx="6" class="bx"/>
+  <text x="610" y="520" class="sml" text-anchor="middle">四方 · 四征 · 四镇 · 四安 · 四平</text>
 
-  <line x1="740" y1="515" x2="778" y2="515" class="ln arw"/>
+  <line x1="760" y1="515" x2="798" y2="515" class="ln arw"/>
 
-  <rect x="780" y="492" width="170" height="46" rx="6" class="bx"/>
-  <text x="865" y="520" class="sml" text-anchor="middle">杂号将军</text>
+  <rect x="800" y="492" width="150" height="46" rx="6" class="bx"/>
+  <text x="875" y="520" class="sml" text-anchor="middle">杂号将军</text>
 
-  <path d="M865 538 V556 H625" class="ln"/>
+  <path d="M875 538 V547 H610 V556" class="ln"/>
   <rect x="480" y="556" width="260" height="42" rx="6" class="bx bx-dash"/>
-  <text x="610" y="582" class="sml" text-anchor="middle">校尉 · 中郎将 · 都尉</text>
+  <text x="610" y="582" class="sml" text-anchor="middle">中郎将 · 校尉 · 都尉</text>
 
-  <text x="20" y="620" class="note">示意图，非严格品序。建安十三年（公元 208 年）曹操罢三公、置丞相；魏晋以后尚书台渐掌实权，三公多成虚位。</text>
+  <text x="20" y="620" class="note">示意图，非严格品序。建安十三年（公元 208 年）曹操罢三公、置丞相；魏晋以后尚书台渐从少府独立，成为外朝宰相机构，三公多成虚位。</text>
 </svg>

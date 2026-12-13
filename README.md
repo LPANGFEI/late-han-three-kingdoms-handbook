@@ -68,7 +68,7 @@ export/            整本与分卷 Markdown（构建生成，入库）
 docs/              任务模型速查卡（HTML/PDF）、地图类配图清单与配图审查工作台快照（12-08/12-12，HTML）
 review/            史实核查表与一致性检查报告
 refs/              本地底本（《三国志》《后汉书》《晋书》纯文本；随仓库入库，来源与许可见 refs/README.md）
-scripts/           数据生成 / 修复、全量审查与引文核对脚本
+scripts/           数据生成 / 修复、全量审查与引文核对脚本；配图审查工作台由 scripts/gen-fig-audit-page-49.mjs 生成
 test/              CDP 视觉校验与截图脚本（需本机 Chrome）
 .github/           GitHub Pages 部署与 CI 检查工作流
 LICENSE            内容许可（CC BY-NC-SA 4.0）

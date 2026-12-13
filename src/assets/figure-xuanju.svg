@@ -5,12 +5,12 @@
     </marker>
     <style>
       .ch-title { font-family: var(--display); font-size: 20px; fill: var(--ink); letter-spacing: 0.08em; }
-      .ch-tag { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); letter-spacing: 0.08em; }
+      .ch-tag { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); letter-spacing: 0.08em; }
       .ch-tag.new { fill: var(--cinnabar); }
       .bt { font-family: var(--display); font-size: 16px; fill: var(--ink); }
       .bs { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-soft); }
       .flow { fill: none; stroke: var(--line-strong); stroke-width: 1.3; color: var(--line-strong); marker-end: url(#xj-ar); }
-      .steplbl { font-family: var(--sans); font-size: 11px; fill: var(--ink-faint); }
+      .steplbl { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); }
       .bmap .note { font-family: var(--sans); font-size: 13.5px; fill: var(--ink-soft); }
       .bmap .src { font-family: var(--sans); font-size: 11.5px; fill: var(--ink-faint); }
       .divider { stroke: var(--line-strong); stroke-width: 1.2; stroke-dasharray: 5 6; }
@@ -52,11 +52,11 @@
     <text x="684" y="232" class="bs">看家世、德行、才能，采乡论与清议</text>
 
     <path d="M180 246 V272" class="flow"/>
-    <text x="190" y="264" class="steplbl">复核 · 对策射策（132 年起加考试）</text>
+    <text x="190" y="264" class="steplbl">公府试（132 年起：试家法 / 课笺奏）</text>
     <path d="M500 246 V272" class="flow"/>
     <text x="510" y="264" class="steplbl">入府为掾属，称「故吏」</text>
     <path d="M820 246 V272" class="flow"/>
-    <text x="830" y="264" class="steplbl">定乡品，报司徒府与吏部</text>
+    <text x="830" y="264" class="steplbl">定乡品，报司徒府</text>
 
     <!-- 第二步 -->
     <rect x="30" y="274" width="300" height="72" rx="7" class="bx"/>
@@ -66,7 +66,7 @@
 
     <rect x="350" y="274" width="300" height="72" rx="7" class="bx"/>
     <text x="364" y="300" class="bt">府主与故吏绑定</text>
-    <text x="364" y="320" class="bs">举主死则服丧，政治上是天然同盟</text>
+    <text x="364" y="320" class="bs">府主死则服丧，政治上是天然同盟</text>
     <text x="364" y="338" class="bs">霸府辟召最盛：先入霸府，再入朝廷</text>
 
     <rect x="670" y="274" width="300" height="72" rx="7" class="bx"/>
@@ -100,12 +100,12 @@
     <!-- 侧门 -->
     <rect x="30" y="470" width="940" height="52" rx="7" class="bx bx-dash"/>
     <text x="44" y="492" class="bt">侧门 · 任子</text>
-    <text x="44" y="512" class="bs">二千石任职满三年，可任子弟一人为郎——高门子弟的保底通道；袁氏、杨氏四世三公，子弟多由任子与辟召入仕。</text>
+    <text x="44" y="512" class="bs">二千石以上任职满三年，可任子弟一人为郎——高门子弟的保底通道；袁氏、杨氏四世三公，子弟仕途起点远高于寒门。</text>
 
     <!-- 注 -->
     <text x="44" y="552" class="note">三条通道的共同点：都得有人替你说话——举主、府主、中正；名声是共同的货币。</text>
-    <text x="44" y="578" class="note">汉末：举主与被举者结成「门生故吏」，选举成了结党工具；童谣讥之「举孝廉，父别居」。</text>
+    <text x="44" y="578" class="note">汉末：举主与被举者结成「门生故吏」，选举成了结党工具；童谣讥之「察孝廉，父别居」。</text>
     <text x="44" y="604" class="note">魏晋：中正渐被大族把持，门第压倒德行——「上品无寒门，下品无势族」。</text>
-    <text x="44" y="636" class="src">据《后汉书·百官志》《左雄传》《许劭传》；《三国志·魏书·陈群传》；《晋书·刘毅传》。乡论、月旦评为舆论侧线，不另立通道。</text>
+    <text x="44" y="636" class="src">据《后汉书·百官志》《左雄传》《许劭传》《和帝纪》《胡广传》；《三国志·魏书·陈群传》；《晋书·宣帝纪》《刘毅传》；《汉书·哀帝纪》注；《抱朴子·审举》。</text>
   </g>
 </svg>
