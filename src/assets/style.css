@@ -690,6 +690,10 @@ body.nav-open { overflow: hidden; }
   .table-wrap { break-before: avoid; page-break-before: avoid; }
   .table-wrap thead { display: table-header-group; }
   .table-wrap tr { break-inside: avoid; page-break-inside: avoid; }
+  /* 1.3 的图目录／表目录随图数增长会溢两三行到次页，与后表 10 的强制换页叠出半空页：整节表格按 10.5pt 紧凑档排 */
+  #s01-3 .table-wrap table { font-size: 10.5pt; }
+  #s01-3 .table-wrap th,
+  #s01-3 .table-wrap td { padding: 3px 7px; }
   #s01-3 #t10-nianhao { break-before: page; page-break-before: always; }
   #s01-3 #t10-nianhao + p + .table-wrap { break-inside: avoid; page-break-inside: avoid; }
   #s01-3 #t10-nianhao + p + .table-wrap table { font-size: 10.5pt; }

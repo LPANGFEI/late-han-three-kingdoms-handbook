@@ -210,7 +210,7 @@
       <path d="M543.2 556.2C570 553 591 545 612.2 538.8C642 536.4 668 555.6 685.6 571C702 556 726 538 739.2 514C754 494 764 476 774.8 458" class="td-case"/>
       <path d="M700.4 445.2L721.6 473.6L733.2 489.6C750 486 766 474 774.8 458" class="td-case"/>
       <path d="M535.8 484.2C556 497 582 517 612.2 538.8" class="td-case td-dash"/>
-      <path d="M607 295.6L609.2 320.8L612.2 330L603 338.8L592.8 356" class="td-case"/>
+      <path d="M607 295.6L606.5 327.4L607.9 331.8L593.8 343.3L586.5 365.1" class="td-case"/>
       <path d="M651 136.4L651.4 154.6L607 295.6" class="td-case"/>
       <path d="M531.6 235C554 227 572 220.8 585 221.2C597 222.4 601.2 233 602 244.6L607 295.6" class="td-case td-dash"/>
       <path d="M651 136.4C670 132 688 130.4 702.4 127.8C730 121 758 97 780 76.2" class="td-case td-dash"/>
@@ -223,7 +223,7 @@
       <path d="M543.2 556.2C570 553 591 545 612.2 538.8C642 536.4 668 555.6 685.6 571C702 556 726 538 739.2 514C754 494 764 476 774.8 458" class="td-r4"/>
       <path d="M700.4 445.2L721.6 473.6L733.2 489.6C750 486 766 474 774.8 458" class="td-r4"/>
       <path d="M535.8 484.2C556 497 582 517 612.2 538.8" class="td-r4 td-dash"/>
-      <path d="M607 295.6L609.2 320.8L612.2 330L603 338.8L592.8 356" class="td-r5"/>
+      <path d="M607 295.6L606.5 327.4L607.9 331.8L593.8 343.3L586.5 365.1" class="td-r5"/>
       <path d="M651 136.4L651.4 154.6L607 295.6" class="td-r5"/>
       <path d="M531.6 235C554 227 572 220.8 585 221.2C597 222.4 601.2 233 602 244.6L607 295.6" class="td-r5 td-dash"/>
       <path d="M651 136.4C670 132 688 130.4 702.4 127.8C730 121 758 97 780 76.2" class="td-r5 td-dash"/>
@@ -247,9 +247,9 @@
       <circle cx="292.2" cy="425.4" r="3.2" class="td-node"/>
       <circle cx="733.2" cy="489.6" r="3.2" class="td-node"/>
       <circle cx="612.2" cy="538.8" r="3.2" class="td-node"/>
-      <circle cx="609.2" cy="320.8" r="3.2" class="td-node"/>
-      <circle cx="612.2" cy="330" r="3.2" class="td-node"/>
-      <circle cx="603" cy="338.8" r="3.2" class="td-node"/>
+      <circle cx="606.5" cy="327.4" r="3.2" class="td-node"/>
+      <circle cx="607.9" cy="331.8" r="3.2" class="td-node"/>
+      <circle cx="593.8" cy="343.3" r="3.2" class="td-node"/>
       <circle cx="651.4" cy="154.6" r="3.2" class="td-node"/>
       <circle cx="585" cy="221.2" r="3.2" class="td-node"/>
       <circle cx="702.4" cy="127.8" r="3.2" class="td-node"/>
@@ -257,7 +257,7 @@
       <circle cx="538.6" cy="373.6" r="4.8" class="td-key"/>
       <circle cx="531.6" cy="235" r="4.8" class="td-key"/>
       <circle cx="607" cy="295.6" r="4.8" class="td-key"/>
-      <circle cx="592.8" cy="356" r="4.8" class="td-key"/>
+      <circle cx="586.5" cy="365.1" r="4.8" class="td-key"/>
       <circle cx="651" cy="136.4" r="4.8" class="td-key"/>
       <circle cx="535.8" cy="484.2" r="4.8" class="td-key"/>
       <circle cx="543.2" cy="556.2" r="4.8" class="td-key"/>
@@ -294,8 +294,8 @@
       <text x="622" y="520" class="td-lab">夏口</text>
       <text x="698" y="596" class="td-lab key">柴桑</text>
       <text x="606" y="268" text-anchor="end" class="td-lab key">邺</text>
-      <text x="600" y="306" text-anchor="end" class="td-lab">黎阳</text>
-      <text x="616" y="355" class="td-lab key">官渡</text>
+      <text x="596.4" y="320" text-anchor="end" class="td-lab">黎阳</text>
+      <text x="609.8" y="364" class="td-lab key">官渡</text>
       <text x="574" y="211" text-anchor="end" class="td-lab">井陉</text>
       <text x="634" y="146" text-anchor="end" class="td-lab key">蓟</text>
       <text x="794" y="86" class="td-lab">白狼山</text>
@@ -324,7 +324,7 @@
     <path d="M113 89.5L115 89.3L116.6 88.7L118.2 88.2L120.4 88L122.4 89.5L123.7 90.6L124.9 89.5L126.7 88.2L127.7 86.4L128.8 84.9L129.6 83.5L130.4 82.2" class="td-inset-route"/>
     <path d="M124.8 81.2L126.4 83.3L127.2 84.5L128.5 84.3L129.7 83.4L130.4 82.2" class="td-inset-route"/>
     <path d="M112.4 84.1L114 85.1L115.9 86.6L118.2 88.2" class="td-inset-route td-inset-dash"/>
-    <path d="M117.8 70L117.9 71.9L118.2 72.6L117.5 73.2L116.7 74.5" class="td-inset-route"/>
+    <path d="M117.8 70L117.7 72.4L117.8 72.7L116.8 73.6L116.2 75.2" class="td-inset-route"/>
     <path d="M121.1 58L121.1 59.4L117.8 70" class="td-inset-route"/>
     <path d="M112.1 65.4L113.8 64.8L115.2 64.4L116.1 64.4L117 64.5L117.3 65.3L117.4 66.1L117.8 70" class="td-inset-route td-inset-dash"/>
     <path d="M121.1 58L122.5 57.7L123.9 57.6L124.9 57.4L127 56.9L129.1 55.1L130.8 53.5" class="td-inset-route td-inset-dash"/>
@@ -366,5 +366,5 @@
 
   <text x="40" y="872" class="td-note">底图与图 7 同源：地形晕渲、海岸线、水系取自 Natural Earth（公有领域），州部骨架取《后汉书·郡国志》；本图视窗放大至通道区约 2.0 倍，全域见 图 7。</text>
   <text x="40" y="892" class="td-note">要县关隘共 89 处，本图只标干线节点，图例所列地名凡未注名者图上只落点；完整名录按五条通道分组，见 4.3 卡片与速查表。</text>
-  <text x="40" y="912" class="td-note">彩色线是路，不是边界；图框是制图裁切，非疆界；点只表位置，不表规模；秦岭五道、太行八陉的逐条说明见本节正文。</text>
+  <text x="40" y="912" class="td-note">彩色线是路，不是边界；点只表位置，不表规模；水系为今道，东汉黄河经黎阳—白马一线北去，见图 11；五道与八陉逐条说明见正文。</text>
 </svg>
