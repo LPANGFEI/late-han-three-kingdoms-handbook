@@ -795,8 +795,8 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
   <p class="fr-sub">49 幅内嵌 SVG（图 1—49）全量快照：12-08 全量审查的 A 类 10 项、B 类 8 项、C 类 4 条全部处理；12-09 新增战役图 39—49（9 处初测重叠已自修）并修既有图 9／11／13／16 的 4 处重叠；12-10 图 7 按《郡国志》重划十三州界，12-12 图 8 改用图 7 同源底图、图 1 收口吴条注记与字号/参考线、图 2 复审补何进条、图 3 复审统一治所口径与字号、图 4 复审补四方将军与亭长并统一军职序列、图 5 复审收口都督标注与级别卡对齐、图 6 复审修订选举引文与考试方式。预览按 build.mjs 同样规则做 CSS 作用域化。历史快照见 <a href="配图审查工作台-2026-12-08.html">配图审查工作台-2026-12-08</a>。</p>
   <div class="fr-stats">
     <div class="fr-stat"><b>49</b><span>配图总数</span></div>
-    <div class="fr-stat"><b>23</b><span>已修</span></div>
-    <div class="fr-stat"><b>26</b><span>通过</span></div>
+    <div class="fr-stat"><b>24</b><span>已修</span></div>
+    <div class="fr-stat"><b>25</b><span>通过</span></div>
     <div class="fr-stat"><b>0</b><span>待办</span></div>
     <div class="fr-stat"><b>10</b><span>A 类已修（12-08）</span></div>
     <div class="fr-stat"><b>8</b><span>B 类已处理（12-08）</span></div>
@@ -820,7 +820,7 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
     <ol>
       <li>B1 字号：图 36 两轮重排 6.4→8.1px、图 18 提到 8.5px；全图最小 8.1px。</li><li>B2 图 2/20 留白经实测为数据留白，撤回不改（图 2 于 12-12 复审修正：留白主因漏画何进 184—189 条）。</li><li>B3 图 1 吴条注记左移；B4 图 7 兖州下移；B5 图 34 海路再分离。</li><li>B6 print 加 max-height 185mm；图 18 分页留白为自然断页。B7 新增 390/768/1280/1440 四档视口检查并并入 verify。</li><li>B8/C4 inline 字号全部收敛到类（shili 79 处、gongcheng、tongdao、zhoujun）。</li><li>C1 最小字号下限 8px 落地；C2 核对为数据留白；C3 核对各彩色图均有图例或直接标注。</li>
     </ol>
-    <h2 style="margin-top:14px">12-09 至 12-12 增补</h2>
+    <h2 style="margin-top:14px">12-09 至 12-13 增补</h2>
     <ol>
       <li>12-09 新增图 39—49（11 幅战役图）；首轮测量 9 处文本框重叠逐处处理后，明暗复测越界／重叠／遮挡／低对比均为 0，最小字号 8.4px。</li>
       <li>12-09 既有图 4 处重叠：图 9 秦岭×散关、图 11 鸿沟×酸枣（12-08 误判）、图 13 徐晃×新野、图 16 秦岭×阳平关，均移动文字，不动底图。</li>
@@ -836,6 +836,7 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
       <li>12-12 图 9 五轮：修 td-border／td-frontier 类名失配（州界与边塞线此前完全不显示）→ 补黄河·长江·淮水水道名、海域注记与 200 km 比例尺 → 视窗按仿射烘入坐标放大至 2.0 倍（内容占图框 14%→50%）→ 州块与界线套 td-land 陆地遮罩切掉海上假分界 → 加汉境全域 inset。终态 442.5 KB／文本 66／四项问题 0／最小 9.3px。</li>
       <li>12-12 图 8 两轮：补 sl-land 陆地遮罩（抽稀到 1085 点）去掉渤海与长江口外的假分界与色溢；六帧视窗由 scale(0.3) 提到 0.36（放大 1.2×），sl-name 还原 34px、sl-psub 10.5→11.5px，复测最小 9.3px、小字 0。375.8 KB。</li>
       <li>12-12 图 7 空白审计：实测汉境陆地占图框 62%、海 37%、陆缘无可裁，故不裁视窗，改补西域（含「汉西域长史屯龟兹」小注）、羌中、鲜卑、乌桓、夫余、高句丽六条域外注记，注文拆四行并补「州块底色延伸至未设郡县处，不代表州界辖境」；viewBox 858→878，文本 55→63。</li>
+      <li>12-13 图 10 复审：水攻战例行拆两行修出卡出框；发石车示意配重改拽索；水攻破法「风向」改「地势」；地道改「穿地过城，自城内踊出」口径、示意升点移城内；六法成员与图／表统一（v05-3 同步）；字号 10/11→12px（最小 9.7px），单图复测四项问题 0。</li>
     </ol>
   </div>
   <div class="fr-toolbar">
@@ -2640,11 +2641,11 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
   </dl>
 </section>
 
-<section class="fr-card" data-state="通过" data-search="10 figure-gongcheng.svg 攻城六法：云梯、冲车、楼橹土山、地道、发石车、水攻，各附做法、破法与战例。 卷五 军事 ／ 5.3 攻守与工程  通过。">
+<section class="fr-card" data-state="已修" data-search="10 figure-gongcheng.svg 攻城六法：云梯、冲车、楼橹土山、地道、发石车、水攻，各附做法、破法与战例。 卷五 军事 ／ 5.3 攻守与工程 a1 b1 b2 b3 b4 b5 c1 12-13 复审：水攻卡战例行拆两行，修出卡出框（右缘 1035.7，旧审计越界判据只看 viewbox 故漏报）；发石车示意配重块改拽索（汉末霹雳车为拽索式，配重式元代才入中国）；水攻破法「风向」改「地势」，v05-3 同步；地道 ctag 改「穿地过城，自城内踊出」、示意升点移城内、横堑改截地道；六法成员统一为图／表口径（v05-3 开头与表同步），图注改「火攻等变体」；字号 ctag 10→12、txt 11→12（最小 9.7px）。单图复测文本 35、四项问题 0。">
   <div class="fr-head">
     <span class="fr-no">图 10</span>
-    <span class="fr-badge is-pass">通过</span>
-    <span class="fr-codes"></span>
+    <span class="fr-badge is-fixed">已修</span>
+    <span class="fr-codes">A1 B1 B2 B3 B4 B5 C1</span>
     <span class="fr-file">figure-gongcheng.svg</span>
   </div>
   <figure class="fig" data-fig="10" id="fig-10"><div class="canvas"><svg viewBox="0 0 1040 700" role="img" aria-label="攻城六法示意：云梯、冲车、楼橹土山、地道、发石车、水攻，各附做法与破法">
@@ -2659,7 +2660,7 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
       figure[data-fig="10"] .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
       figure[data-fig="10"] .bmap .card { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1; }
       figure[data-fig="10"] .bmap .ct { font-family: var(--display); font-size: 16px; fill: var(--ink); letter-spacing: .05em; }
-      figure[data-fig="10"] .bmap .ctag { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .08em; }
+      figure[data-fig="10"] .bmap .ctag { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); letter-spacing: .08em; }
       figure[data-fig="10"] .bmap .line { fill: none; stroke: var(--ink-soft); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
       figure[data-fig="10"] .bmap .thin { stroke-width: 1; opacity: .55; }
       figure[data-fig="10"] .bmap .atk { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 1.6; marker-end: url(#gc-ar); }
@@ -2672,7 +2673,7 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
       figure[data-fig="10"] .bmap .wall { fill: var(--m4, #D3AB96); fill-opacity: .5; stroke: var(--m4-line, #8A5F4C); stroke-width: 1.2; }
       figure[data-fig="10"] .bmap .ground { stroke: var(--line-strong); stroke-width: 1; }
       figure[data-fig="10"] .bmap .note-line { fill: var(--ink-faint); font-size: 10.5px; }
-      figure[data-fig="10"] .bmap .txt { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
+      figure[data-fig="10"] .bmap .txt { font-family: var(--sans); font-size: 12px; fill: var(--ink-soft); }
       figure[data-fig="10"] .bmap .lab { font-weight: 600; }
       figure[data-fig="10"] .bmap .lab.a { fill: var(--cinnabar-dark, #8E332B); }
       figure[data-fig="10"] .bmap .lab.d { fill: var(--jade-strong, #33526B); }
@@ -2748,14 +2749,14 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
     <g transform="translate(30,366)">
       <rect x="0" y="0" width="300" height="240" rx="8" class="card"/>
       <text x="16" y="28" class="ct">地道</text>
-      <text x="16" y="46" class="ctag">挖进城基，自下而上破城</text>
+      <text x="16" y="46" class="ctag">穿地过城，自城内踊出</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
-      <path d="M40 96 h6 v10 h0 M46 106 H196 V86" class="atkd"/>
-      <path d="M196 86 L246 82" class="atk"/>
+      <path d="M40 96 h6 v10 h0 M46 106 H262 V88" class="atkd"/>
+      <path d="M262 88 L278 80" class="atk"/>
       <path d="M40 96 v10" class="line"/>
       <rect x="34" y="88" width="12" height="10" fill="none" stroke="var(--ink-soft)" stroke-width="1.2"/>
-      <line x1="262" y1="72" x2="262" y2="104" class="def"/>
+      <line x1="256" y1="72" x2="256" y2="110" class="def"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>掘进至城基，破土而入</text>
       <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>城内横堑截断、灌水、烟熏</text>
       <text x="16" y="214" class="txt note-line">战例：200 官渡、229 陈仓，皆以横堑截地道</text>
@@ -2765,14 +2766,19 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
     <g transform="translate(370,366)">
       <rect x="0" y="0" width="300" height="240" rx="8" class="card"/>
       <text x="16" y="28" class="ct">发石车</text>
-      <text x="16" y="46" class="ctag">抛石砸楼橹，专破制高点</text>
+      <text x="16" y="46" class="ctag">拽索抛石，专破制高点</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
       <path d="M70 96 L96 58 L122 96" class="line"/>
       <line x1="82" y1="80" x2="110" y2="80" class="line thin"/>
       <line x1="96" y1="58" x2="150" y2="48" class="line"/>
       <line x1="96" y1="58" x2="66" y2="52" class="line"/>
-      <rect x="54" y="54" width="18" height="14" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
+      <g class="line thin">
+        <line x1="66" y1="52" x2="48" y2="90"/>
+        <line x1="66" y1="52" x2="56" y2="92"/>
+        <line x1="66" y1="52" x2="64" y2="92"/>
+        <line x1="66" y1="52" x2="72" y2="90"/>
+      </g>
       <line x1="150" y1="48" x2="160" y2="58" class="line thin"/>
       <circle cx="162" cy="60" r="5" class="stone"/>
       <path d="M166 56 C190 34 212 36 226 44" class="atkd"/>
@@ -2794,20 +2800,21 @@ code.fr-anchor { font-family: ui-monospace, Consolas, monospace; font-size: 12px
       <rect x="60" y="64" width="8" height="32" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
       <path d="M64 64 C100 58 150 60 210 64" class="wline"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>筑堤引水，灌城与营</text>
-      <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节风向</text>
-      <text x="16" y="214" class="txt note-line">战例：198 下邳、204 邺（219 樊城系汉水暴涨，非人工灌城）</text>
+      <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节地势</text>
+      <text x="16" y="214" class="txt note-line">战例：198 下邳、204 邺</text>
+      <text x="16" y="232" class="txt note-line">219 樊城系汉水暴涨，非人工灌城</text>
     </g>
 
-    <text x="44" y="636" class="note">六法之外还有火攻、烟熏、穴攻等变体；器械能改变战术态势，不能单独解决战略问题——官渡、陈仓的胜负最后都不在器械。</text>
+    <text x="44" y="636" class="note">六法之外还有火攻等变体；器械能改变战术态势，不能单独解决战略问题——官渡、陈仓的胜负最后都不在器械。</text>
     <text x="44" y="656" class="note">据《三国志·魏书》武帝纪、袁绍传、吕布传、明帝纪、曹真传及裴注；《蜀书》诸葛亮传、霍峻传。构造图为示意，不按比例。</text>
   </g>
 </svg></div>
     <figcaption><span class="fig-no">图 10</span>攻城六法：云梯、冲车、楼橹土山、地道、发石车、水攻，各附做法、破法与战例。</figcaption>
   </figure>
   <dl class="fr-meta">
-    <dt>结论</dt><dd>通过。</dd>
+    <dt>结论</dt><dd>12-13 复审：水攻卡战例行拆两行，修出卡出框（右缘 1035.7，旧审计越界判据只看 viewBox 故漏报）；发石车示意配重块改拽索（汉末霹雳车为拽索式，配重式元代才入中国）；水攻破法「风向」改「地势」，v05-3 同步；地道 ctag 改「穿地过城，自城内踊出」、示意升点移城内、横堑改截地道；六法成员统一为图／表口径（v05-3 开头与表同步），图注改「火攻等变体」；字号 ctag 10→12、txt 11→12（最小 9.7px）。单图复测文本 35、四项问题 0。</dd>
     <dt>位置</dt><dd>卷五 军事 ／ 5.3 攻守与工程 <code class="fr-anchor">#fig-10</code></dd>
-    <dt>测量</dt><dd>越界 0 · 重叠 0 · 最小字号 8.1px</dd>
+    <dt>测量</dt><dd>越界 0 · 重叠 0 · 最小字号 9.7px</dd>
   </dl>
 </section>
 

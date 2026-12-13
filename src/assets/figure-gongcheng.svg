@@ -10,7 +10,7 @@
       .bmap .framex { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1.4; }
       .bmap .card { fill: var(--fig-wash, rgba(31,34,32,.025)); stroke: var(--line-strong); stroke-width: 1; }
       .bmap .ct { font-family: var(--display); font-size: 16px; fill: var(--ink); letter-spacing: .05em; }
-      .bmap .ctag { font-family: var(--sans); font-size: 10px; fill: var(--ink-faint); letter-spacing: .08em; }
+      .bmap .ctag { font-family: var(--sans); font-size: 12px; fill: var(--ink-faint); letter-spacing: .08em; }
       .bmap .line { fill: none; stroke: var(--ink-soft); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
       .bmap .thin { stroke-width: 1; opacity: .55; }
       .bmap .atk { fill: none; stroke: var(--cinnabar, #B4453A); stroke-width: 1.6; marker-end: url(#gc-ar); }
@@ -23,7 +23,7 @@
       .bmap .wall { fill: var(--m4, #D3AB96); fill-opacity: .5; stroke: var(--m4-line, #8A5F4C); stroke-width: 1.2; }
       .bmap .ground { stroke: var(--line-strong); stroke-width: 1; }
       .bmap .note-line { fill: var(--ink-faint); font-size: 10.5px; }
-      .bmap .txt { font-family: var(--sans); font-size: 11px; fill: var(--ink-soft); }
+      .bmap .txt { font-family: var(--sans); font-size: 12px; fill: var(--ink-soft); }
       .bmap .lab { font-weight: 600; }
       .bmap .lab.a { fill: var(--cinnabar-dark, #8E332B); }
       .bmap .lab.d { fill: var(--jade-strong, #33526B); }
@@ -99,14 +99,14 @@
     <g transform="translate(30,366)">
       <rect x="0" y="0" width="300" height="240" rx="8" class="card"/>
       <text x="16" y="28" class="ct">地道</text>
-      <text x="16" y="46" class="ctag">挖进城基，自下而上破城</text>
+      <text x="16" y="46" class="ctag">穿地过城，自城内踊出</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
-      <path d="M40 96 h6 v10 h0 M46 106 H196 V86" class="atkd"/>
-      <path d="M196 86 L246 82" class="atk"/>
+      <path d="M40 96 h6 v10 h0 M46 106 H262 V88" class="atkd"/>
+      <path d="M262 88 L278 80" class="atk"/>
       <path d="M40 96 v10" class="line"/>
       <rect x="34" y="88" width="12" height="10" fill="none" stroke="var(--ink-soft)" stroke-width="1.2"/>
-      <line x1="262" y1="72" x2="262" y2="104" class="def"/>
+      <line x1="256" y1="72" x2="256" y2="110" class="def"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>掘进至城基，破土而入</text>
       <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>城内横堑截断、灌水、烟熏</text>
       <text x="16" y="214" class="txt note-line">战例：200 官渡、229 陈仓，皆以横堑截地道</text>
@@ -116,14 +116,19 @@
     <g transform="translate(370,366)">
       <rect x="0" y="0" width="300" height="240" rx="8" class="card"/>
       <text x="16" y="28" class="ct">发石车</text>
-      <text x="16" y="46" class="ctag">抛石砸楼橹，专破制高点</text>
+      <text x="16" y="46" class="ctag">拽索抛石，专破制高点</text>
       <line x1="10" y1="96" x2="290" y2="96" class="ground"/>
       <rect x="228" y="44" width="24" height="52" class="wall"/>
       <path d="M70 96 L96 58 L122 96" class="line"/>
       <line x1="82" y1="80" x2="110" y2="80" class="line thin"/>
       <line x1="96" y1="58" x2="150" y2="48" class="line"/>
       <line x1="96" y1="58" x2="66" y2="52" class="line"/>
-      <rect x="54" y="54" width="18" height="14" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
+      <g class="line thin">
+        <line x1="66" y1="52" x2="48" y2="90"/>
+        <line x1="66" y1="52" x2="56" y2="92"/>
+        <line x1="66" y1="52" x2="64" y2="92"/>
+        <line x1="66" y1="52" x2="72" y2="90"/>
+      </g>
       <line x1="150" y1="48" x2="160" y2="58" class="line thin"/>
       <circle cx="162" cy="60" r="5" class="stone"/>
       <path d="M166 56 C190 34 212 36 226 44" class="atkd"/>
@@ -145,11 +150,12 @@
       <rect x="60" y="64" width="8" height="32" fill="var(--fig-stone, rgba(31,34,32,.20))" stroke="var(--ink-soft)" stroke-width="1"/>
       <path d="M64 64 C100 58 150 60 210 64" class="wline"/>
       <text x="16" y="162" class="txt"><tspan class="lab a">做法：</tspan>筑堤引水，灌城与营</text>
-      <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节风向</text>
-      <text x="16" y="214" class="txt note-line">战例：198 下邳、204 邺（219 樊城系汉水暴涨，非人工灌城）</text>
+      <text x="16" y="186" class="txt"><tspan class="lab d">破法：</tspan>守堤、迁高地、看季节地势</text>
+      <text x="16" y="214" class="txt note-line">战例：198 下邳、204 邺</text>
+      <text x="16" y="232" class="txt note-line">219 樊城系汉水暴涨，非人工灌城</text>
     </g>
 
-    <text x="44" y="636" class="note">六法之外还有火攻、烟熏、穴攻等变体；器械能改变战术态势，不能单独解决战略问题——官渡、陈仓的胜负最后都不在器械。</text>
+    <text x="44" y="636" class="note">六法之外还有火攻等变体；器械能改变战术态势，不能单独解决战略问题——官渡、陈仓的胜负最后都不在器械。</text>
     <text x="44" y="656" class="note">据《三国志·魏书》武帝纪、袁绍传、吕布传、明帝纪、曹真传及裴注；《蜀书》诸葛亮传、霍峻传。构造图为示意，不按比例。</text>
   </g>
 </svg>
