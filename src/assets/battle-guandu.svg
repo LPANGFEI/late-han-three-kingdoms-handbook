@@ -69,8 +69,8 @@
       <text x="267.6" y="445.4" class="gd-mtnlab" text-anchor="end">成　皋</text>
 
       <!-- 袁军（蓝） -->
-      <path d="M489.5 68.3L482.3 200L486.3 256.2L494.8 282.6" class="gd-case"/>
-      <path d="M489.5 68.3L482.3 200L486.3 256.2L494.8 282.6" class="route-blue" marker-end="url(#gd-blue)"/>
+      <path d="M452.8 103.8L482.3 200L486.3 256.2L494.8 282.6" class="gd-case"/>
+      <path d="M452.8 103.8L482.3 200L486.3 256.2L494.8 282.6" class="route-blue" marker-end="url(#gd-blue)"/>
       <path d="M492.8 294.6L433.3 350.6L363.8 416L396.5 430" class="gd-case"/>
       <path d="M492.8 294.6L433.3 350.6L363.8 416L396.5 430" class="route-blue" marker-end="url(#gd-blue)"/>
       <path d="M486.3 256.2L521 300L474 352L441 382L415.7 396.4" class="gd-case"/>
@@ -103,9 +103,9 @@
       <text x="368.5" y="407.2" class="gd-meastxt" text-anchor="end">四十里</text>
 
       <!-- 城邑 -->
-      <circle cx="489.5" cy="68.3" r="4.6" class="city-key"/>
-      <text x="501.5" y="72.8" class="gd-lab key" text-anchor="start">邺</text>
-      <text x="501.5" y="86.8" class="gd-lab gd-sub" text-anchor="start">冀州治 · 袁绍根本</text>
+      <circle cx="452.8" cy="103.8" r="4.6" class="city-key"/>
+      <text x="464.8" y="108.3" class="gd-lab key" text-anchor="start">邺</text>
+      <text x="464.8" y="122.3" class="gd-lab gd-sub" text-anchor="start">冀州治 · 袁绍根本</text>
       <circle cx="578" cy="234.7" r="3" class="gd-node"/>
       <text x="587" y="239.2" class="gd-lab gd-minor" text-anchor="start">濮阳</text>
       <text x="587" y="253.2" class="gd-lab gd-sub" text-anchor="start">东郡治</text>
