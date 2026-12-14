@@ -47,7 +47,7 @@ const MEASURE = `(function(idx){
     var r = t.getBoundingClientRect();
     var cs = getComputedStyle(t);
     var ctm = t.getScreenCTM();
-    var es = ctm ? ctm.a : scale; // 内层 transform（如图 8 帧内 scale(0.3)、图 9 裁切）会改变实际显示比例
+    var es = ctm ? Math.hypot(ctm.a, ctm.b) : scale; // 内层 transform（如图 8 帧内 scale(0.3)、图 9 裁切）会改变实际显示比例；旋转文本用 x 轴向量长度，ctm.a 对 90° 旋转会归零
     return {
       el: t,
       txt: (t.textContent||'').trim().replace(/\\s+/g,' ').slice(0,40),

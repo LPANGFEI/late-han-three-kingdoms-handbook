@@ -15,8 +15,7 @@ for (const v of outline.volumes) for (const s of v.sections) secById.set(s.id, {
 
 const audit = JSON.parse(read(".cache/配图审查-2026-12-08/audit.json"));
 const light = new Map(audit.report.filter((r) => r.theme === "light").map((r) => [r.no, r]));
-const audit39 = JSON.parse(read(".cache/fig39-audit/audit.json"));
-for (const r of audit39.report.filter((r) => r.theme === "light")) light.set(r.no, r);
+// 12-14 全量审计已覆盖图 39—49，数值统一取本文件；不再用 12-09 的 fig39-audit 覆盖
 
 function scopeSvg(raw, no) {
   if (!no) return raw;
