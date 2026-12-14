@@ -1,1 +1,2 @@
 export/*.md text eol=lf
+src/assets/*.svg text eol=lf
