@@ -1,0 +1,54 @@
+{
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "mobile": true
+    }
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "themeSetup": "document.documentElement.setAttribute('data-theme','{theme}'); localStorage.setItem('sg.theme','{theme}'); var b=document.getElementById('btn-theme'); if(b) b.setAttribute('aria-pressed', String('{theme}'==='dark'));",
+  "pages": [
+    {
+      "name": "handbook-top",
+      "url": "dist/汉末三国手册.html",
+      "waitMs": 1800,
+      "viewports": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "name": "handbook-s02-1",
+      "url": "dist/汉末三国手册.html",
+      "waitMs": 1800,
+      "scrollTo": "#s02-1",
+      "themes": [
+        "light"
+      ],
+      "viewports": [
+        "desktop"
+      ]
+    },
+    {
+      "name": "workbench",
+      "url": "docs/配图审查工作台-2026-12-12.html",
+      "waitMs": 1500,
+      "themes": [
+        "light"
+      ],
+      "viewports": [
+        "desktop"
+      ]
+    }
+  ]
+}

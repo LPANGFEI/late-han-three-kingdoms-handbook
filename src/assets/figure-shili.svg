@@ -23,7 +23,7 @@
                      stroke-dasharray: 18 10; stroke-linejoin: round; stroke-linecap: round; }
       .sl-state { fill-opacity: .55; stroke: none; }
       .sl-state-hj { fill-opacity: 1; stroke: none; }
-      .sl-band { fill-opacity: .55; stroke: none; }
+      .sl-band { fill-opacity: .55; stroke: var(--ink-soft, #55524A); stroke-width: 3; stroke-opacity: .55; }
       .sl-dead { fill: none; stroke: var(--ink-soft, #55524A); stroke-width: 6; stroke-dasharray: 18 11; stroke-opacity: .9; }
       .sl-name { font-family: var(--sans); font-size: 34px; fill: var(--ink); paint-order: stroke;
                  stroke: var(--map-land, #F6F4EE); stroke-width: 6.5px; stroke-linejoin: round; }

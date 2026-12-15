@@ -6,7 +6,8 @@
     "build": "node build.mjs",
     "verify": "node build.mjs && node scripts/audit-consistency.mjs && node scripts/audit-refs.mjs && node scripts/b4-verify.mjs && node test/mobile-check.mjs && node test/viewport-check.mjs",
     "refs:fetch": "node scripts/fetch-refs.mjs",
-    "refs:check": "node scripts/quote-check.mjs"
+    "refs:check": "node scripts/quote-check.mjs",
+    "docs:sync": "node scripts/docs-sync.mjs"
   },
   "dependencies": {
     "opencc-js": "^1.4.2"

@@ -802,11 +802,11 @@ html[data-theme="dark"] figure .terrain { filter: brightness(.29) saturate(.5) c
   <header class="ml-head">
     <p class="ml-kicker">配图清单</p>
     <h1>地图类配图 26 幅</h1>
-    <p class="ml-sub">地理图 5 幅 · 战役图 21 幅。地图类配图的源文件与实测台账：每幅图给出源文件、画布、出处与实测数据（图 7—9 已按同源底图重做，图 11 官渡之战已按同投影真坐标重投，图 7 邺点 12-14 已按邺城遗址坐标改正、图 9／11 随动，图 7 并补齐日本列岛海岸、图 8／9／24 随动；图 8 亡国虚线 12-15 改为并集外轮廓并补色带图例、12-16 色带改真两色，280 吴亡改亡后口径）。</p>
+    <p class="ml-sub">地理图 5 幅 · 战役图 21 幅。地图类配图的源文件与实测台账：每幅图给出源文件、画布、出处与实测数据（图 7—9 已按同源底图重做，图 11 官渡之战已按同投影真坐标重投，图 7 邺点 12-14 已按邺城遗址坐标改正、图 9／11 随动，图 7 并补齐日本列岛海岸、图 8／9／24 随动；图 8 亡国虚线 12-15 改为并集外轮廓并补色带图例、12-16 色带改真两色、色带切界补描边，280 吴亡改亡后口径）。</p>
     <div class="ml-stats">
       <span class="ml-pill">地理图 <b>5</b></span>
       <span class="ml-pill">战役图 <b>21</b></span>
-      <span class="ml-pill">SVG 合计 <b>1491.3 KB</b></span>
+      <span class="ml-pill">SVG 合计 <b>1491.4 KB</b></span>
       <span class="ml-pill">实测问题 <b>0</b></span>
       <button class="ml-btn" id="ml-theme" type="button">切换深色</button>
     </div>
@@ -1285,7 +1285,7 @@ html[data-theme="dark"] figure .terrain { filter: brightness(.29) saturate(.5) c
                      stroke-dasharray: 18 10; stroke-linejoin: round; stroke-linecap: round; }
       figure[data-fig="8"] .sl-state { fill-opacity: .55; stroke: none; }
       figure[data-fig="8"] .sl-state-hj { fill-opacity: 1; stroke: none; }
-      figure[data-fig="8"] .sl-band { fill-opacity: .55; stroke: none; }
+      figure[data-fig="8"] .sl-band { fill-opacity: .55; stroke: var(--ink-soft, #55524A); stroke-width: 3; stroke-opacity: .55; }
       figure[data-fig="8"] .sl-dead { fill: none; stroke: var(--ink-soft, #55524A); stroke-width: 6; stroke-dasharray: 18 11; stroke-opacity: .9; }
       figure[data-fig="8"] .sl-name { font-family: var(--sans); font-size: 34px; fill: var(--ink); paint-order: stroke;
                  stroke: var(--map-land, #F6F4EE); stroke-width: 6.5px; stroke-linejoin: round; }
