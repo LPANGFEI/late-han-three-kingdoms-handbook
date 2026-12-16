@@ -119,7 +119,7 @@
   <text x="614.4" y="381.7" class="rlab">长江</text>
   <text x="636.2" y="318.9" class="rlab">淮水</text>
   <text x="140" y="215" class="foreign" text-anchor="middle">西域</text>
-  <text x="140" y="236" class="foreign-sub" text-anchor="middle">汉西域长史屯龟兹</text>
+  <text x="140" y="236" class="foreign-sub" text-anchor="middle">汉西域长史屯柳中</text>
   <text x="240" y="410" class="foreign">羌中</text>
   <text x="480" y="92" class="foreign">鲜卑</text>
   <text x="660" y="150" class="foreign">乌桓</text>
@@ -148,6 +148,7 @@
     <g><circle cx="544.3" cy="298.8" r="4.4" class="city"/><text x="536.3" y="310.8" class="clab key" text-anchor="end">洛阳</text></g>
     <g><circle cx="610.5" cy="282.8" r="4.4" class="city"/><text x="618.5" y="289.8" class="clab" text-anchor="start">昌邑</text></g>
     <g><circle cx="647.4" cy="288.4" r="4.4" class="city"/><text x="653.4" y="302.4" class="clab" text-anchor="start">郯</text></g>
+    <g><circle cx="604.2" cy="310.1" r="4.4" class="city"/><text x="604.2" y="326" class="clab" text-anchor="middle">谯</text></g>
     <g><circle cx="400.5" cy="380.9" r="4.4" class="city"/><text x="408.5" y="385.9" class="clab" text-anchor="start">雒</text></g>
     <g><circle cx="539.3" cy="419.6" r="4.4" class="city"/><text x="547.3" y="424.6" class="clab" text-anchor="start">汉寿</text></g>
     <g><circle cx="655.8" cy="349.3" r="4.4" class="city"/><text x="661.8" y="369.3" class="clab" text-anchor="start">历阳</text></g>

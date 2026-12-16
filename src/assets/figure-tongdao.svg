@@ -186,7 +186,7 @@
       <text x="271.8" y="294.2" class="td-zname" text-anchor="middle">凉</text>
       <text x="469" y="174.8" class="td-zname" text-anchor="middle">并</text>
       <text x="937" y="41" class="td-zname" text-anchor="middle">幽</text>
-      <text x="605" y="202" class="td-zname" text-anchor="middle">冀</text>
+      <text x="634" y="246" class="td-zname" text-anchor="middle">冀</text>
       <text x="698" y="239.2" class="td-zname" text-anchor="middle">青</text>
       <text x="480" y="344" class="td-zname" text-anchor="middle">司</text>
       <text x="658.8" y="304.8" class="td-zname" text-anchor="middle">兖</text>
@@ -206,27 +206,27 @@
       <path d="M414.8 394.2L457 379.2L523.2 366L538.6 373.6L562.8 359.4L568.8 361.2L611.4 362L708.6 374.2" class="td-case"/>
       <path d="M531.6 235L547.8 338.6L569 350.8L538.6 373.6L536.6 377L548.6 410.6L542.2 439.8L535.8 484.2L543.2 556.2" class="td-case"/>
       <path d="M414.8 394.2L339.2 402.4L348.8 448.8L323.2 448L288.4 487.4L243 551.8" class="td-case"/>
-      <path d="M289.8 389.6L271.4 407L292.2 425.4L323.2 448" class="td-case td-dash"/>
+      <path d="M289.8 389.6L284.4 401.1L292.2 425.4L323.2 448" class="td-case td-dash"/>
       <path d="M543.2 556.2C570 553 591 545 612.2 538.8C642 536.4 668 555.6 685.6 571C702 556 726 538 739.2 514C754 494 764 476 774.8 458" class="td-case"/>
       <path d="M700.4 445.2L721.6 473.6L733.2 489.6C750 486 766 474 774.8 458" class="td-case"/>
       <path d="M535.8 484.2C556 497 582 517 612.2 538.8" class="td-case td-dash"/>
       <path d="M600.8 301.6L606.5 327.4L607.9 331.8L593.8 343.3L586.5 365.1" class="td-case"/>
-      <path d="M651 136.4L651.4 154.6L600.8 301.6" class="td-case"/>
+      <path d="M651 136.4L639 156.2L610.7 200.9L600.8 301.6" class="td-case"/>
       <path d="M531.6 235C554 227 572 220.8 585 221.2C597 222.4 601.2 233 602 244.6L600.8 301.6" class="td-case td-dash"/>
-      <path d="M651 136.4C670 132 688 130.4 702.4 127.8C730 121 758 97 780 76.2" class="td-case td-dash"/>
+      <path d="M651 136.4C670 132 688 130.4 702.4 127.8C728 121 748 104 755.6 83.2" class="td-case td-dash"/>
     </g>
     <g>
       <path d="M414.8 394.2L457 379.2L523.2 366L538.6 373.6L562.8 359.4L568.8 361.2L611.4 362L708.6 374.2" class="td-r1"/>
       <path d="M531.6 235L547.8 338.6L569 350.8L538.6 373.6L536.6 377L548.6 410.6L542.2 439.8L535.8 484.2L543.2 556.2" class="td-r2"/>
       <path d="M414.8 394.2L339.2 402.4L348.8 448.8L323.2 448L288.4 487.4L243 551.8" class="td-r3"/>
-      <path d="M289.8 389.6L271.4 407L292.2 425.4L323.2 448" class="td-r3 td-dash"/>
+      <path d="M289.8 389.6L284.4 401.1L292.2 425.4L323.2 448" class="td-r3 td-dash"/>
       <path d="M543.2 556.2C570 553 591 545 612.2 538.8C642 536.4 668 555.6 685.6 571C702 556 726 538 739.2 514C754 494 764 476 774.8 458" class="td-r4"/>
       <path d="M700.4 445.2L721.6 473.6L733.2 489.6C750 486 766 474 774.8 458" class="td-r4"/>
       <path d="M535.8 484.2C556 497 582 517 612.2 538.8" class="td-r4 td-dash"/>
       <path d="M600.8 301.6L606.5 327.4L607.9 331.8L593.8 343.3L586.5 365.1" class="td-r5"/>
-      <path d="M651 136.4L651.4 154.6L600.8 301.6" class="td-r5"/>
+      <path d="M651 136.4L639 156.2L610.7 200.9L600.8 301.6" class="td-r5"/>
       <path d="M531.6 235C554 227 572 220.8 585 221.2C597 222.4 601.2 233 602 244.6L600.8 301.6" class="td-r5 td-dash"/>
-      <path d="M651 136.4C670 132 688 130.4 702.4 127.8C730 121 758 97 780 76.2" class="td-r5 td-dash"/>
+      <path d="M651 136.4C670 132 688 130.4 702.4 127.8C728 121 748 104 755.6 83.2" class="td-r5 td-dash"/>
     </g>
 
     <!-- 节点 -->
@@ -243,14 +243,15 @@
       <circle cx="323.2" cy="448" r="3.2" class="td-node"/>
       <circle cx="288.4" cy="487.4" r="3.2" class="td-node"/>
       <circle cx="289.8" cy="389.6" r="3.2" class="td-node"/>
-      <circle cx="271.4" cy="407" r="3.2" class="td-node"/>
+      <circle cx="284.4" cy="401.1" r="3.2" class="td-node"/>
       <circle cx="292.2" cy="425.4" r="3.2" class="td-node"/>
       <circle cx="733.2" cy="489.6" r="3.2" class="td-node"/>
       <circle cx="612.2" cy="538.8" r="3.2" class="td-node"/>
       <circle cx="606.5" cy="327.4" r="3.2" class="td-node"/>
       <circle cx="607.9" cy="331.8" r="3.2" class="td-node"/>
       <circle cx="593.8" cy="343.3" r="3.2" class="td-node"/>
-      <circle cx="651.4" cy="154.6" r="3.2" class="td-node"/>
+      <circle cx="639" cy="156.2" r="3.2" class="td-node"/>
+      <circle cx="610.7" cy="200.9" r="3.2" class="td-node"/>
       <circle cx="585" cy="221.2" r="3.2" class="td-node"/>
       <circle cx="702.4" cy="127.8" r="3.2" class="td-node"/>
       <circle cx="414.8" cy="394.2" r="4.8" class="td-key"/>
@@ -286,7 +287,7 @@
       <text x="274" y="496" text-anchor="end" class="td-lab">剑阁</text>
       <text x="226" y="559" text-anchor="end" class="td-lab key">成都</text>
       <text x="272" y="370" text-anchor="end" class="td-lab">天水</text>
-      <text x="250" y="406" text-anchor="end" class="td-lab">祁山</text>
+      <text x="263" y="405.5" text-anchor="end" class="td-lab">祁山</text>
       <text x="686" y="431" text-anchor="end" class="td-lab key">寿春</text>
       <text x="708" y="498" text-anchor="end" class="td-lab key">合肥</text>
       <text x="750" y="512" class="td-lab">濡须口</text>
@@ -298,8 +299,9 @@
       <text x="609.8" y="364" class="td-lab key">官渡</text>
       <text x="574" y="211" text-anchor="end" class="td-lab">井陉</text>
       <text x="634" y="146" text-anchor="end" class="td-lab key">蓟</text>
-      <text x="794" y="86" class="td-lab">白狼山</text>
-      <text x="664" y="168" class="td-lab">涿</text>
+      <text x="766.5" y="88" class="td-lab">白狼山</text>
+      <text x="651.6" y="169.2" class="td-lab">涿</text>
+      <text x="621" y="205" class="td-lab">中山</text>
     </g>
 
     <!-- 通道编号 -->
@@ -357,7 +359,7 @@
     <line x1="40" y1="810" x2="86" y2="810" class="td-lg-line" stroke="var(--fig-blue, #3F5F7D)"/>
     <text x="96" y="814" class="td-lg-text">④ 江淮水道：寿春 · 合肥 · 濡须口 · 建业；江陵 · 夏口 · 柴桑 · 建业（长江）；襄阳 · 夏口（汉水，虚线）</text>
     <line x1="40" y1="834" x2="86" y2="834" class="td-lg-line" stroke="var(--fig-purple, #765F86)"/>
-    <text x="96" y="838" class="td-lg-text">⑤ 河北与塞外：邺 · 黎阳 · 白马 · 延津 · 官渡；蓟 · 涿 · 邺；虚线为井陉、卢龙道</text>
+    <text x="96" y="838" class="td-lg-text">⑤ 河北与塞外：邺 · 黎阳 · 白马 · 延津 · 官渡；蓟 · 涿 · 中山 · 邺；虚线为井陉、卢龙道</text>
   <g>
     <circle cx="646" cy="716" r="4.8" class="td-key"/><text x="658" y="720" class="td-lg-text">决战／枢纽要地</text>
     <circle cx="790" cy="716" r="3.2" class="td-node"/><text x="802" y="720" class="td-lg-text">沿线节点</text>
